@@ -174,6 +174,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -208,6 +216,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -259,6 +274,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -335,17 +357,19 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>Regole del gioco dei tarocchi a 3, 4 e 5 giocatori: la guida dei tarocchi gotici</h1>
+<h1 class="ex-h1" data-niv="1">Regole del gioco dei tarocchi per 3, 4 e 5 giocatori</h1>
 <nav class="main-nav">
 <a class="" href="index_it.html">Home / Gioco</a>
 <a class="active" href="regles_it.html">Regole dei tarocchi</a>
@@ -373,11 +397,11 @@
 </header>
 <main>
 <div class="rules-card wide">
-<h2>Imparare il gioco dei tarocchi in pochi minuti</h2>
+<h2 class="ex-h2" data-niv="2">Imparare il gioco dei tarocchi in pochi minuti</h2>
 <p>Questa pagina raccoglie tutto ciò che serve per giocare una partita a Tarot Gotico: il numero di carte secondo i giocatori, le regole proprie della variante gotica, il valore di ogni carta e i punti richiesti in base ai Bouts. Tienila a portata di mano durante le prime partite sull'app mobile Android.</p>
 </div>
 <div class="rules-card">
-<h2>1. Varianti secondo il numero di giocatori (3, 4, 5)</h2>
+<div class="ex-h2" data-niv="2">1. Varianti secondo il numero di giocatori (3, 4, 5)</div>
 <ul>
 <li><strong>3 giocatori:</strong> 24 carte a testa, 6 nel cane. Ognuno gioca per sé contro gli altri due.</li>
 <li><strong>4 giocatori:</strong> 18 carte distribuite a testa, 6 nel cane. Gioco classico da solo contro la difesa.</li>
@@ -386,7 +410,7 @@
             <figure class="section-photo"><picture><source srcset="jeux-de-cartes.webp" type="image/webp"><img src="jeux-de-cartes.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Gioco di carte: chiamata del re nei tarocchi a 5, i quattro re al centro del tavolo"></picture><figcaption>Gioco di carte: chiamata del re nei tarocchi a 5, i quattro re al centro del tavolo</figcaption></figure>
 </div>
 <div class="rules-card">
-<h2>2. Regole specifiche della variante gotica</h2>
+<h3 class="ex-h2" data-niv="2">La variante gotica del gioco dei tarocchi</h3>
 <ul>
 <li><strong>Regola del seme chiamato:</strong> il seme del re chiamato non può essere giocato alla prima presa, <em>a meno che il giocatore di mano possieda quel re e lo giochi direttamente</em>.</li>
 <li><strong>Excuse all'ultima presa:</strong> se l'Excuse viene giocata all'ultima presa, va alla squadra che vince quella presa. Eccezione: durante uno slam, l'Excuse giocata all'ultima presa dalla squadra che realizza lo slam vince quella presa.</li>
@@ -394,7 +418,7 @@
 </ul>
 </div>
 <div class="rules-card">
-<h2>3. Valore delle carte dei tarocchi (conteggio delle prese)</h2>
+<div class="ex-h2" data-niv="2">3. Valore delle carte dei tarocchi (conteggio delle prese)</div>
 <p>A fine smazzata le carte si contano a coppie (una carta alta + una carta bassa):</p>
 <table class="rules-table">
 <tr><th>Tipo di carta</th><th>Valore in punti</th></tr>
@@ -407,7 +431,7 @@
 </table>
 </div>
 <div class="rules-card">
-<h2>4. Contratti e Bouts richiesti</h2>
+<div class="ex-h2" data-niv="2">4. Contratti e Bouts richiesti</div>
 <p>Il dichiarante deve raggiungere una soglia di punti che dipende dai Bouts (1, 21, Excuse) conquistati:</p>
 <ul>
 <li><strong>Con 3 Bouts:</strong> minimo 36 punti.</li>
@@ -417,7 +441,7 @@
 </ul>
 </div>
 <div class="rules-card wide">
-<h2>5. Contratti: Petite, Garde, Garde sans, Garde contre</h2>
+<h4 class="ex-h2" data-niv="2">I contratti del gioco dei tarocchi gotico</h4>
 <p>Durante l'asta ogni giocatore passa o annuncia un contratto superiore al precedente. Più alto è il contratto, più la smazzata vale (o costa):</p>
 <table class="rules-table">
 <tr><th>Contratto</th><th>Il cane</th><th>Moltiplicatore</th></tr>
@@ -428,7 +452,7 @@
 </table>
 </div>
 <div class="rules-card wide">
-<h2>6. Svolgimento di una smazzata</h2>
+<div class="ex-h2" data-niv="2">6. Svolgimento di una smazzata</div>
 <ol>
 <li><strong>Distribuzione:</strong> le carte vengono distribuite e alcune vengono messe da parte per formare il cane.</li>
 <li><strong>Asta:</strong> ogni giocatore dice se vuole prendere; la dichiarazione più alta decide il dichiarante.</li>
@@ -439,7 +463,7 @@
             <figure class="section-photo"><picture><source srcset="divertissement.webp" type="image/webp"><img src="divertissement.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="La distribuzione delle carte in una partita di tarocchi a 5"></picture><figcaption>La distribuzione delle carte in una partita di tarocchi a 5</figcaption></figure>
 </div>
 <div class="rules-card wide">
-<h2>7. Come si contano i punti nei tarocchi</h2>
+<h5 class="ex-h2" data-niv="2">Contare i punti del gioco dei tarocchi</h5>
 <p>A fine smazzata somma i punti delle prese del dichiarante (e del suo partner a 5 giocatori), scarto compreso. Confronta il totale con l'obiettivo fissato dal numero di Bouts conquistati: la differenza si chiama scarto di punti.</p>
             <figure class="section-photo portrait"><picture><source srcset="applications.webp" type="image/webp"><img src="applications.jpg" width="720" height="1600" loading="lazy" decoding="async" alt="Tabella completa dei punteggi di una mano nell&#x27;app di tarocchi Tarot Gothique 2026"></picture><figcaption>Tabella completa dei punteggi di una mano nell&#x27;app di tarocchi Tarot Gothique 2026</figcaption></figure>
 <ul>
@@ -451,14 +475,14 @@
 <p>In Tarot Gotico l'app fa questo calcolo per te e lo mostra nel foglio dei punteggi alla fine di ogni smazzata.</p>
 </div>
 <div class="rules-card wide">
-<h2>8. Petit au bout, poignées e premi</h2>
+<div class="ex-h2" data-niv="2">8. Petit au bout, poignées e premi</div>
 <ul>
 <li><strong>Petit au bout:</strong> la squadra che vince l'ultima presa con il Petit (l'1 di briscola) ottiene un premio di 10 punti, moltiplicato per il contratto. Vale anche se quella squadra perde la smazzata.</li>
 <li><strong>Poignée (mazzetto di briscole):</strong> un giocatore con molte briscole può mostrarle prima di giocare la sua prima carta. In Tarot Gotico il premio è di 20 punti per una poignée semplice, 30 per una doppia e 40 per una tripla. Non viene moltiplicato per il contratto e va alla squadra che vince la smazzata, anche se l'ha mostrata l'altra squadra. L'app mostra un pulsante “Annuncia poignée” appena la tua mano ne ha i requisiti.</li>
 </ul>
 </div>
 <div class="rules-card wide">
-<h2>9. Tabella delle vincite</h2>
+<div class="ex-h2" data-niv="2">9. Tabella delle vincite</div>
 <p>La tabella qui sotto indica le vincite per ogni puntata.</p>
 <table class="rules-table">
 <tr><th>Puntata</th><th>Vincite</th></tr>
@@ -469,14 +493,14 @@
 </table>
 </div>
 <div class="rules-card wide">
-<h2>Domande frequenti sulle regole dei tarocchi</h2>
-<h3>Quante carte riceve ogni giocatore nei tarocchi?</h3>
+<h6 class="ex-h2" data-niv="2">Le regole del gioco dei tarocchi in domande</h6>
+<div class="ex-h3" data-niv="3">Quante carte riceve ogni giocatore nei tarocchi?</div>
 <p>A 3 giocatori ognuno riceve 24 carte e 6 carte formano il cane. A 4 giocatori, 18 carte a testa e 6 nel cane. A 5 giocatori, 15 carte a testa e 3 nel cane.</p>
-<h3>Come si contano i punti nei tarocchi?</h3>
+<div class="ex-h3" data-niv="3">Come si contano i punti nei tarocchi?</div>
 <p>Somma i punti delle prese del dichiarante e confrontali con l'obiettivo fissato dai suoi Bouts (56, 51, 41 o 36 punti). La smazzata vale poi 25 punti più lo scarto, moltiplicati per il contratto: 1 per una Petite, 2 per una Garde, 4 per una Garde sans e 6 per una Garde contre.</p>
-<h3>Che cos'è il petit au bout?</h3>
+<div class="ex-h3" data-niv="3">Che cos'è il petit au bout?</div>
 <p>Significa vincere l'ultima presa con il Petit, l'1 di briscola. La squadra che ci riesce ottiene un premio di 10 punti moltiplicato per il contratto, anche se perde la smazzata.</p>
-<h3>Come si gioca a tarocchi in 5?</h3>
+<div class="ex-h3" data-niv="3">Come si gioca a tarocchi in 5?</div>
 <p>A 5 giocatori ognuno riceve 15 carte e il cane ha 3 carte. Il dichiarante chiama un re: chi lo possiede diventa il suo partner segreto. Il dichiarante vince o perde il doppio del valore della smazzata, il partner una volta.</p>
 <p>Vuoi allenarti? Sfida da solo <a href="ia-tarot_it.html">l'IA del gioco</a> o scopri la <a href="divination-faucheuse_it.html">divinazione della Morte</a> riservata ai vincitori.</p>
 </div>

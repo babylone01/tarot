@@ -116,6 +116,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -150,6 +158,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.4rem;
@@ -219,6 +234,7 @@
             flex-shrink: 0;
         }
         .feature-card h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
+.feature-card .ex-h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
         .feature-card p { color: var(--text-muted); font-size: 0.85rem; margin: 0; line-height: 1.3; }
         .cta-container { text-align: center; margin: 0.2rem 0; flex-shrink: 0; }
         .cta-button {
@@ -269,11 +285,12 @@
         main a { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Política de Privacidade</h1>
+        <h1 class="ex-h1" data-niv="1">Privacidade do jogo de tarô</h1>
         
         <nav class="main-nav">
             <a href="index_pt.html" class="">Início</a>
@@ -307,47 +324,47 @@
 <p>Esta política explica que dados o Tarot Gothique 2026 trata, porquê, com quem, durante quanto tempo e como exercer os seus direitos. Aplica-se à aplicação (Android, Windows e versão web) e a este site. Última atualização: 24 de novembro de 2026.</p>
 </div>
 <div>
-<h2>1. Responsável pelo tratamento</h2>
+<div class="ex-h2" data-niv="2">1. Responsável pelo tratamento</div>
 <p><strong>Cyril Darbost</strong> — para qualquer pergunta ou pedido: <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>.</p>
 </div>
 <div>
-<h2>2. Dados enviados para os nossos servidores</h2>
+<h2 class="ex-h2" data-niv="2">Dados do jogo de tarô enviados aos servidores</h2>
 <ul><li><strong>Conta</strong> (jogo online): identificador, endereço de e-mail e, com o início de sessão Google, nome e foto da conta.</li><li><strong>Perfil</strong>: alcunha, avatar, género, região e cidade se as indicar, fotos que adicionar.</li><li><strong>Jogo</strong>: mesas, pontuações, competição (rondas jogadas e ganhas), saldo e movimentos de fichas, compras feitas através do Google Play.</li><li><strong>Trocas</strong>: mensagens do chat, convites, lista de amigos e presença online (visível para os seus amigos), denúncias.</li><li><strong>Dados técnicos</strong>: relatórios de erros e falhas (mensagem e rastreio do erro, modelo e sistema do dispositivo ou navegador, versão da aplicação, identificador da conta se tiver sessão iniciada) e problemas que comunicar a partir das definições.</li><li><strong>Publicidade</strong>: o SDK Google AdMob pode recolher o identificador de publicidade do dispositivo, o endereço IP (localização aproximada) e dados de utilização e de falhas. Na Europa, a Google pede a sua escolha no arranque; pode alterá-la a qualquer momento com o botão de opções de publicidade da aplicação.</li><li><strong>Aceitação</strong> das condições de utilização e desta política (data e versão).</li></ul><p>O modo offline não transmite nenhum dado de jogo.</p>
 </div>
 <div>
-<h2>3. Dados que ficam no seu dispositivo</h2>
+<h3 class="ex-h2" data-niv="2">Dados do jogo de tarô guardados no aparelho</h3>
 <p>Nunca enviados: as suas definições, a memória dos adversários da aplicação (os seus hábitos de jogo observados durante as partidas), o nome, a cidade e a data de nascimento introduzidos para o tarot divinatório, os contadores de vídeos e anúncios e a sua sessão. Desinstalar a aplicação, ou apagar os seus dados, elimina-os.</p>
 </div>
 <div>
-<h2>4. Finalidades e fundamentos jurídicos</h2>
+<div class="ex-h2" data-niv="2">4. Finalidades e fundamentos jurídicos</div>
 <ul><li>Fazer funcionar o jogo online (mesas, classificação, chat, amigos, perfil), gerir fichas e compras: execução do serviço que utiliza.</li><li>Moderação, segurança, prevenção de fraude e correção de erros: interesse legítimo do editor.</li><li>Publicidade personalizada: o seu consentimento, que pode retirar a qualquer momento.</li></ul><p>Os seus dados nunca são vendidos.</p>
 </div>
 <div>
-<h2>5. Segurança e encriptação</h2>
+<div class="ex-h2" data-niv="2">5. Segurança e encriptação</div>
 <p>Todas as trocas entre a aplicação e o servidor são encriptadas (HTTPS / TLS). Os dados estão alojados na Supabase, que os encripta nos seus discos. Regras de acesso verificadas pelo servidor impedem um jogador de ler ou alterar os dados de outro. Com o início de sessão Google, a aplicação nunca vê a sua palavra-passe; com palavra-passe, esta é transmitida encriptada e só é guardada a sua forma protegida (hash). As operações sensíveis (fichas, bónus, compras, competição) são controladas pelo servidor.</p>
 </div>
 <div>
-<h2>6. Partilha e fornecedores</h2>
+<h4 class="ex-h2" data-niv="2">Compartilhamento dos dados do jogo de tarô</h4>
 <p>Apenas com os fornecedores necessários ao serviço: <strong>Supabase</strong> (alojamento e base de dados), <strong>Google</strong> (início de sessão, Google Play, publicidade AdMob), <strong>Cloudflare</strong> (verificação anti-robôs no início de sessão), <strong>Stripe</strong> (pagamentos da loja web: os seus dados bancários são tratados apenas pela Stripe; fatura guardada 10 anos) e <strong>Resend</strong> (envio ao programador dos alertas de erros). Alguns tratam dados fora da União Europeia, com as garantias previstas pelo RGPD (cláusulas contratuais-tipo). A sua alcunha, o seu avatar e o seu perfil público são visíveis para os outros jogadores online.</p>
 </div>
 <div>
-<h2>7. Conservação</h2>
+<div class="ex-h2" data-niv="2">7. Conservação</div>
 <ul><li>Conta, perfil e dados de jogo: enquanto a sua conta estiver ativa.</li><li>Relatórios de erros: 90 dias, depois apagados automaticamente.</li><li>Após a eliminação da conta: só se guarda a prova das suas compras, sem a sua identidade, e uma impressão ilegível do seu e-mail, que evita voltar a dar o bónus de boas-vindas ao mesmo endereço.</li></ul>
 </div>
 <div>
-<h2>8. Eliminação da conta</h2>
+<h5 class="ex-h2" data-niv="2">Excluir sua conta do jogo de tarô</h5>
 <p>Na aplicação: janela «A minha conta», botão de eliminação da conta; a eliminação é imediata. Sem acesso à aplicação: siga a página de <a href="delete_pt.html">eliminação de conta</a>; o pedido é tratado no prazo de 72 horas.</p>
 </div>
 <div>
-<h2>9. Os seus direitos (RGPD)</h2>
+<h6 class="ex-h2" data-niv="2">Seus direitos RGPD no jogo de tarô</h6>
 <p>Pode aceder aos seus dados, retificá-los, apagá-los, opor-se à sua utilização, obter a sua portabilidade ou retirar o seu consentimento escrevendo para <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>. Pode também apresentar reclamação a uma autoridade de proteção de dados (em França, a CNIL: <a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
 </div>
 <div>
-<h2>10. Menores</h2>
+<div class="ex-h2" data-niv="2">10. Menores</div>
 <p>O jogo online está reservado a jogadores com 15 anos ou mais, ou com autorização de um dos pais.</p>
 </div>
 <div>
-<h2>11. Este site</h2>
+<div class="ex-h2" data-niv="2">11. Este site</div>
 <p>Este site não utiliza cookies nem ferramentas de medição de audiência. Está alojado no GitHub Pages, que trata tecnicamente o endereço IP dos visitantes para servir as páginas e garantir a sua segurança.</p>
                 <p>As versões Web, Linux e Windows do jogo podem mostrar um anúncio depois de uma partida, nunca durante; os banners são servidos pelo nosso site, sem cookies publicitários.</p>
 </div>

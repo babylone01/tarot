@@ -113,6 +113,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -147,6 +155,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.4rem;
@@ -216,6 +231,7 @@
             flex-shrink: 0;
         }
         .feature-card h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
+.feature-card .ex-h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
         .feature-card p { color: var(--text-muted); font-size: 0.85rem; margin: 0; line-height: 1.3; }
         .cta-container { text-align: center; margin: 0.2rem 0; flex-shrink: 0; }
         .cta-button {
@@ -266,11 +282,12 @@
         main a { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>Informativa sulla privacy</h1>
+<h1 class="ex-h1" data-niv="1">Privacy del gioco dei tarocchi</h1>
 <nav class="main-nav">
 <a class="" href="index_it.html">Home / Gioco</a>
 <a class="" href="regles_it.html">Regole dei tarocchi</a>
@@ -301,47 +318,47 @@
 <p>Questa informativa spiega quali dati tratta Tarot Gothique 2026, perché, con chi, per quanto tempo e come esercitare i tuoi diritti. Si applica all'app (Android, Windows e versione web) e a questo sito. Ultimo aggiornamento: 24 novembre 2026.</p>
 </div>
 <div>
-<h2>1. Titolare del trattamento</h2>
+<div class="ex-h2" data-niv="2">1. Titolare del trattamento</div>
 <p><strong>Cyril Darbost</strong> — per qualsiasi domanda o richiesta: <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>.</p>
 </div>
 <div>
-<h2>2. Dati inviati ai nostri server</h2>
+<h2 class="ex-h2" data-niv="2">Dati del gioco dei tarocchi inviati ai server</h2>
 <ul><li><strong>Account</strong> (gioco online): identificativo, indirizzo e-mail e, con l'accesso Google, nome e foto dell'account.</li><li><strong>Profilo</strong>: nickname, avatar, genere, regione e città se le indichi, foto che aggiungi.</li><li><strong>Gioco</strong>: tavoli, punteggi, competizione (mani giocate e vinte), saldo e movimenti di gettoni, acquisti effettuati tramite Google Play.</li><li><strong>Scambi</strong>: messaggi della chat, inviti, lista degli amici e presenza online (visibile ai tuoi amici), segnalazioni.</li><li><strong>Dati tecnici</strong>: rapporti di errori e arresti anomali (messaggio e traccia dell'errore, modello e sistema del dispositivo o del browser, versione dell'app, identificativo dell'account se hai effettuato l'accesso) e problemi che segnali dalle impostazioni.</li><li><strong>Pubblicità</strong>: l'SDK Google AdMob può raccogliere l'ID pubblicitario del dispositivo, l'indirizzo IP (posizione approssimativa) e dati di utilizzo e di arresto anomalo. In Europa Google ti chiede la tua scelta all'avvio; puoi modificarla in qualsiasi momento con il pulsante delle scelte pubblicitarie dell'app.</li><li><strong>Accettazione</strong> delle condizioni d'uso e di questa informativa (data e versione).</li></ul><p>La modalità offline non trasmette alcun dato di gioco.</p>
 </div>
 <div>
-<h2>3. Dati che restano sul tuo dispositivo</h2>
+<h3 class="ex-h2" data-niv="2">Dati del gioco dei tarocchi conservati sul dispositivo</h3>
 <p>Mai inviati: le tue impostazioni, la memoria degli avversari dell'app (le tue abitudini di gioco osservate durante le partite), nome, città e data di nascita inseriti per i tarocchi divinatori, i contatori di video e pubblicità e la tua sessione. Disinstallare l'app, o cancellarne i dati, li elimina.</p>
 </div>
 <div>
-<h2>4. Finalità e basi giuridiche</h2>
+<div class="ex-h2" data-niv="2">4. Finalità e basi giuridiche</div>
 <ul><li>Far funzionare il gioco online (tavoli, classifica, chat, amici, profilo), gestire gettoni e acquisti: esecuzione del servizio che utilizzi.</li><li>Moderazione, sicurezza, prevenzione delle frodi e correzione degli errori: legittimo interesse dell'editore.</li><li>Pubblicità personalizzata: il tuo consenso, che puoi revocare in qualsiasi momento.</li></ul><p>I tuoi dati non vengono mai venduti.</p>
 </div>
 <div>
-<h2>5. Sicurezza e crittografia</h2>
+<div class="ex-h2" data-niv="2">5. Sicurezza e crittografia</div>
 <p>Tutti gli scambi tra l'app e il server sono cifrati (HTTPS / TLS). I dati sono ospitati da Supabase, che li cifra sui propri dischi. Regole di accesso verificate dal server impediscono a un giocatore di leggere o modificare i dati di un altro. Con l'accesso Google l'app non vede mai la tua password; con una password, questa viene trasmessa cifrata e se ne conserva solo la forma protetta (hash). Le operazioni sensibili (gettoni, bonus, acquisti, competizione) sono controllate dal server.</p>
 </div>
 <div>
-<h2>6. Condivisione e fornitori</h2>
+<h4 class="ex-h2" data-niv="2">Condivisione dei dati del gioco dei tarocchi</h4>
 <p>Solo con i fornitori necessari al servizio: <strong>Supabase</strong> (hosting e database), <strong>Google</strong> (accesso, Google Play, pubblicità AdMob), <strong>Cloudflare</strong> (verifica anti-bot all'accesso), <strong>Stripe</strong> (pagamenti del negozio web: i tuoi dati bancari sono trattati solo da Stripe; fattura conservata 10 anni) e <strong>Resend</strong> (invio allo sviluppatore degli avvisi di errore). Alcuni trattano dati fuori dall'Unione europea, con le garanzie previste dal GDPR (clausole contrattuali tipo). Il tuo nickname, il tuo avatar e il tuo profilo pubblico sono visibili agli altri giocatori online.</p>
 </div>
 <div>
-<h2>7. Conservazione</h2>
+<div class="ex-h2" data-niv="2">7. Conservazione</div>
 <ul><li>Account, profilo e dati di gioco: finché il tuo account è attivo.</li><li>Rapporti di errori: 90 giorni, poi cancellati automaticamente.</li><li>Dopo la cancellazione dell'account: si conserva solo la prova dei tuoi acquisti, senza la tua identità, e un'impronta illeggibile della tua e-mail che evita di riassegnare il bonus di benvenuto allo stesso indirizzo.</li></ul>
 </div>
 <div>
-<h2>8. Cancellazione dell'account</h2>
+<h5 class="ex-h2" data-niv="2">Eliminare l'account del gioco dei tarocchi</h5>
 <p>Nell'app: finestra «Il mio account», pulsante di cancellazione dell'account; la cancellazione è immediata. Senza accesso all'app: segui la pagina di <a href="delete_it.html">cancellazione dell'account</a>; la richiesta viene evasa entro 72 ore.</p>
 </div>
 <div>
-<h2>9. I tuoi diritti (GDPR)</h2>
+<h6 class="ex-h2" data-niv="2">I tuoi diritti GDPR nel gioco dei tarocchi</h6>
 <p>Puoi accedere ai tuoi dati, rettificarli, cancellarli, opporti al loro utilizzo, ottenerne la portabilità o revocare il consenso scrivendo a <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>. Puoi anche presentare reclamo a un'autorità di protezione dei dati (in Francia la CNIL: <a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
 </div>
 <div>
-<h2>10. Minori</h2>
+<div class="ex-h2" data-niv="2">10. Minori</div>
 <p>Il gioco online è riservato ai giocatori di almeno 15 anni o con il consenso di un genitore.</p>
 </div>
 <div>
-<h2>11. Questo sito</h2>
+<div class="ex-h2" data-niv="2">11. Questo sito</div>
 <p>Questo sito non utilizza cookie né strumenti di misurazione dell'audience. È ospitato da GitHub Pages, che tratta tecnicamente l'indirizzo IP dei visitatori per servire le pagine e garantirne la sicurezza.</p>
                 <p>Le versioni Web, Linux e Windows del gioco possono mostrare una pubblicità dopo una partita, mai durante; i banner sono forniti dal nostro sito, senza cookie pubblicitari.</p>
 </div>

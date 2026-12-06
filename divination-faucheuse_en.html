@@ -176,6 +176,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -210,6 +218,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -258,6 +273,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -328,6 +350,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -346,11 +369,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>The Reaper&#x27;s Divination: the winner&#x27;s secret reward</h1>
+        <h1 class="ex-h1" data-niv="1">The Reaper's Divination, the tarot card game surprise</h1>
         
         <nav class="main-nav">
             <a href="index_en.html" class="">Home / Game</a>
@@ -387,7 +411,7 @@
         </div>
 
         <div class="info-card">
-            <h2>The essentials</h2>
+            <h2 class="ex-h2" data-niv="2">The tarot card game reading in brief</h2>
             <ul>
                 <li><strong>Reserved for the winner:</strong> only the player who finishes <strong>first</strong> in the final total is entitled to it.</li>
                 <li><strong>Online only:</strong> it is earned at an online multiplayer table or in a tournament, with 3 to 5 players.</li>
@@ -399,7 +423,7 @@
         </div>
 
         <div class="info-card">
-            <h2>How do you unlock the Reaper&#x27;s reading?</h2>
+            <h3 class="ex-h2" data-niv="2">Unlocking the gothic tarot card game reading</h3>
             <p>The condition is simple to state, much harder to meet:</p>
             <ul>
                 <li><strong>Join an online game</strong> or a tournament, with 3, 4 or 5 players. Offline games against the AI do not give access to the divination.</li>
@@ -410,31 +434,31 @@
         </div>
 
         <div class="info-card">
-            <h2>What happens when you win?</h2>
+            <h4 class="ex-h2" data-niv="2">Win the tarot card game, discover your reading</h4>
             <p>We are keeping it secret. Let&#x27;s just say the Reaper does not merely congratulate you: it opens the doors of its domain and takes the time to <strong>read your destiny in the tarot arcana</strong>.</p>
             <figure class="section-photo"><picture><source srcset="tarot-gothique.webp" type="image/webp"><img src="tarot-gothique.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Gothic tarot: three face-down cards chosen in the Grim Reaper&#x27;s reading"></picture><figcaption>Gothic tarot: three face-down cards chosen in the Grim Reaper&#x27;s reading</figcaption></figure>
             <p>The moment has been designed as a true gothic staging, in the game&#x27;s dark world. What the cards tell you, only you will know.</p>
         </div>
 
         <div class="info-card">
-            <h2>More personal predictions</h2>
+            <div class="ex-h2" data-niv="2">More personal predictions</div>
             <p>In your profile, the <strong>Fortune-telling tarot</strong> section lets you enter, if you wish, a few personal details for personalised predictions. They are optional and <strong>stay on your phone</strong>: they are not sent online.</p>
         </div>
 
         <div class="info-card">
-            <h2>A surprise to enjoy with a smile</h2>
+            <h5 class="ex-h2" data-niv="2">A tarot card game to take with a smile</h5>
             <p>The Reaper&#x27;s Divination is <strong>entertainment</strong> that extends the game&#x27;s atmosphere. Its predictions have no real value and replace no advice, whether about love, money or health.</p>
         </div>
 
         <div class="info-card">
-            <h2>Frequently asked questions about the Reaper&#x27;s Divination</h2>
-            <h3>Can I get the Reaper&#x27;s reading by playing alone against the AI?</h3>
+            <h6 class="ex-h2" data-niv="2">The tarot card game Reaper: your questions</h6>
+            <div class="ex-h3" data-niv="3">Can I get the Reaper&#x27;s reading by playing alone against the AI?</div>
             <p>No. The divination is reserved for the winner of an online game or a tournament, with 3 to 5 players. Offline games are for practice.</p>
-            <h3>Do I need to win every round?</h3>
+            <div class="ex-h3" data-niv="3">Do I need to win every round?</div>
             <p>No. Only the ranking on the game&#x27;s final total counts: you must finish first.</p>
-            <h3>Does the Reaper&#x27;s Divination cost anything?</h3>
+            <div class="ex-h3" data-niv="3">Does the Reaper&#x27;s Divination cost anything?</div>
             <p>No. It is part of Gothic Tarot 2026, available on <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>.</p>
-            <h3>Is my profile information shared?</h3>
+            <div class="ex-h3" data-niv="3">Is my profile information shared?</div>
             <p>No. The optional details in the Fortune-telling tarot section are stored on your phone.</p>
         </div>
 

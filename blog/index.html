@@ -82,6 +82,14 @@
 }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -116,6 +124,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -164,6 +179,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -234,6 +256,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -251,6 +274,7 @@
                          overflow-x: auto; white-space: pre; font-size: 0.9rem; }
         .info-card code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; }
         .info-card h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
+.info-card .ex-h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
         pre, pre code { white-space: pre-wrap; word-break: break-all; overflow-x: auto; max-width: 100%; }
     
         .article-meta { color: var(--text-muted); font-size: 0.9rem; margin: 0 0 0.8rem; opacity: 0.85; }
@@ -276,7 +300,7 @@
 <body>
 
     <header>
-        <h1>Blog Tarot Gothique 2026</h1>
+        <h1 class="ex-h1" data-niv="1">Blog du jeu de tarot</h1>
         <nav class="main-nav">
             <a href="../">Jeu de tarot</a>
             <a href="../regles.html">Règles du Tarot</a>
@@ -289,48 +313,48 @@
     <main>
 
         <div class="info-card">
-            <h2>Actualités, règles et astuces du jeu de tarot</h2>
+            <h2 class="ex-h2" data-niv="2">Actualités et astuces du jeu de tarot</h2>
             <p>Les nouveautés de Tarot Gothique 2026, des conseils pour progresser au tarot à 3, 4 et 5 joueurs et les coulisses du développement du jeu.</p>
         </div>
         <div class="liste-articles">
         <div class="info-card">
-            <h2><a href="choisir-application-jeu-de-tarot.html">Application de tarot : 7 critères pour bien choisir son jeu de tarot</a></h2>
+            <h3 class="ex-h2" data-niv="2"><a href="choisir-application-jeu-de-tarot.html">À lire : Choisir son application de jeu de tarot : 7 critères</a></h3>
             <p class="article-meta">4 décembre 2026</p>
             <p>Règles respectées, IA, multijoueur, publicité, achats, plateformes : les critères à vérifier avant d&#x27;installer une application de jeu de tarot sur mobile ou PC.</p>
             <p><a href="choisir-application-jeu-de-tarot.html">Lire l’article</a></p>
         </div>
         <div class="info-card">
-            <h2><a href="tarot-a-3-joueurs-regles-strategie.html">Tarot à 3 joueurs : règles, différences et conseils de stratégie</a></h2>
+            <h4 class="ex-h2" data-niv="2"><a href="tarot-a-3-joueurs-regles-strategie.html">À lire : Le jeu de tarot à 3 joueurs : règles et stratégie</a></h4>
             <p class="article-meta">2 décembre 2026</p>
             <p>24 cartes par joueur, un chien de 6 cartes, des poignées plus exigeantes : comment se joue le tarot à 3 et comment adapter sa stratégie.</p>
             <p><a href="tarot-a-3-joueurs-regles-strategie.html">Lire l’article</a></p>
         </div>
         <div class="info-card">
-            <h2><a href="poignees-tarot-simple-double-triple.html">La poignée au tarot : simple, double ou triple, quand l&#x27;annoncer ?</a></h2>
+            <h5 class="ex-h2" data-niv="2"><a href="poignees-tarot-simple-double-triple.html">À lire : La poignée au jeu de tarot : simple, double ou triple</a></h5>
             <p class="article-meta">30 novembre 2026</p>
             <p>Combien d&#x27;atouts faut-il pour une poignée à 3, 4 ou 5 joueurs, combien elle rapporte et pourquoi l&#x27;annoncer n&#x27;est pas toujours une bonne idée.</p>
             <p><a href="poignees-tarot-simple-double-triple.html">Lire l’article</a></p>
         </div>
         <div class="info-card">
-            <h2><a href="contrats-tarot-petite-garde-sans-contre.html">Petite, Garde, Garde sans, Garde contre : quel contrat choisir au tarot ?</a></h2>
+            <h6 class="ex-h2" data-niv="2"><a href="contrats-tarot-petite-garde-sans-contre.html">À lire : Petite, Garde ou Garde contre : choisir son contrat au jeu de tarot</a></h6>
             <p class="article-meta">27 novembre 2026</p>
             <p>Les quatre contrats du tarot, ce qu&#x27;ils changent pour le chien et les points, et des repères simples pour savoir quand prendre et jusqu&#x27;où monter.</p>
             <p><a href="contrats-tarot-petite-garde-sans-contre.html">Lire l’article</a></p>
         </div>
         <div class="info-card">
-            <h2><a href="tarot-5-joueurs-appel-du-roi.html">Tarot à 5 joueurs : l&#x27;appel du roi et le partenaire secret expliqués</a></h2>
+            <div class="ex-h2" data-niv="2"><a href="tarot-5-joueurs-appel-du-roi.html">Tarot à 5 joueurs : l&#x27;appel du roi et le partenaire secret expliqués</a></div>
             <p class="article-meta">25 novembre 2026</p>
             <p>Distribution, appel du roi, partenaire secret, couleur appelée au premier pli et partage des points : tout ce qui change quand on joue au tarot à 5 joueurs.</p>
             <p><a href="tarot-5-joueurs-appel-du-roi.html">Lire l’article</a></p>
         </div>
         <div class="info-card">
-            <h2><a href="compter-points-tarot.html">Comment compter les points au tarot : méthode et exemples chiffrés</a></h2>
+            <div class="ex-h2" data-niv="2"><a href="compter-points-tarot.html">Comment compter les points au tarot : méthode et exemples chiffrés</a></div>
             <p class="article-meta">23 novembre 2026</p>
             <p>Valeur des cartes, seuils selon les Bouts, formule de la donne, petit au bout et poignées : la méthode complète pour compter les points au tarot, avec cinq exemples.</p>
             <p><a href="compter-points-tarot.html">Lire l’article</a></p>
         </div>
         <div class="info-card">
-            <h2><a href="tarot-gothique-2026-disponible-partout.html">Tarot Gothique 2026 : où et comment jouer (navigateur, Linux, Windows, Android)</a></h2>
+            <div class="ex-h2" data-niv="2"><a href="tarot-gothique-2026-disponible-partout.html">Tarot Gothique 2026 : où et comment jouer (navigateur, Linux, Windows, Android)</a></div>
             <p class="article-meta">18 novembre 2026</p>
             <p>Jouer à Tarot Gothique 2026 gratuitement dans le navigateur ou sur Linux, sur PC Windows pour 9,90 €, et sur Android depuis Google Play : le point sur chaque version.</p>
             <p><a href="tarot-gothique-2026-disponible-partout.html">Lire l’article</a></p>

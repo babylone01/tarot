@@ -173,6 +173,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -207,6 +215,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -255,6 +270,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -325,6 +347,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -343,11 +366,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>L&#x27;IA del gioco dei tarocchi gotici: un avversario che ricorda il tuo gioco</h1>
+<h1 class="ex-h1" data-niv="1">L'IA del gioco dei tarocchi gotico</h1>
 <nav class="main-nav">
 <a class="" href="index_it.html">Home / Gioco</a>
 <a class="" href="regles_it.html">Regole dei tarocchi</a>
@@ -380,7 +404,7 @@
 <p>Questa pagina descrive esattamente cosa fa questa IA: cosa ricorda durante una smazzata, cosa impara su di te da una partita all'altra, perché a volte sbaglia di proposito e come il suo livello si adatta in competizione.</p>
 </div>
 <div class="info-card">
-<h2>Cosa rende forte l&#x27;IA di questo gioco di carte</h2>
+<h2 class="ex-h2" data-niv="2">La forza dell'IA del gioco dei tarocchi</h2>
 <ul>
 <li><strong>Zero mosse irregolari:</strong> ogni carta che gioca rispetta le regole dei tarocchi.</li>
 <li><strong>Asta ragionata:</strong> valuta la sua mano come un giocatore esperto prima di prendere.</li>
@@ -394,16 +418,16 @@
             <figure class="section-photo"><picture><source srcset="jeux-en-ligne.webp" type="image/webp"><img src="jeux-en-ligne.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Giochi online: prima presa di una partita a tarocchi in 4 sul tappeto gotico"></picture><figcaption>Giochi online: prima presa di una partita a tarocchi in 4 sul tappeto gotico</figcaption></figure>
 </div>
 <div class="info-card">
-<h2>Una giocatrice che rispetta sempre le regole</h2>
+<div class="ex-h2" data-niv="2">Una giocatrice che rispetta sempre le regole</div>
 <p>Prima di ogni mossa l'IA considera solo le carte consentite dalle regole: <strong>rispondere al seme</strong>, <strong>tagliare</strong> quando non può, <strong>sovratagliare</strong> quando è obbligatorio. Non gioca mai una carta irregolare, quindi una partita contro di lei si svolge esattamente come attorno a un vero tavolo.</p>
 </div>
 <div class="info-card">
-<h2>Asta ragionata</h2>
+<h3 class="ex-h2" data-niv="2">Dichiarazioni ragionate nel gioco dei tarocchi</h3>
 <p>Per decidere se prendere, l'IA esamina la sua mano come un giocatore esperto: i suoi <strong>Bouts</strong>, la <strong>lunghezza e la forza delle briscole</strong>, i suoi <strong>re e regine</strong>, i <strong>semi lunghi</strong>, i <strong>semi mancanti e le carte singole</strong>. Da qui sceglie il contratto giusto, dalla Petite alla Garde contre, oppure passa.</p>
 <p>Diffida anche di un <strong>Petit poco protetto</strong>: con troppe poche briscole per difenderlo, rischia di essere catturato, e l'IA ne tiene conto prima di impegnarsi.</p>
 </div>
 <div class="info-card">
-<h2>Chiamata del re e scarto da giocatore esperto</h2>
+<div class="ex-h2" data-niv="2">Chiamata del re e scarto da giocatore esperto</div>
 <p>Nelle partite a 5 l'IA dichiarante <strong>chiama il re del suo seme più lungo</strong> che non possiede: punta sulla sua forza e costringe gli altri a tagliare quel seme. Chiama se stessa solo come ultima risorsa. Per lo scarto procede così:</p>
 <ul>
 <li><strong>Semi mancanti preparati in anticipo:</strong> scarta prima i semi più corti per crearne di mancanti.</li>
@@ -413,7 +437,7 @@
 </ul>
 </div>
 <div class="info-card">
-<h2>Una memoria completa della smazzata</h2>
+<h4 class="ex-h2" data-niv="2">Un'IA del gioco dei tarocchi con memoria completa</h4>
 <p>Durante ogni smazzata l'IA tiene traccia di ciò che un ottimo giocatore tiene a mente. Tutto viene azzerato per la smazzata successiva.</p>
 <ul>
 <li><strong>Carte giocate:</strong> ogni carta giocata dalla prima presa. Sa quindi quali carte di ogni seme sono ancora nascoste e riconosce una <strong>carta maestra</strong>.</li>
@@ -425,7 +449,7 @@
 <p><strong>Nelle partite a 5 indaga sul partner nascosto</strong>: chi carica di punti le prese del dichiarante diventa sospetto, chi carica quelle della difesa rassicura, e il partner è confermato appena compare il re chiamato. In difesa, alla seconda presa, apre perfino con la carta più bassa del seme chiamato per far uscire il re.</p>
 </div>
 <div class="info-card">
-<h2>Probabilità a ogni presa</h2>
+<div class="ex-h2" data-niv="2">Probabilità a ogni presa</div>
 <p>Grazie alla sua memoria, l'IA calcola prima di giocare:</p>
 <ul>
 <li><strong>Il rischio di essere tagliata:</strong> un giocatore senza più carte del seme ma con briscole taglierà; altrimenti l'IA stima la probabilità che non abbia nessuna delle carte nascoste, tenendo conto della sua tendenza a tagliare.</li>
@@ -434,7 +458,7 @@
 <p><strong>Quando risponde</strong>, carica di punti la presa quando è sicuro o quando va a un alleato certo. <strong>Quando scarta</strong>, segnala il seme del suo re o crea un seme mancante con una carta bassa di un seme corto. <strong>Quando apre</strong>, adotta una strategia diversa in attacco e in difesa, e preferisce un seme che nessun avversario può tagliare.</p>
 </div>
 <div class="info-card">
-<h2>Padronanza del Petit</h2>
+<div class="ex-h2" data-niv="2">Padronanza del Petit</div>
 <ul>
 <li><strong>Con una mano ricca di briscole:</strong> conserva il Petit per l'<strong>ultima presa</strong>, se il suo calcolo le dà buone possibilità: confronta le sue briscole con quelle ancora nascoste nelle mani avversarie.</li>
 <li><strong>Con poche briscole, o quando il rischio cresce:</strong> <strong>salva il Petit</strong> il prima possibile, infilandolo in una presa sicura.</li>
@@ -442,7 +466,7 @@
 <p>Il Petit (1 di briscola) è uno dei tre Bouts e dà un premio se viene giocato all'ultima presa. L'IA lo gestisce con metodo:</p>
 </div>
 <div class="info-card">
-<h2>Un'IA che impara le tue abitudini</h2>
+<h5 class="ex-h2" data-niv="2">Un'IA del gioco dei tarocchi che impara le tue abitudini</h5>
 <p>Da una smazzata all'altra l'IA osserva come gioca ogni giocatore e costruisce un profilo, ordinato secondo il ruolo avuto: dichiarante, difesa o partner.</p>
 <p>Completa questo monitoraggio con un <strong>profilo generale</strong> di ogni giocatore: frequenza con cui prende, contratto preferito, aggressività, tendenza a tagliare, percentuale di successo.</p>
 <p>Un'abitudine conta solo quando è stata <strong>osservata abbastanza spesso</strong>, e <strong>le occasioni recenti pesano di più</strong>: un giocatore che cambia stile viene rivalutato in fretta, e una sola partita non basta mai per etichettarlo.</p>
@@ -463,12 +487,12 @@
 </table></div>
 </div>
 <div class="info-card">
-<h2>Un fattore umano del 7% sulle carte neutre</h2>
+<div class="ex-h2" data-niv="2">Un fattore umano del 7% sulle carte neutre</div>
 <p>Un'IA che gioca sempre la mossa perfetta è prevedibile e poco divertente da affrontare. In <strong>circa il 7% delle sue decisioni</strong> l'IA di Tarot Gotico gioca quindi una carta bassa diversa dalla migliore, come farebbe un giocatore umano.</p>
 <p>Questo fattore umano si applica solo alle <strong>carte neutre</strong>: <strong>mai</strong> una carta che vale punti, una briscola, il Petit o l'Excuse, e mai una mossa che cambierebbe chi vince la presa. L'IA varia il suo gioco senza mai regalare punti agli avversari.</p>
 </div>
 <div class="info-card">
-<h2>Un livello adattato ai tornei</h2>
+<div class="ex-h2" data-niv="2">Un livello adattato ai tornei</div>
 <p>Fuori dai tornei l'IA gioca al massimo della forza, con il solo fattore umano del 7%. Nel <strong>torneo del weekend</strong> il livello dei bot dipende dalla categoria del giocatore, assegnata dal server in base alla sua <strong>percentuale di vittorie</strong>.</p>
 <div class="table-defile"><table>
 <tr><th scope="col">Categoria</th><th scope="col">Assegnazione</th><th scope="col">Mosse casuali dei bot del tavolo</th></tr>
@@ -479,14 +503,14 @@
 <p>La categoria viene assegnata al termine delle qualificazioni del venerdì e non si può scegliere. Un bot di livello inferiore sbaglia più spesso, nel gioco come nell'asta, e presta meno attenzione alle tue abitudini.</p>
 </div>
 <div class="info-card">
-<h2>Domande frequenti sull'IA</h2>
-<h3>Posso giocare a tarocchi da solo contro il computer?</h3>
+<h6 class="ex-h2" data-niv="2">L'IA del gioco dei tarocchi in domande</h6>
+<div class="ex-h3" data-niv="3">Posso giocare a tarocchi da solo contro il computer?</div>
 <p>Sì. I posti vuoti sono occupati dall'IA: puoi giocare una partita completa di tarocchi a 3, 4 o 5 giocatori da solo, su smartphone o tablet Android.</p>
-<h3>L'IA può vedere le mie carte?</h3>
+<div class="ex-h3" data-niv="3">L'IA può vedere le mie carte?</div>
 <p>No. Conosce solo la propria mano e le carte visibili a tutti; le sue deduzioni vengono dalle prese giocate, proprio come quelle di un giocatore umano.</p>
-<h3>L'IA si adatta al mio livello?</h3>
+<div class="ex-h3" data-niv="3">L'IA si adatta al mio livello?</div>
 <p>Nei tornei sì: il livello dei bot dipende dalla tua categoria, calcolata dalla tua percentuale di vittorie. Fuori dai tornei l'IA gioca al massimo della forza, con circa il 7% di mosse volutamente imperfette.</p>
-<h3>Le mie abitudini di gioco vengono inviate su Internet?</h3>
+<div class="ex-h3" data-niv="3">Le mie abitudini di gioco vengono inviate su Internet?</div>
 <p>No. Il profilo delle tue abitudini resta sul tuo dispositivo. Al server vengono inviati solo i numeri di smazzate giocate e vinte, per stabilire la tua categoria nel torneo.</p>
 </div>
 <div class="info-card">

@@ -177,6 +177,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -211,6 +219,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -262,6 +277,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -338,17 +360,19 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>3人・4人・5人のタロットカードゲームのルール：ゴシックタロットのガイド</h1>
+        <h1 class="ex-h1" data-niv="1">3〜5人用タロットカードゲームのルール</h1>
         
         <nav class="main-nav">
             <a href="index_ja.html" class="">ホーム</a>
@@ -378,12 +402,12 @@
     </header>
     <main>
         <div class="rules-card wide">
-            <h2>数分で覚えるタロットカードゲーム</h2>
+            <h2 class="ex-h2" data-niv="2">数分で覚えるタロットカードゲーム</h2>
             <p>このページには、ゴシック・タロットを遊ぶために必要な情報をまとめています。人数ごとのカード枚数、ゴシック・バリアント独自のルール、各カードの点数、Boutの数に応じた必要得点です。Androidモバイルアプリで初めて遊ぶときの参考にしてください。</p>
         </div>
         
         <div class="rules-card">
-            <h2>1. プレイヤー数別のバリエーション（3、4、5人）</h2>
+            <div class="ex-h2" data-niv="2">1. プレイヤー数別のバリエーション（3、4、5人）</div>
             <ul>
                 <li><strong>3人プレイ：</strong> 1人24枚、犬（伏せ札）は6枚。各自が他の2人と戦う。</li>
                 <li><strong>4人プレイ：</strong> 1人18枚配られ、6枚が犬。ディフェンス陣に対する古典的なソロプレイ。</li>
@@ -392,7 +416,7 @@
             <figure class="section-photo"><picture><source srcset="jeux-de-cartes.webp" type="image/webp"><img src="jeux-de-cartes.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="カードゲーム：5人タロットのキングコール、テーブル中央に並ぶ4枚のキング"></picture><figcaption>カードゲーム：5人タロットのキングコール、テーブル中央に並ぶ4枚のキング</figcaption></figure>
         </div>
         <div class="rules-card">
-            <h2>2. ゴシックバリアントの特別ルール</h2>
+            <h3 class="ex-h2" data-niv="2">タロットカードゲームのゴシック版ルール</h3>
             <ul>
                 <li><strong>呼び出しスートのルール：</strong> 最初のトリックでは呼び出したキングのスートを出せない。<em>ただし、リードするプレイヤーがそのキングを直接持っていて出す場合は除く</em>。</li>
                 <li><strong>最後のトリックのエクスキューズ：</strong> 最後のトリックでエクスキューズが出された場合、そのトリックを取った陣営のものになります。例外：シュレム（全トリック獲得）の場合、シュレムを達成する陣営が最後のトリックで出したエクスキューズがそのトリックを取ります。</li>
@@ -400,7 +424,7 @@
             </ul>
         </div>
         <div class="rules-card">
-            <h2>3. タロットのカードの点数（トリックの数え方）</h2>
+            <div class="ex-h2" data-niv="2">3. タロットのカードの点数（トリックの数え方）</div>
             <p>ラウンドの終了時に、カードはペア（強いカード + 弱いカード）に組み合わされて計算される：</p>
             <table class="rules-table">
                 <tr><th>カードの種類</th><th>ポイント価値</th></tr>
@@ -413,7 +437,7 @@
             </table>
         </div>
         <div class="rules-card">
-            <h2>4. コントラクトと必要なBout数</h2>
+            <div class="ex-h2" data-niv="2">4. コントラクトと必要なBout数</div>
             <p>テーカーは獲得したBout（1、21、エキューズ）に応じて、正確なポイントしきい値を達成する必要がある：</p>
             <ul>
                 <li><strong>3つのBoutがある場合：</strong> 最低36ポイント必要。</li>
@@ -423,7 +447,7 @@
             </ul>
         </div>
         <div class="rules-card wide">
-            <h2>5. コントラクト：プチット、ギャルド、ギャルド・サン、ギャルド・コントル</h2>
+            <h4 class="ex-h2" data-niv="2">ゴシック・タロットカードゲームのコントラクト</h4>
             <p>ビッドでは、各プレイヤーがパスするか、前より高いコントラクトを宣言します。コントラクトが高いほど、そのディールで得る（または失う）点数が大きくなります。</p>
             <table class="rules-table">
                 <tr><th>コントラクト</th><th>犬</th><th>倍率</th></tr>
@@ -434,7 +458,7 @@
             </table>
         </div>
         <div class="rules-card wide">
-            <h2>6. ラウンドの流れ</h2>
+            <div class="ex-h2" data-niv="2">6. ラウンドの流れ</div>
             <ol>
                 <li><strong>配札：</strong>カードを配り、数枚を伏せてドッグにします。</li>
                 <li><strong>ビッド：</strong>各プレイヤーがテイクするかを宣言し、最も高いビッドをした人がテイカーになります。</li>
@@ -446,7 +470,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>7. タロットの点数の数え方</h2>
+            <h5 class="ex-h2" data-niv="2">タロットカードゲームの点数計算</h5>
             <p>ディールの終わりに、テイカー（5人プレイではそのパートナーも）が取ったトリックの点数を、捨て札も含めて合計します。この合計を、取ったBoutの数で決まる必要点数と比べます。その差を「差分」と呼びます。</p>
             <figure class="section-photo portrait"><picture><source srcset="applications.webp" type="image/webp"><img src="applications.jpg" width="720" height="1600" loading="lazy" decoding="async" alt="タロットアプリ Tarot Gothique 2026 のラウンド全体のスコア表"></picture><figcaption>タロットアプリ Tarot Gothique 2026 のラウンド全体のスコア表</figcaption></figure>
             <ul>
@@ -459,7 +483,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>8. プチ・オ・ブー、ポワニェとボーナス</h2>
+            <div class="ex-h2" data-niv="2">8. プチ・オ・ブー、ポワニェとボーナス</div>
             <ul>
                 <li><strong>プチ・オ・ブー（Petit au bout）：</strong> 最後のトリックをプチ（切り札の1）で取った側は、10点のボーナスにコントラクトの倍率を掛けた点数を得ます。その側がディールに負けても適用されます。</li>
                 <li><strong>ポワニェ（poignée）：</strong> 切り札を多く持つプレイヤーは、最初のカードを出す前にそれを見せることができます。ゴシック・タロットでは、シングルで20点、ダブルで30点、トリプルで40点です。倍率は掛からず、見せたのが相手側でも、ディールに勝った側に入ります。条件を満たすと、アプリに「ポワニェを宣言」ボタンが表示されます。</li>
@@ -467,7 +491,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>9. 配当表</h2>
+            <div class="ex-h2" data-niv="2">9. 配当表</div>
             <p>下の表は、各ベットに対応する獲得チップ数を示しています。</p>
             <table class="rules-table">
                 <tr><th>ベット</th><th>獲得</th></tr>
@@ -479,14 +503,14 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>タロットのルールに関するよくある質問</h2>
-            <h3>タロットでは各プレイヤーに何枚配られますか？</h3>
+            <h6 class="ex-h2" data-niv="2">タロットカードゲームのルールQ&amp;A</h6>
+            <div class="ex-h3" data-niv="3">タロットでは各プレイヤーに何枚配られますか？</div>
             <p>3人では各24枚で、6枚が犬になります。4人では各18枚で犬は6枚、5人では各15枚で犬は3枚です。</p>
-            <h3>タロットの点数はどう数えますか？</h3>
+            <div class="ex-h3" data-niv="3">タロットの点数はどう数えますか？</div>
             <p>テイカーのトリックの点数を合計し、Boutの数で決まる必要点数（56、51、41、36点）と比べます。ディールの価値は25点に差分を足し、コントラクトの倍率（プチット1、ギャルド2、ギャルド・サン4、ギャルド・コントル6）を掛けたものです。</p>
-            <h3>プチ・オ・ブーとは何ですか？</h3>
+            <div class="ex-h3" data-niv="3">プチ・オ・ブーとは何ですか？</div>
             <p>最後のトリックをプチ（切り札の1）で取ることです。成功した側は、ディールに負けても、10点にコントラクトの倍率を掛けたボーナスを得ます。</p>
-            <h3>5人でのタロットはどう遊びますか？</h3>
+            <div class="ex-h3" data-niv="3">5人でのタロットはどう遊びますか？</div>
             <p>5人では各15枚が配られ、犬は3枚です。テイカーはキングを1枚指名し、それを持つプレイヤーが秘密のパートナーになります。テイカーはディールの価値の2倍、パートナーは1倍を得るか失います。</p>
             <p>練習してみませんか？<a href="ia-tarot_ja.html">ゲームのAI</a>と1人で対戦するか、勝者だけの<a href="divination-faucheuse_ja.html">死神の占い</a>をご覧ください。</p>
         </div>

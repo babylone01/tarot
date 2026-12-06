@@ -176,6 +176,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -210,6 +218,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -258,6 +273,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -328,6 +350,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -346,11 +369,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Die KI des Gothic-Tarot-Kartenspiels: ein Gegner, der sich Ihr Spiel merkt</h1>
+        <h1 class="ex-h1" data-niv="1">Die KI des Gothic-Tarot-Kartenspiels</h1>
         
         <nav class="main-nav">
             <a href="index_de.html" class="">Startseite</a>
@@ -387,7 +411,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Was die KI dieses Kartenspiels stark macht</h2>
+            <h2 class="ex-h2" data-niv="2">Die Stärke der KI im Tarot-Kartenspiel</h2>
             <ul>
                 <li><strong>Kein einziger regelwidriger Zug:</strong> jede gespielte Karte entspricht den Tarot-Regeln.</li>
                 <li><strong>Durchdachtes Reizen:</strong> sie bewertet ihr Blatt wie ein erfahrener Spieler, bevor sie spielt.</li>
@@ -402,18 +426,18 @@
         </div>
 
         <div class="info-card">
-            <h2>Ein Spieler, der sich immer an die Regeln hält</h2>
+            <div class="ex-h2" data-niv="2">Ein Spieler, der sich immer an die Regeln hält</div>
             <p>Vor jedem Zug berücksichtigt die KI nur die Karten, die die Regel erlaubt: <strong>die ausgespielte Farbe bedienen</strong>, sonst <strong>trumpfen</strong>, und <strong>übertrumpfen</strong>, wenn es Pflicht ist. Sie spielt also nie eine verbotene Karte, und eine Partie gegen sie läuft genau so ab wie an einem echten Tisch.</p>
         </div>
 
         <div class="info-card">
-            <h2>Durchdachtes Reizen</h2>
+            <h3 class="ex-h2" data-niv="2">Durchdachte Gebote im Tarot-Kartenspiel</h3>
             <p>Um zu entscheiden, ob sie spielt, prüft die KI ihr Blatt wie ein erfahrener Spieler: ihre <strong>Bouts</strong>, die <strong>Länge und Stärke ihrer Trümpfe</strong>, ihre <strong>Könige und Damen</strong>, ihre <strong>langen Farben</strong>, ihre <strong>Fehlfarben und Singletons</strong>. Daraus wählt sie den passenden Vertrag, von der Petite bis zur Garde contre, oder sie passt.</p>
             <p>Sie ist auch vorsichtig bei einem <strong>schlecht geschützten Petit</strong>: Mit zu wenigen Trümpfen zu seiner Verteidigung droht er verloren zu gehen, und die KI berücksichtigt das, bevor sie sich festlegt.</p>
         </div>
 
         <div class="info-card">
-            <h2>Königsruf und Ablegen wie ein erfahrener Spieler</h2>
+            <div class="ex-h2" data-niv="2">Königsruf und Ablegen wie ein erfahrener Spieler</div>
             <p>Zu fünft <strong>ruft die KI als Alleinspieler den König ihrer längsten Farbe</strong>, den sie nicht besitzt: Sie baut auf ihre Stärke und zwingt die anderen, in dieser Farbe zu trumpfen. Sich selbst ruft sie nur als letzten Ausweg. Beim Ablegen geht sie so vor:</p>
             <ul>
                 <li><strong>Vorbereitete Fehlfarben:</strong> zuerst legt sie ihre kürzesten Farben ab, um sich Fehlfarben zu schaffen.</li>
@@ -424,7 +448,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Ein vollständiges Gedächtnis des Spiels</h2>
+            <h4 class="ex-h2" data-niv="2">Eine Tarot-Kartenspiel-KI mit vollem Gedächtnis</h4>
             <p>Während jedes Spiels behält die KI im Blick, was ein sehr guter Spieler im Kopf hat. Beim nächsten Austeilen wird alles zurückgesetzt.</p>
             <ul>
                 <li><strong>Die gefallenen Karten:</strong> alle seit dem ersten Stich gespielten Karten. So weiß sie, welche Karten jeder Farbe noch verdeckt sind, und erkennt eine <strong>Herrschaftskarte</strong>.</li>
@@ -437,7 +461,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Wahrscheinlichkeiten bei jedem Stich</h2>
+            <div class="ex-h2" data-niv="2">Wahrscheinlichkeiten bei jedem Stich</div>
             <p>Dank ihres Gedächtnisses rechnet die KI vor dem Spielen:</p>
             <ul>
                 <li><strong>Das Risiko des Abstechens:</strong> ein Spieler, der die Farbe nicht mehr hat, aber noch Trumpf besitzt, wird trumpfen; andernfalls schätzt die KI die Wahrscheinlichkeit, dass er keine der noch verdeckten Karten hat, unter Berücksichtigung seiner Neigung zu trumpfen.</li>
@@ -447,7 +471,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Die Beherrschung des Petit</h2>
+            <div class="ex-h2" data-niv="2">Die Beherrschung des Petit</div>
             <ul>
                 <li><strong>Mit einem trumpfreichen Blatt:</strong> sie hebt den Petit für den <strong>letzten Stich</strong> auf, sofern ihre Rechnung gute Chancen ergibt: Sie vergleicht ihre Trümpfe mit denen, die noch verdeckt bei den Gegnern sind.</li>
                 <li><strong>Mit wenigen Trümpfen oder bei wachsendem Risiko:</strong> sie <strong>rettet den Petit</strong> so früh wie möglich, indem sie ihn in einen sicheren Stich gibt.</li>
@@ -456,7 +480,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Eine KI, die deine Gewohnheiten lernt</h2>
+            <h5 class="ex-h2" data-niv="2">Eine Tarot-Kartenspiel-KI, die Ihre Gewohnheiten lernt</h5>
             <p>Von Spiel zu Spiel beobachtet die KI, wie jeder Spieler spielt, und erstellt ein Profil, geordnet nach der Rolle: Alleinspieler, Verteidigung oder Partner.</p>
             <p>Ergänzt wird das durch ein <strong>Gesamtprofil</strong> jedes Spielers: wie oft er spielt, bevorzugter Vertrag, Angriffslust, Neigung zu trumpfen, Erfolgsquote.</p>
             <p>Eine Gewohnheit zählt erst, wenn sie <strong>oft genug beobachtet</strong> wurde, und <strong>jüngere Gelegenheiten wiegen schwerer</strong>: Ein Spieler, der seinen Stil ändert, wird schnell neu eingeschätzt, ohne dass eine einzige Partie genügt, um ihn abzustempeln.</p>
@@ -478,13 +502,13 @@
         </div>
 
         <div class="info-card">
-            <h2>Ein menschlicher Faktor von 7 % bei neutralen Karten</h2>
+            <div class="ex-h2" data-niv="2">Ein menschlicher Faktor von 7 % bei neutralen Karten</div>
             <p>Eine KI, die immer den perfekten Zug spielt, ist vorhersehbar und wenig angenehm als Gegner. Bei <strong>etwa 7 % ihrer Entscheidungen</strong> spielt die KI von Gotisches Tarot deshalb eine andere niedrige Karte als die beste, wie es ein menschlicher Spieler tun würde.</p>
             <p>Dieser menschliche Faktor betrifft nur <strong>neutrale Karten</strong>: <strong>nie</strong> eine Punktkarte, einen Trumpf, den Petit oder die Excuse, und nie einen Zug, der den Gewinner des Stichs ändern würde. Die KI variiert ihr Spiel, ohne den Gegnern jemals Punkte zu schenken.</p>
         </div>
 
         <div class="info-card">
-            <h2>Ein angepasstes Niveau im Turnier</h2>
+            <div class="ex-h2" data-niv="2">Ein angepasstes Niveau im Turnier</div>
             <p>Außerhalb des Turniers spielt die KI mit voller Stärke, nur mit ihrem menschlichen Faktor von 7 %. Im <strong>Wochenendturnier</strong> hängt das Niveau der Bots von der Kategorie des Spielers ab, die der Server nach seiner <strong>Gewinnquote</strong> vergibt.</p>
             <div class="table-defile"><table>
                 <tr><th scope="col">Kategorie</th><th scope="col">Zuteilung</th><th scope="col">Zufallszüge der Bots am Tisch</th></tr>
@@ -496,14 +520,14 @@
         </div>
 
         <div class="info-card">
-            <h2>Häufige Fragen zur KI</h2>
-            <h3>Kann man Tarot allein gegen den Computer spielen?</h3>
+            <h6 class="ex-h2" data-niv="2">Die KI des Tarot-Kartenspiels: Ihre Fragen</h6>
+            <div class="ex-h3" data-niv="3">Kann man Tarot allein gegen den Computer spielen?</div>
             <p>Ja. Freie Plätze übernimmt die KI: Du kannst allein eine komplette Tarot-Partie zu dritt, zu viert oder zu fünft spielen, auf einem Android-Smartphone oder -Tablet.</p>
-            <h3>Sieht die KI meine Karten?</h3>
+            <div class="ex-h3" data-niv="3">Sieht die KI meine Karten?</div>
             <p>Nein. Sie kennt nur ihr eigenes Blatt und die für alle sichtbaren Karten; ihre Schlüsse zieht sie aus den gespielten Stichen, wie ein menschlicher Spieler.</p>
-            <h3>Passt sich die KI meinem Niveau an?</h3>
+            <div class="ex-h3" data-niv="3">Passt sich die KI meinem Niveau an?</div>
             <p>Im Turnier ja: Das Niveau der Bots hängt von deiner Kategorie ab, die aus deiner Gewinnquote berechnet wird. Außerhalb des Turniers spielt die KI mit voller Stärke, mit etwa 7 % absichtlich unvollkommenen Zügen.</p>
-            <h3>Werden meine Spielgewohnheiten ins Internet gesendet?</h3>
+            <div class="ex-h3" data-niv="3">Werden meine Spielgewohnheiten ins Internet gesendet?</div>
             <p>Nein. Das Profil deiner Gewohnheiten bleibt auf deinem Gerät. Nur die Zahl deiner gespielten und gewonnenen Runden geht an den Server, um deine Turnierkategorie festzulegen.</p>
         </div>
 

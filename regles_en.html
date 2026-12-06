@@ -177,6 +177,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -211,6 +219,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -262,6 +277,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -338,17 +360,19 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Tarot card game rules for 3, 4 and 5 players: the gothic tarot guide</h1>
+        <h1 class="ex-h1" data-niv="1">Tarot card game rules for 3, 4 and 5 players</h1>
         
         <nav class="main-nav">
             <a href="index_en.html" class="">Home / Game</a>
@@ -378,12 +402,12 @@
     </header>
     <main>
         <div class="rules-card wide">
-            <h2>Learn the tarot card game in a few minutes</h2>
+            <h2 class="ex-h2" data-niv="2">Learn the tarot card game in minutes</h2>
             <p>This page gathers everything you need to play a game of Gothic Tarot: the number of cards for each player count, the rules specific to the gothic variant, the value of every card and the points required depending on the Bouts. Keep it handy during your first games on the Android mobile app.</p>
         </div>
         
         <div class="rules-card">
-            <h2>1. Variations by Player Count (3, 4, 5 Players)</h2>
+            <div class="ex-h2" data-niv="2">1. Variations by Player Count (3, 4, 5 Players)</div>
             <ul>
                 <li><strong>3 Players:</strong> 24 cards per player, 6 in the dog. Each player plays for themselves against the other two.</li>
                 <li><strong>4 Players:</strong> 18 cards dealt per player, 6 in the dog. Classic solo play against the defense.</li>
@@ -392,7 +416,7 @@
             <figure class="section-photo"><picture><source srcset="jeux-de-cartes.webp" type="image/webp"><img src="jeux-de-cartes.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Card game: calling the king in 5-player tarot, the four kings in the middle of the table"></picture><figcaption>Card game: calling the king in 5-player tarot, the four kings in the middle of the table</figcaption></figure>
         </div>
         <div class="rules-card">
-            <h2>2. Gothic Variant Specific Rules</h2>
+            <h3 class="ex-h2" data-niv="2">The gothic variant of the tarot card game</h3>
             <ul>
                 <li><strong>Called Suit Rule:</strong> The suit of the called king cannot be played on the first trick, <em>unless the player leading holds and directly plays that king</em>.</li>
                 <li><strong>Excuse on the last trick:</strong> If the Excuse is played on the last trick, it goes to the side that wins that trick. Exception: during a slam, the Excuse played on the last trick by the side making the slam wins that trick.</li>
@@ -400,7 +424,7 @@
             </ul>
         </div>
         <div class="rules-card">
-            <h2>3. Tarot card values (trick scoring)</h2>
+            <div class="ex-h2" data-niv="2">3. Tarot card values (trick scoring)</div>
             <p>At the end of the round, cards are paired up (one high card + one low card) for scoring:</p>
             <table class="rules-table">
                 <tr><th>Card Type</th><th>Point Value</th></tr>
@@ -413,7 +437,7 @@
             </table>
         </div>
         <div class="rules-card">
-            <h2>4. Contracts and Required Bouts</h2>
+            <div class="ex-h2" data-niv="2">4. Contracts and Required Bouts</div>
             <p>The taker must reach a specific point threshold depending on the Bouts (1, 21, Excuse) captured:</p>
             <ul>
                 <li><strong>With 3 Bouts:</strong> 36 points minimum required.</li>
@@ -423,7 +447,7 @@
             </ul>
         </div>
         <div class="rules-card wide">
-            <h2>5. Contracts: Petite, Garde, Garde sans, Garde contre</h2>
+            <h4 class="ex-h2" data-niv="2">Gothic tarot card game contracts</h4>
             <p>During the bidding, each player passes or announces a contract higher than the previous one. The higher the contract, the more the hand is worth (or costs):</p>
             <table class="rules-table">
                 <tr><th>Contract</th><th>The dog</th><th>Multiplier</th></tr>
@@ -434,7 +458,7 @@
             </table>
         </div>
         <div class="rules-card wide">
-            <h2>6. How a round unfolds</h2>
+            <div class="ex-h2" data-niv="2">6. How a round unfolds</div>
             <ol>
                 <li><strong>Deal:</strong> the cards are dealt and a few are set aside to form the dog.</li>
                 <li><strong>Bidding:</strong> each player says whether they want to take; the highest bid decides the taker.</li>
@@ -446,7 +470,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>7. How to count points in tarot</h2>
+            <h5 class="ex-h2" data-niv="2">Counting points in the tarot card game</h5>
             <p>At the end of the hand, add up the points in the taker&#x27;s tricks (and their partner&#x27;s at 5 players), discard included. Compare this total with the target set by the number of Bouts won: the difference is called the margin.</p>
             <figure class="section-photo portrait"><picture><source srcset="applications.webp" type="image/webp"><img src="applications.jpg" width="720" height="1600" loading="lazy" decoding="async" alt="Full score sheet of a round in the Tarot Gothique 2026 tarot app"></picture><figcaption>Full score sheet of a round in the Tarot Gothique 2026 tarot app</figcaption></figure>
             <ul>
@@ -459,7 +483,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>8. Petit au bout, handfuls and bonuses</h2>
+            <div class="ex-h2" data-niv="2">8. Petit au bout, handfuls and bonuses</div>
             <ul>
                 <li><strong>Petit au bout:</strong> the side that wins the last trick with the Petit (the 1 of trumps) earns a 10-point bonus, multiplied by the contract. It applies even if that side loses the hand.</li>
                 <li><strong>Handful (poignée):</strong> a player holding many trumps may show them before playing their first card. In Gothic Tarot the bonus is 20 points for a single handful, 30 for a double and 40 for a triple. It is not multiplied by the contract and goes to the side that wins the hand, even if the other side showed it. The app displays an “Announce handful” button as soon as your hand qualifies.</li>
@@ -467,7 +491,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>9. Winnings table</h2>
+            <div class="ex-h2" data-niv="2">9. Winnings table</div>
             <p>The table below shows the winnings for each stake.</p>
             <table class="rules-table">
                 <tr><th>Stake</th><th>Winnings</th></tr>
@@ -479,14 +503,14 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>Frequently asked questions about tarot rules</h2>
-            <h3>How many cards does each player get in tarot?</h3>
+            <h6 class="ex-h2" data-niv="2">Tarot card game rules: your questions</h6>
+            <div class="ex-h3" data-niv="3">How many cards does each player get in tarot?</div>
             <p>With 3 players, each gets 24 cards and 6 cards form the dog. With 4 players, 18 cards each and 6 in the dog. With 5 players, 15 cards each and 3 in the dog.</p>
-            <h3>How do you count points in tarot?</h3>
+            <div class="ex-h3" data-niv="3">How do you count points in tarot?</div>
             <p>Add up the points in the taker&#x27;s tricks and compare them with the target set by their Bouts (56, 51, 41 or 36 points). The hand is then worth 25 points plus the margin, multiplied by the contract: 1 for a Petite, 2 for a Garde, 4 for a Garde sans and 6 for a Garde contre.</p>
-            <h3>What is the petit au bout?</h3>
+            <div class="ex-h3" data-niv="3">What is the petit au bout?</div>
             <p>It means winning the last trick with the Petit, the 1 of trumps. The side that does it earns a 10-point bonus multiplied by the contract, even if it loses the hand.</p>
-            <h3>How do you play tarot with 5 players?</h3>
+            <div class="ex-h3" data-niv="3">How do you play tarot with 5 players?</div>
             <p>With 5 players, each gets 15 cards and the dog has 3 cards. The taker calls a king: the player holding it becomes their secret partner. The taker wins or loses twice the hand value, their partner once.</p>
             <p>Want to practise? Take on the <a href="ia-tarot_en.html">game&#x27;s AI</a> solo or discover the <a href="divination-faucheuse_en.html">Reaper&#x27;s divination</a> reserved for winners.</p>
         </div>

@@ -176,6 +176,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -210,6 +218,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -258,6 +273,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -328,6 +350,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -346,11 +369,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>哥特塔罗纸牌游戏的AI：记住你打法的对手</h1>
+        <h1 class="ex-h1" data-niv="1">哥特塔罗纸牌游戏的AI</h1>
         
         <nav class="main-nav">
             <a href="index_zh.html" class="">首页</a>
@@ -387,7 +411,7 @@
         </div>
 
         <div class="info-card">
-            <h2>这款纸牌游戏AI为何强大</h2>
+            <h2 class="ex-h2" data-niv="2">塔罗纸牌游戏AI的实力</h2>
             <ul>
                 <li><strong>零违规：</strong> 每一张出牌都符合塔罗牌规则。</li>
                 <li><strong>深思熟虑的叫牌：</strong> 当庄之前，它会像老练玩家一样评估手牌。</li>
@@ -402,18 +426,18 @@
         </div>
 
         <div class="info-card">
-            <h2>始终遵守规则的玩家</h2>
+            <div class="ex-h2" data-niv="2">始终遵守规则的玩家</div>
             <p>每次出牌前，AI只考虑规则允许的牌：<strong>跟出所领的花色</strong>，无法跟出时<strong>出王牌毙牌</strong>，必须时<strong>压上更大的王牌</strong>。它从不出违规的牌，与它对局就和在真实牌桌上一模一样。</p>
         </div>
 
         <div class="info-card">
-            <h2>深思熟虑的叫牌</h2>
+            <h3 class="ex-h2" data-niv="2">深思熟虑的塔罗纸牌游戏叫牌</h3>
             <p>在决定是否当庄时，AI会像老练玩家一样审视手牌：它的<strong>Bout</strong>、<strong>王牌的数量与大小</strong>、<strong>国王与王后</strong>、<strong>长套花色</strong>、<strong>缺门与单张</strong>。据此，它会选择合适的契约——从Petite到Garde contre——或者选择不叫。</p>
             <p>它也会提防<strong>保护不足的小牌</strong>：如果用来保护它的王牌太少，小牌可能被吃掉，AI在决定叫牌前会考虑这一点。</p>
         </div>
 
         <div class="info-card">
-            <h2>老练玩家般的叫王与扣牌</h2>
+            <div class="ex-h2" data-niv="2">老练玩家般的叫王与扣牌</div>
             <p>在5人局中，当庄的AI会<strong>叫自己最长花色中、自己手上没有的那张国王</strong>：借助自身优势，并迫使其他人在该花色上动用王牌。只有在别无选择时才会叫自己。扣牌时，它的做法如下：</p>
             <ul>
                 <li><strong>提前制造缺门：</strong> 先扣掉最短的花色，为自己创造缺门以便毙牌。</li>
@@ -424,7 +448,7 @@
         </div>
 
         <div class="info-card">
-            <h2>完整记住整局牌</h2>
+            <h4 class="ex-h2" data-niv="2">记忆完整的塔罗纸牌游戏AI</h4>
             <p>在每一局中，AI都会记录一位顶尖玩家心中所记的一切。下一局开始时，一切清零。</p>
             <ul>
                 <li><strong>已出的牌：</strong> 从第一墩起打出的所有牌。因此它知道每种花色还有哪些牌未出现，并能认出<strong>最大牌</strong>。</li>
@@ -437,7 +461,7 @@
         </div>
 
         <div class="info-card">
-            <h2>每墩都算概率</h2>
+            <div class="ex-h2" data-niv="2">每墩都算概率</div>
             <p>凭借记忆，AI在出牌前会计算：</p>
             <ul>
                 <li><strong>被毙的风险：</strong> 已缺该花色但仍有王牌的玩家一定会毙牌；否则，AI会结合该玩家爱毙牌的倾向，估算他手上没有任何未出现牌的概率。</li>
@@ -447,7 +471,7 @@
         </div>
 
         <div class="info-card">
-            <h2>精通小牌</h2>
+            <div class="ex-h2" data-niv="2">精通小牌</div>
             <ul>
                 <li><strong>王牌多的手牌：</strong> 只要计算显示机会很大，它就把小牌留到<strong>最后一墩</strong>：它会比较自己的王牌与对手手中尚未出现的王牌。</li>
                 <li><strong>王牌少，或风险增大时：</strong> 它会尽早<strong>救下小牌</strong>，把它塞进一个稳赢的墩里。</li>
@@ -456,7 +480,7 @@
         </div>
 
         <div class="info-card">
-            <h2>一个会学习你习惯的AI</h2>
+            <h5 class="ex-h2" data-niv="2">学习你习惯的塔罗纸牌游戏AI</h5>
             <p>一局又一局，AI观察每位玩家的打法并建立档案，按所担任的角色分类：庄家、防守方或同伴。</p>
             <p>此外，它还为每位玩家建立<strong>整体档案</strong>：当庄频率、偏好的契约、激进程度、毙牌倾向、成功率。</p>
             <p>一个习惯只有在<strong>被观察到足够多次</strong>后才会计入，而且<strong>越近期的情况权重越大</strong>：改变风格的玩家很快会被重新评估，仅凭一局绝不会被贴上标签。</p>
@@ -478,13 +502,13 @@
         </div>
 
         <div class="info-card">
-            <h2>中性牌上7%的人性化因素</h2>
+            <div class="ex-h2" data-niv="2">中性牌上7%的人性化因素</div>
             <p>总是打出完美一手的AI容易被看穿，对战起来也不够有趣。因此，在<strong>约7%的决策中</strong>，哥特塔罗的AI会像真人玩家一样，打出另一张小牌而不是最佳的那张。</p>
             <p>这种人性化因素只涉及<strong>中性牌</strong>：<strong>绝不会</strong>是有分值的牌、王牌、小牌或愚者，也绝不会是改变该墩赢家的一手。AI让打法有所变化，却从不白送分给对手。</p>
         </div>
 
         <div class="info-card">
-            <h2>锦标赛中的自适应难度</h2>
+            <div class="ex-h2" data-niv="2">锦标赛中的自适应难度</div>
             <p>在锦标赛之外，AI以全力出战，只保留7%的人性化因素。在<strong>周末锦标赛</strong>中，机器人的水平取决于玩家的类别，该类别由服务器根据其<strong>胜率</strong>分配。</p>
             <div class="table-defile"><table>
                 <tr><th scope="col">类别</th><th scope="col">分配条件</th><th scope="col">该桌机器人随机出牌的比例</th></tr>
@@ -496,14 +520,14 @@
         </div>
 
         <div class="info-card">
-            <h2>关于AI的常见问题</h2>
-            <h3>可以一个人和电脑玩塔罗牌吗？</h3>
+            <h6 class="ex-h2" data-niv="2">塔罗纸牌游戏AI问答</h6>
+            <div class="ex-h3" data-niv="3">可以一个人和电脑玩塔罗牌吗？</div>
             <p>可以。空位由AI补上：你可以在Android手机或平板上独自完整地玩一局3人、4人或5人的塔罗牌。</p>
-            <h3>AI能看到我的牌吗？</h3>
+            <div class="ex-h3" data-niv="3">AI能看到我的牌吗？</div>
             <p>不能。它只知道自己的手牌和所有人都能看到的牌；它的推理和真人玩家一样，来自已经打出的牌墩。</p>
-            <h3>AI会根据我的水平调整吗？</h3>
+            <div class="ex-h3" data-niv="3">AI会根据我的水平调整吗？</div>
             <p>在锦标赛中会：机器人的水平取决于你的类别，而类别根据你的胜率计算。锦标赛之外，AI以全力出战，约有7%的出牌是刻意不完美的。</p>
-            <h3>我的出牌习惯会被发送到网上吗？</h3>
+            <div class="ex-h3" data-niv="3">我的出牌习惯会被发送到网上吗？</div>
             <p>不会。你的习惯档案保存在你的设备上。只有你打过和赢下的局数会发送到服务器，用于确定你的锦标赛类别。</p>
         </div>
 

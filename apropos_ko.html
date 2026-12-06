@@ -159,6 +159,14 @@
     }
     </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -193,6 +201,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -241,6 +256,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -311,6 +333,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -319,11 +342,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>고딕 타로 카드 게임 소개</h1>
+<h1 class="ex-h1" data-niv="1">고딕 타로 카드 게임 소개</h1>
 <nav class="main-nav">
 <a class="" href="index_ko.html">홈 / 게임</a>
 <a class="" href="regles_ko.html">타로 규칙</a>
@@ -351,31 +375,31 @@
 </header>
 <main>
 <div class="info-card">
-<h2>고딕 타로 2026 프로젝트</h2>
+<h2 class="ex-h2" data-niv="2">타로 카드 게임 프로젝트 Tarot Gothique 2026</h2>
 <p><strong>Cyril Darbost</strong>가 기획, 개발, 출시한 <strong>고딕 타로 2026</strong>은 스마트폰과 태블릿에서 흠잡을 데 없는 기술 성능을 보장하면서, 강렬하고 어둡고 정성스러운 시각적 개성을 갖춘 전통 카드 게임을 선보이고 싶다는 바람에서 탄생했습니다.</p>
             <figure class="section-photo"><picture><source srcset="jeux-video.webp" type="image/webp"><img src="jeux-video.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="고딕 타로 비디오 게임: 사신이 낫으로 카드를 베는 장면"></picture><figcaption>고딕 타로 비디오 게임: 사신이 낫으로 카드를 베는 장면</figcaption></figure>
 <p>이 프로젝트는 인공지능을 상대로 하는 매끄러운 싱글 게임 엔진, 실시간 멀티플레이 시스템, 그리고 타로 애호가를 위해 설계된 몰입형 사용자 경험을 결합합니다.</p>
 <p><strong>Tarot 2026</strong>은 안드로이드용 소셜 타로 게임입니다: 스마트폰과 태블릿용 <strong>안드로이드 모바일 앱</strong>으로, <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" target="_blank">Google Play</a>에서 무료로 제공됩니다.</p>
 </div>
 <div class="info-card">
-<h2>제작자 및 퍼블리셔</h2>
+<h3 class="ex-h2" data-niv="2">타로 카드 게임 제작자</h3>
 <p>고딕 타로 2026은 Cyril Darbost가 전적으로 만들고 개발하고 출시했습니다. 질문, 제안, 버그 신고는 <a href="mailto:babylone.ch@gmail.com">babylone.ch@gmail.com</a> 또는 <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>으로 보내 주세요.</p>
 </div>
 <div class="info-card">
-<h2>안정성을 위해 만든 모바일 게임 앱</h2>
+<h4 class="ex-h2" data-niv="2">안정성을 위해 만든 모바일 타로 카드 게임</h4>
 <p>고딕 타로 2026은 Flutter로 개발되었으며 계정, 점수, 실시간 멀티플레이 테이블에 Supabase를 사용합니다. 앱은 안드로이드 스마트폰과 태블릿에서 실행되고, 15개 언어를 제공하며, Google Play에서 이용할 수 있습니다.</p>
 </div>
 <div class="info-card">
-<h2>자주 묻는 질문 (FAQ)</h2>
-<h3>앱은 무료인가요?</h3>
+<h5 class="ex-h2" data-niv="2">고딕 타로 카드 게임 FAQ</h5>
+<div class="ex-h3" data-niv="3">앱은 무료인가요?</div>
 <p>네, 다운로드와 플레이가 무료입니다. 온라인 테이블에서는 게임으로 얻은 칩을 사용하며, 칩과 꾸미기 아이템은 선택적인 인앱 구매로도 제공됩니다.</p>
-<h3>어떤 기기에서 플레이할 수 있나요?</h3>
+<div class="ex-h3" data-niv="3">어떤 기기에서 플레이할 수 있나요?</div>
 <p>Tarot Gothique 2026은 <strong>Android</strong>(<a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>를 통해 스마트폰과 태블릿), <a href="jouer/">웹 브라우저</a>에서 바로, 그리고 <a href="linux_en.html">Linux</a>에서 즐길 수 있으며, Windows PC 버전도 출시되었습니다(9,90 €). 게임과 이 사이트는 15개 언어로 제공됩니다.</p>
-<h3>개발자에게 어떻게 연락하나요?</h3>
+<div class="ex-h3" data-niv="3">개발자에게 어떻게 연락하나요?</div>
 <p>Cyril Darbost에게 연락하세요: <a href="mailto:babylone.ch@gmail.com">babylone.ch@gmail.com</a> 또는 <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>. 커뮤니티 Discord 서버에서 다른 플레이어들과 대화할 수도 있습니다.</p>
 </div>
 <div class="info-card">
-<h2>감사의 말과 음악 크레딧</h2>
+<h6 class="ex-h2" data-niv="2">타로 카드 게임 음악</h6>
 <p>앱의 음악은 Alex-Productions가 작곡했습니다:</p>
 <ul>
 <li><strong>“Slice”</strong> – 환영 음악. 출처: <a href="https://onsound.eu" rel="noopener" target="_blank">onsound.eu</a>.</li>

@@ -65,6 +65,14 @@
     <!-- Données structurées Schema.org -->
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://tarot-gothique-2026.com/ecole-du-tarot_ja.html#page", "url": "https://tarot-gothique-2026.com/ecole-du-tarot_ja.html", "name": "タロット学校：無料でタロットの遊び方を学ぶ", "description": "タロット学校でフランス式タロットを一歩ずつ学習。タロットのルール、コントラクト、得点計算、解説付きレッスンとガイド付き対局でタロットを始めましょう。", "inLanguage": "ja", "isPartOf": {"@id": "https://tarot-gothique-2026.com/#site"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tarot Gothique 2026", "item": "https://tarot-gothique-2026.com/index_ja.html"}, {"@type": "ListItem", "position": 2, "name": "タロット学校：タロットの遊び方を一歩ずつ学ぶ", "item": "https://tarot-gothique-2026.com/ecole-du-tarot_ja.html"}]}, {"@type": "Article", "headline": "タロット学校：無料でタロットの遊び方を学ぶ", "description": "タロット学校でフランス式タロットを一歩ずつ学習。タロットのルール、コントラクト、得点計算、解説付きレッスンとガイド付き対局でタロットを始めましょう。", "inLanguage": "ja", "datePublished": "2026-11-25", "dateModified": "2026-11-25", "image": "https://tarot-gothique-2026.com/jeux-de-tarot.jpg", "author": {"@type": "Person", "name": "Cyril Darbost"}, "mainEntityOfPage": "https://tarot-gothique-2026.com/ecole-du-tarot_ja.html"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "タロット学校は無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。レッスンもガイド付き対局もトークンは不要で、統計にも記録されません。"}}, {"@type": "Question", "name": "タロットの遊び方を覚えるのにどのくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "基本ルールは数回のディールで理解できます。いつテーカーになるか、どう守るかを身につけるには、もう少し練習が必要です。"}}, {"@type": "Question", "name": "アプリのインストールは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。学校はパソコン、タブレット、スマートフォンのブラウザで開けます。インターネット接続が必要です。"}}, {"@type": "Question", "name": "エクスキューズは必ず手元に残りますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。最後のトリックで出すと、シュレムの場合を除き、そのトリックを取った側のものになります。"}}]}]}</script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -99,6 +107,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -150,6 +165,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -226,6 +248,7 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -236,19 +259,22 @@
         .page-longue .rules-card{display:block;margin:0 0 .9rem;padding:1rem 1.2rem}
         .page-longue .rules-card p,.page-longue .rules-card li{font-size:1rem;line-height:1.6}
         .page-longue h3{color:var(--primary-gold);font-size:1.02rem;margin:.8rem 0 .2rem}
+.page-longue .ex-h3 {color:var(--primary-gold);font-size:1.02rem;margin:.8rem 0 .2rem}
         .page-longue ol{color:var(--text-muted);padding-inline-start:1.3rem;line-height:1.6}
         .page-longue .rules-card a{color:var(--primary-gold)}
         .page-longue .rules-card a.cta-ecole{display:inline-block;margin:.5rem 0;padding:.8rem 1.3rem;border-radius:8px;background:#d4af37;color:#14100a;font-weight:bold;text-decoration:none}
         .code-promo{display:inline-block;font-size:1.7rem;font-weight:bold;letter-spacing:.12em;color:#f3d060;border:2px dashed #d4af37;border-radius:8px;padding:.4rem 1rem;margin:.3rem 0;user-select:all}
         .prix-noel{font-size:1.8rem;color:#f3d060;font-weight:bold}.prix-noel s{color:#cbd5e1;font-size:1.2rem;font-weight:normal;margin-inline-end:.6rem}
         [dir=rtl] .rules-card h2{border-left:0;padding-left:0;border-right:4px solid var(--primary-gold);padding-right:.5rem}
+[dir=rtl] .rules-card .ex-h2 {border-left:0;padding-left:0;border-right:4px solid var(--primary-gold);padding-right:.5rem}
         .table-defile{overflow-x:auto}
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body class="page-longue">
     <header>
-        <h1>タロット学校：タロットの遊び方を一歩ずつ学ぶ</h1>
+        <h1 class="ex-h1" data-niv="1">タロットカードゲームのスクール：一歩ずつ学ぶ</h1>
         
         <nav class="main-nav">
             <a href="index_ja.html" class="">ホーム</a>
@@ -277,63 +303,63 @@
     
     </header>
     <main>
-<section class="rules-card"><h2>ゲームに組み込まれた学校でタロットの遊び方を学ぶ</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">ゲームに組み込まれた学校でタロットの遊び方を学ぶ</div>
 <p>分厚いルールブックを読み解いたり、慣れた人たちのテーブルを待たせたりせずに、<strong>タロットの遊び方を学び</strong>たいと思いませんか。Tarot Gothique 2026の<strong>タロット学校</strong>は、まさにそのために作られました。学校はゲームそのものの中にあります。ルールを読み、テーブルの上で確認し、実際のディールで試すことができます。無料で、賭けもトークンも必要なく、統計には何も記録されません。</p>
 <p>このページでは<strong>タロット学習</strong>の二つの要素をまとめました。学校のしくみと、3人・4人・5人で遊ぶフランス式の基本的な<strong>タロットのルール</strong>です。</p>
 <p><a class="cta-ecole" href="jouer/">ゲーム内のタロット学校を開く</a></p>
 </section>
-<section class="rules-card"><h2>タロット学校のしくみ</h2>
+<section class="rules-card"><h2 class="ex-h2" data-niv="2">タロットカードゲームのスクールの仕組み</h2>
 <p>ゲームのホーム画面で「École」のタイルをタップしてください。三つの学習メニューが用意されています。</p>
 <ul><li><strong>カードの価値</strong>：テーブル上で進むアニメーション付きのレッスンです。配り方、Bout、絵札、低いカード、そして合計91点までを順に説明します。</li><li><strong>ガイド付き対局</strong>：手札とビッドがあらかじめ用意された、1ディールずつの11のシナリオです。攻撃側が五つ、守備側が三つ、弱い手や平均的な手が三つあります。</li><li><strong>練習問題カード</strong>：実際の手札と一つの問題が示され、見たいときに解説付きの答えを表示できます。</li></ul>
 <p>学校のレッスンと吹き出しは、現在フランス語で書かれています。このページでは同じ基礎を日本語で説明しているので、カードを見ながら内容を追うことができます。</p>
 </section>
-<section class="rules-card"><h2>すべてのトリックを解説する学習用AI</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">すべてのトリックを解説する学習用AI</div>
 <p>ガイド付き対局では、おすすめのカードが手札の中で点滅し、その理由が一文で示されます。それでも選ぶのはあなたです。別のカードを出すと、相手に渡してしまう点や、危険にさらされるプチなど、そのカードによって何が変わるのかを吹き出しが説明します。</p>
 <p>各トリックの後の計算は、ゲームエンジンの結果をそのまま使います。あなたの選択が助言と違う場合、トリックの他のカードが同じだったとして、おすすめのカードならどうなっていたかを見ることもできます。このAIは明確な遊び方のルールに基づいています。先生の代わりにはなりませんが、辛抱強く、いつでも利用できます。</p>
 </section>
-<section class="rules-card"><h2>フランス式タロットのカード</h2>
+<section class="rules-card"><h3 class="ex-h2" data-niv="2">フランス式タロットカードゲームのカード</h3>
 <p><strong>フランス式タロット</strong>では78枚のカードを使います。14枚ずつの四つのスート（1から10、ジャック、ナイト、クイーン、キング）、番号付きの切り札21枚、そしてエクスキューズです。ゲームの中心になるのは、プチ（切り札の1）、切り札の21、エクスキューズの3枚です。これらを<strong>Bout</strong>と呼び、獲得した枚数によって必要な点数が決まります。</p>
 <div class="table-defile"><table class="rules-table"><tr><th>カード</th><th>価値</th></tr><tr><td>Boutまたはキング</td><td>4.5点</td></tr><tr><td>クイーン</td><td>3.5点</td></tr><tr><td>ナイト</td><td>2.5点</td></tr><tr><td>ジャック</td><td>1.5点</td></tr><tr><td>その他のカード</td><td>0.5点</td></tr></table></div>
 </section>
-<section class="rules-card"><h2>配り方と犬</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">配り方と犬</div>
 <p>一部のカードは裏向きのまま脇に置かれます。これを犬（<em>chien</em>）と呼びます。枚数はプレイヤーの人数によって変わります。</p>
 <div class="table-defile"><table class="rules-table"><tr><th>人数</th><th>1人の枚数</th><th>犬</th></tr><tr><td>3</td><td>24</td><td>6</td></tr><tr><td>4</td><td>18</td><td>6</td></tr><tr><td>5</td><td>15</td><td>3</td></tr></table></div>
 </section>
-<section class="rules-card"><h2>ビッドとコントラクト</h2>
+<section class="rules-card"><h4 class="ex-h2" data-niv="2">タロットカードゲームのビッドとコントラクト</h4>
 <p>各プレイヤーはパスするか、前の人より高いコントラクトを宣言します。最も高く宣言した人がテーカーとなり、ディフェンス側と対戦します。</p>
 <div class="table-defile"><table class="rules-table"><tr><th>コントラクト</th><th>犬</th><th>倍率</th></tr><tr><td>Petite</td><td>公開され、テーカーが取る</td><td>× 1</td></tr><tr><td>Garde</td><td>公開され、テーカーが取る</td><td>× 2</td></tr><tr><td>Garde sans</td><td>伏せたまま、テーカーの得点</td><td>× 4</td></tr><tr><td>Garde contre</td><td>伏せたまま、ディフェンスの得点</td><td>× 6</td></tr></table></div>
 <p>PetiteとGardeでは、テーカーは犬を手札に加え、同じ枚数を捨てます。キングとBoutは捨てられず、切り札は他に選択肢がない場合に限られます。捨てたカードはテーカーの得点に数えます。</p>
 </section>
-<section class="rules-card"><h2>トリックの進め方：フォロー、切り札、上乗せ</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">トリックの進め方：フォロー、切り札、上乗せ</div>
 <ul><li>求められたスートがあれば、必ず<strong>そのスートを出します</strong>。</li><li>なければ<strong>切り札を出します</strong>。</li><li>切り札を出すときは、できる限り、場に出ている最も強い切り札より<strong>強いものを出します</strong>。</li><li>スートも切り札もなければ、好きなカードを出せます。</li></ul>
 <p>ゲームは出せるカードだけを受け付けます。初心者にとって心強い安全策です。</p>
 </section>
-<section class="rules-card"><h2>エクスキューズと最後のトリック</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">エクスキューズと最後のトリック</div>
 <p>エクスキューズは、求められたスートを持っていても、ほぼいつでも出せます。トリックには勝てませんが、出した側の手元に残ります。Tarot Gothiqueでは、代わりのカードを渡す必要はありません。</p>
 <p><strong>最後のトリックにはご注意ください。</strong>そこで出したエクスキューズは、トリックを取った側のものになります。長く持ちすぎると、Bout一枚と4.5点を失うことがあります。例外は一つだけです。他のトリックをすべて取った側は、エクスキューズを出すことでこのトリックも取り、シュレムを達成します。</p>
 </section>
-<section class="rules-card"><h2>得点の数え方</h2>
+<section class="rules-card"><h5 class="ex-h2" data-niv="2">スクールで学ぶタロットカードゲームの点数</h5>
 <p>テーカーは、取ったトリックと捨てたカードの点を合計し、自分の目標点と比べます。</p>
 <div class="table-defile"><table class="rules-table"><tr><th>獲得したBout</th><th>必要な点数</th></tr><tr><td>3</td><td>36</td></tr><tr><td>2</td><td>41</td></tr><tr><td>1</td><td>51</td></tr><tr><td>0</td><td>56</td></tr></table></div>
 <p>ディールの価値は、（25＋目標との差）×倍率です。4人の例では、Gardeで宣言し、Boutが2枚、47点だったとします。必要な点は41点なので差は6、つまり（25＋6）×2＝62です。ディフェンス側はそれぞれ62点を失い、テーカーは186点を得ます。</p>
 </section>
-<section class="rules-card"><h2>ポワニェ、プチ・オ・ブー、シュレム</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">ポワニェ、プチ・オ・ブー、シュレム</div>
 <ul><li><strong>プチ・オ・ブー</strong>：最後のトリックをプチで取ると10点を獲得し、コントラクトの倍率が掛かります。</li><li><strong>ポワニェ</strong>（ひと握り）：プレイの前に多くの切り札を見せることです。シングルは20点、ダブルは30点、トリプルは40点。4人では切り札が10枚、13枚、15枚、3人では13枚、15枚、18枚、5人では8枚、10枚、13枚必要です。このボーナスに倍率は掛からず、ディールに勝った側が受け取ります。</li><li><strong>シュレム</strong>（<em>chelem</em>）：すべてのトリックを取ること。宣言して達成すれば400点、宣言なしなら200点、宣言して失敗するとマイナス200点です。</li></ul>
 </section>
-<section class="rules-card"><h2>3人、4人、5人のどれを選ぶ？</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">3人、4人、5人のどれを選ぶ？</div>
 <p>最も伝統的な<strong>4人</strong>では、テーカーが3人のディフェンスと戦います。初めての方に最適です。<strong>3人</strong>では24枚の手札が長く、切り札も多くなるため、高いコントラクトがよく見られます。</p>
 <p><strong>5人</strong>では、テーカーがキングを一枚指名します。そのキングを持つ人が秘密のパートナーになります。テーカーは2人分、パートナーは1人分の得点です。自分が持つキングを指名すると、4人を相手に一人で戦います。このゲームでは、最初のトリックで指名されたキングのスートを出すことはできません。ただし、そのキング自体でリードする場合は例外です。</p>
 </section>
-<section class="rules-card"><h2>初心者によくある五つの間違い</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">初心者によくある五つの間違い</div>
 <ul><li><strong>キングだけを頼りに宣言する。</strong>切り札がなければ取られてしまいます。まずBoutと切り札の枚数を確認しましょう。</li><li><strong>切り札を数え忘れる。</strong>切り札は21枚です。数えていれば、プチが危険になる時が分かります。</li><li><strong>プチを早く出しすぎる。</strong>より強い切り札なら何でもプチを取れるため、Boutが相手に渡ります。</li><li><strong>結果の分からないトリックに高い点を出す。</strong>守備では、味方が確実に取れるときにクイーンやキングを出しましょう。</li><li><strong>習慣でエクスキューズを残しておく。</strong>終盤の前に、いつ出すかを決めておきましょう。</li></ul>
 </section>
-<section class="rules-card"><h2>タロット学習の始め方</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">タロット学習の始め方</div>
 <ol><li>カードの価値のレッスンを見ましょう。</li><li>攻撃側、次に守備側のガイド付き対局を一回ずつ遊びましょう。</li><li>ソロモードで、AIを相手に4人のディールを試しましょう。</li><li>得点表を読み返しましょう。上達への一番の近道です。</li></ol>
 <p>今すぐ<strong>タロットを遊ぶ</strong>には、何もインストールせずにブラウザでゲームを開いてください。詳しい<a href="regles_ja.html">タロットのルール</a>や、<a href="ia-tarot_ja.html">ゲームのAI</a>のページもご覧いただけます。</p>
 <p><a class="cta-ecole" href="jouer/">ゲーム内のタロット学校を開く</a></p>
 </section>
-<section class="rules-card"><h2>タロット学校についてのよくある質問</h2>
-<h3>タロット学校は無料ですか？</h3><p>はい。レッスンもガイド付き対局もトークンは不要で、統計にも記録されません。</p><h3>タロットの遊び方を覚えるのにどのくらいかかりますか？</h3><p>基本ルールは数回のディールで理解できます。いつテーカーになるか、どう守るかを身につけるには、もう少し練習が必要です。</p><h3>アプリのインストールは必要ですか？</h3><p>いいえ。学校はパソコン、タブレット、スマートフォンのブラウザで開けます。インターネット接続が必要です。</p><h3>エクスキューズは必ず手元に残りますか？</h3><p>いいえ。最後のトリックで出すと、シュレムの場合を除き、そのトリックを取った側のものになります。</p>
+<section class="rules-card"><h6 class="ex-h2" data-niv="2">タロットカードゲームのスクールQ&amp;A</h6>
+<div class="ex-h3" data-niv="3">タロット学校は無料ですか？</div><p>はい。レッスンもガイド付き対局もトークンは不要で、統計にも記録されません。</p><div class="ex-h3" data-niv="3">タロットの遊び方を覚えるのにどのくらいかかりますか？</div><p>基本ルールは数回のディールで理解できます。いつテーカーになるか、どう守るかを身につけるには、もう少し練習が必要です。</p><div class="ex-h3" data-niv="3">アプリのインストールは必要ですか？</div><p>いいえ。学校はパソコン、タブレット、スマートフォンのブラウザで開けます。インターネット接続が必要です。</p><div class="ex-h3" data-niv="3">エクスキューズは必ず手元に残りますか？</div><p>いいえ。最後のトリックで出すと、シュレムの場合を除き、そのトリックを取った側のものになります。</p>
 </section>
 </main>
     <footer>

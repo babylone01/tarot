@@ -174,6 +174,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -208,6 +216,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -259,6 +274,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -335,17 +357,19 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>3, 4 ve 5 oyunculu tarot kart oyunu kuralları: gotik tarot rehberi</h1>
+<h1 class="ex-h1" data-niv="1">3, 4 ve 5 kişilik tarot kart oyunu kuralları</h1>
 <nav class="main-nav">
 <a class="" href="index_tr.html">Ana sayfa / Oyun</a>
 <a class="active" href="regles_tr.html">Tarot kuralları</a>
@@ -373,11 +397,11 @@
 </header>
 <main>
 <div class="rules-card wide">
-<h2>Tarot kart oyununu birkaç dakikada öğrenin</h2>
+<h2 class="ex-h2" data-niv="2">Tarot kart oyununu birkaç dakikada öğrenin</h2>
 <p>Bu sayfa bir Gotik Tarot oyunu oynamak için gereken her şeyi bir araya getirir: oyuncu sayısına göre kart sayısı, gotik varyanta özgü kurallar, her kartın değeri ve Bouts'a göre gereken puanlar. Android mobil uygulamasındaki ilk oyunlarınızda elinizin altında bulundurun.</p>
 </div>
 <div class="rules-card">
-<h2>1. Oyuncu sayısına göre farklar (3, 4, 5 oyuncu)</h2>
+<div class="ex-h2" data-niv="2">1. Oyuncu sayısına göre farklar (3, 4, 5 oyuncu)</div>
 <ul>
 <li><strong>3 oyuncu:</strong> oyuncu başına 24 kart, köpekte 6 kart. Herkes diğer ikisine karşı kendisi için oynar.</li>
 <li><strong>4 oyuncu:</strong> oyuncu başına 18 kart, köpekte 6 kart. Savunmaya karşı klasik tek başına oyun.</li>
@@ -386,7 +410,7 @@
             <figure class="section-photo"><picture><source srcset="jeux-de-cartes.webp" type="image/webp"><img src="jeux-de-cartes.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Kart oyunu: 5 oyunculu tarotta papaz çağrısı, dört papaz masanın ortasında"></picture><figcaption>Kart oyunu: 5 oyunculu tarotta papaz çağrısı, dört papaz masanın ortasında</figcaption></figure>
 </div>
 <div class="rules-card">
-<h2>2. Gotik varyanta özgü kurallar</h2>
+<h3 class="ex-h2" data-niv="2">Tarot kart oyununun gotik varyantı</h3>
 <ul>
 <li><strong>Çağrılan renk kuralı:</strong> çağrılan papazın rengi ilk elde oynanamaz, <em>eli açan oyuncu o papaza sahip değilse ve onu doğrudan oynamıyorsa</em>.</li>
 <li><strong>Son elde Excuse:</strong> Excuse son elde oynanırsa, o eli kazanan tarafa gider. İstisna: bir chelem (şlem) sırasında, şlemi yapan tarafın son elde oynadığı Excuse o eli kazanır.</li>
@@ -394,7 +418,7 @@
 </ul>
 </div>
 <div class="rules-card">
-<h2>3. Tarot kartlarının değeri (el sayımı)</h2>
+<div class="ex-h2" data-niv="2">3. Tarot kartlarının değeri (el sayımı)</div>
 <p>El sonunda kartlar ikişer ikişer sayılır (bir yüksek kart + bir düşük kart):</p>
 <table class="rules-table">
 <tr><th>Kart türü</th><th>Puan değeri</th></tr>
@@ -407,7 +431,7 @@
 </table>
 </div>
 <div class="rules-card">
-<h2>4. Kontratlar ve gereken Bouts</h2>
+<div class="ex-h2" data-niv="2">4. Kontratlar ve gereken Bouts</div>
 <p>Alıcı, kazandığı Bouts'a (1, 21, Excuse) bağlı belirli bir puan eşiğine ulaşmalıdır:</p>
 <ul>
 <li><strong>3 Bout ile:</strong> en az 36 puan gerekir.</li>
@@ -417,7 +441,7 @@
 </ul>
 </div>
 <div class="rules-card wide">
-<h2>5. Kontratlar: Petite, Garde, Garde sans, Garde contre</h2>
+<h4 class="ex-h2" data-niv="2">Gotik tarot kart oyununda kontratlar</h4>
 <p>İhale sırasında her oyuncu ya pas der ya da bir öncekinden yüksek bir kontrat ilan eder. Kontrat ne kadar yüksekse, el o kadar değerli (ya da pahalı) olur:</p>
 <table class="rules-table">
 <tr><th>Kontrat</th><th>Köpek</th><th>Çarpan</th></tr>
@@ -428,7 +452,7 @@
 </table>
 </div>
 <div class="rules-card wide">
-<h2>6. Bir elin akışı</h2>
+<div class="ex-h2" data-niv="2">6. Bir elin akışı</div>
 <ol>
 <li><strong>Dağıtım:</strong> kartlar dağıtılır ve köpeği oluşturmak için birkaç kart ayrılır.</li>
 <li><strong>İhale:</strong> her oyuncu almak isteyip istemediğini söyler; en yüksek teklif alıcıyı belirler.</li>
@@ -439,7 +463,7 @@
             <figure class="section-photo"><picture><source srcset="divertissement.webp" type="image/webp"><img src="divertissement.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="5 oyunculu bir tarot oyununda kartların dağıtılması"></picture><figcaption>5 oyunculu bir tarot oyununda kartların dağıtılması</figcaption></figure>
 </div>
 <div class="rules-card wide">
-<h2>7. Tarotta puanlar nasıl sayılır</h2>
+<h5 class="ex-h2" data-niv="2">Tarot kart oyununda puan sayma</h5>
 <p>El sonunda alıcının (5 oyuncuda ortağıyla birlikte) ellerindeki puanları, attığı kartlar dâhil toplayın. Bu toplamı kazanılan Bout sayısının belirlediği hedefle karşılaştırın: aradaki farka marj denir.</p>
             <figure class="section-photo portrait"><picture><source srcset="applications.webp" type="image/webp"><img src="applications.jpg" width="720" height="1600" loading="lazy" decoding="async" alt="Tarot Gothique 2026 tarot uygulamasında bir elin tam puan tablosu"></picture><figcaption>Tarot Gothique 2026 tarot uygulamasında bir elin tam puan tablosu</figcaption></figure>
 <ul>
@@ -451,14 +475,14 @@
 <p>Gotik Tarot'ta bu hesabı uygulama sizin yerinize yapar ve her elin sonunda puan tablosunda gösterir.</p>
 </div>
 <div class="rules-card wide">
-<h2>8. Petit au bout, poignée'ler ve primler</h2>
+<div class="ex-h2" data-niv="2">8. Petit au bout, poignée'ler ve primler</div>
 <ul>
 <li><strong>Petit au bout:</strong> son eli Petit (kozun 1'i) ile kazanan taraf, kontratla çarpılan 10 puanlık bir prim alır. Bu taraf eli kaybetse bile geçerlidir.</li>
 <li><strong>Poignée (koz destesi):</strong> çok kozu olan bir oyuncu ilk kartını oynamadan önce bunları gösterebilir. Gotik Tarot'ta prim tek poignée için 20, çift için 30 ve üçlü için 40 puandır. Kontratla çarpılmaz ve diğer taraf göstermiş olsa bile eli kazanan tarafa gider. Eliniz uygun olur olmaz uygulama “Poignée ilan et” düğmesini gösterir.</li>
 </ul>
 </div>
 <div class="rules-card wide">
-<h2>9. Kazanç tablosu</h2>
+<div class="ex-h2" data-niv="2">9. Kazanç tablosu</div>
 <p>Aşağıdaki tablo her bahis için kazançları gösterir.</p>
 <table class="rules-table">
 <tr><th>Bahis</th><th>Kazanç</th></tr>
@@ -469,14 +493,14 @@
 </table>
 </div>
 <div class="rules-card wide">
-<h2>Tarot kuralları hakkında sık sorulan sorular</h2>
-<h3>Tarotta her oyuncu kaç kart alır?</h3>
+<h6 class="ex-h2" data-niv="2">Tarot kart oyunu kuralları hakkında sorular</h6>
+<div class="ex-h3" data-niv="3">Tarotta her oyuncu kaç kart alır?</div>
 <p>3 oyuncuda herkes 24 kart alır ve 6 kart köpeği oluşturur. 4 oyuncuda kişi başı 18 kart ve köpekte 6 kart. 5 oyuncuda kişi başı 15 kart ve köpekte 3 kart.</p>
-<h3>Tarotta puanlar nasıl sayılır?</h3>
+<div class="ex-h3" data-niv="3">Tarotta puanlar nasıl sayılır?</div>
 <p>Alıcının ellerindeki puanları toplayın ve Bouts'ının belirlediği hedefle (56, 51, 41 ya da 36 puan) karşılaştırın. El daha sonra 25 puan artı marj değerindedir ve kontratla çarpılır: Petite için 1, Garde için 2, Garde sans için 4 ve Garde contre için 6.</p>
-<h3>Petit au bout nedir?</h3>
+<div class="ex-h3" data-niv="3">Petit au bout nedir?</div>
 <p>Son eli kozun 1'i olan Petit ile kazanmak demektir. Bunu yapan taraf, eli kaybetse bile kontratla çarpılan 10 puanlık bir prim alır.</p>
-<h3>Tarot 5 kişiyle nasıl oynanır?</h3>
+<div class="ex-h3" data-niv="3">Tarot 5 kişiyle nasıl oynanır?</div>
 <p>5 oyuncuda herkes 15 kart alır ve köpekte 3 kart vardır. Alıcı bir papaz çağırır: ona sahip oyuncu gizli ortağı olur. Alıcı elin değerinin iki katını, ortağı bir katını kazanır ya da kaybeder.</p>
 <p>Pratik yapmak ister misiniz? <a href="ia-tarot_tr.html">Oyunun yapay zekâsına</a> tek başınıza meydan okuyun ya da kazananlara ayrılan <a href="divination-faucheuse_tr.html">Azrail'in kehanetini</a> keşfedin.</p>
 </div>

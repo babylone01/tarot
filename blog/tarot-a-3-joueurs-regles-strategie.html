@@ -79,6 +79,14 @@
 }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -113,6 +121,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -161,6 +176,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -231,6 +253,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -248,6 +271,7 @@
                          overflow-x: auto; white-space: pre; font-size: 0.9rem; }
         .info-card code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; }
         .info-card h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
+.info-card .ex-h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
         pre, pre code { white-space: pre-wrap; word-break: break-all; overflow-x: auto; max-width: 100%; }
     
         .article-meta { color: var(--text-muted); font-size: 0.9rem; margin: 0 0 0.8rem; opacity: 0.85; }
@@ -273,7 +297,7 @@
 <body>
 
     <header>
-        <h1>Blog Tarot Gothique 2026</h1>
+        <h1 class="ex-h1" data-niv="1">Le jeu de tarot à 3 joueurs : règles et stratégie</h1>
         <nav class="main-nav">
             <a href="../">Jeu de tarot</a>
             <a href="../regles.html">Règles du Tarot</a>
@@ -286,41 +310,40 @@
     <main>
 
         <article class="info-card">
-            <h2>Tarot à 3 joueurs : règles, différences et conseils de stratégie</h2>
             <p class="article-meta">Publié le <time datetime="2026-12-02T06:00:00+00:00">2 décembre 2026</time> par Cyril Darbost</p>
             <div class="article-corps">
 <p>On pense souvent que le tarot se joue à 4. Pourtant, la version à 3 joueurs est parfaite quand on manque d'un partenaire, et elle a un caractère bien à elle : des mains énormes, moins de surprises, et une défense qui doit s'organiser à deux.</p>
-<h2>Ce qui change à 3 joueurs</h2>
+<h2 class="ex-h2" data-niv="2">Ce qui change au jeu de tarot à 3</h2>
 <ul>
 <li><strong>24 cartes par joueur</strong> et <strong>6 cartes au chien</strong>. Chaque main contient presque un tiers du jeu.</li>
 <li><strong>Pas de partenaire</strong> : le preneur joue seul contre les deux autres, qui forment la défense.</li>
 <li><strong>Les poignées demandent plus d'atouts</strong> : 13 pour une simple, 15 pour une double et 18 pour une triple, l'Excuse comprise.</li>
 </ul>
 <p>Le reste ne change pas : mêmes contrats (Petite, Garde, Garde sans, Garde contre), mêmes seuils selon les Bouts (36, 41, 51 ou 56 points) et même formule de la donne, (25 + écart) × multiplicateur.</p>
-<h2>Le calcul des points à 3</h2>
+<h3 class="ex-h2" data-niv="2">Les points du jeu de tarot à 3</h3>
 <p>Le preneur gagne ou perd la valeur de la donne contre chacun de ses deux adversaires. Par exemple, une Garde réussie avec 2 Bouts et 47 points donne un écart de 6 : la donne vaut (25 + 6) × 2 = 62 points. Chaque défenseur perd 62 points et le preneur en gagne 124.</p>
-<h2>Pourquoi on prend plus souvent à 3</h2>
+<div class="ex-h2" data-niv="2">Pourquoi on prend plus souvent à 3</div>
 <p>Avec 24 cartes, il est courant d'avoir 8 ou 9 atouts, plusieurs rois et une couleur longue. Les mains jouables sont plus fréquentes qu'à 4, donc les enchères montent plus vite. Méfiez-vous : la défense aussi a de grosses mains, et deux défenseurs qui coopèrent peuvent faire très mal.</p>
-<h2>Conseils pour le preneur</h2>
+<h4 class="ex-h2" data-niv="2">Prendre au jeu de tarot à 3 joueurs</h4>
 <ol>
 <li><strong>Comptez les atouts.</strong> Il y en a 22 en tout, Excuse comprise. Si vous en avez 9, vos deux adversaires se partagent les 13 autres, moins ceux du chien. Savoir combien il en reste vous dit quand vos rois deviennent maîtres.</li>
 <li><strong>Faites tomber les atouts tôt</strong> si vous en avez beaucoup : une fois la défense vidée, vos couleurs longues deviennent imprenables.</li>
 <li><strong>Préparez des coupes à l'écart.</strong> Écarter une couleur entière vous permet de couper dès que la défense la joue.</li>
 </ol>
-<h2>Conseils pour la défense</h2>
+<h5 class="ex-h2" data-niv="2">Défendre au jeu de tarot à 3</h5>
 <ol>
 <li><strong>Jouez ensemble.</strong> À 3, il n'y a que deux défenseurs : quand l'un est maître d'un pli, l'autre peut y jeter ses points (on dit « charger »).</li>
 <li><strong>Chassez le Petit.</strong> Le preneur qui a le Petit sans beaucoup d'atouts aura du mal à le protéger : jouer atout le force à le sortir.</li>
 <li><strong>Gardez le contact.</strong> Rejouez la couleur de votre partenaire de défense plutôt que d'ouvrir une nouvelle couleur où le preneur peut couper.</li>
 </ol>
-<h2>S'entraîner à 3</h2>
+<h6 class="ex-h2" data-niv="2">S'entraîner au jeu de tarot à 3</h6>
 <p>Le tarot à 3 est idéal pour apprendre, car chaque donne offre beaucoup de décisions. <a href="../index.html">Tarot Gothique 2026</a> permet de jouer à 3, 4 ou 5 joueurs, contre l'intelligence artificielle ou en ligne, avec des règles et un comptage appliqués automatiquement. Le détail des règles est sur la page <a href="../regles.html">règles du jeu de tarot</a>.</p>
             </div>
             <p class="cta-linux"><a class="cta-button" href="../jouer/">Jouer gratuitement dans le navigateur</a></p>
         </article>
 
         <section class="info-card" id="commentaires">
-            <h2>Commentaires</h2>
+            <div class="ex-h2" data-niv="2">Commentaires</div>
             <div id="liste-commentaires">Chargement des commentaires…</div>
             <form id="form-commentaire" class="form-commentaire">
                 <label for="pseudo">Pseudo</label>

@@ -174,6 +174,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -208,6 +216,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -259,6 +274,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -335,17 +357,19 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>3, 4 और 5 खिलाड़ियों के टैरो कार्ड गेम के नियम: गॉथिक टैरो गाइड</h1>
+<h1 class="ex-h1" data-niv="1">3, 4 और 5 खिलाड़ियों के लिए टैरो कार्ड गेम के नियम</h1>
 <nav class="main-nav">
 <a class="" href="index_hi.html">होम / गेम</a>
 <a class="active" href="regles_hi.html">टैरो के नियम</a>
@@ -373,11 +397,11 @@
 </header>
 <main>
 <div class="rules-card wide">
-<h2>कुछ ही मिनटों में टैरो कार्ड गेम सीखें</h2>
+<h2 class="ex-h2" data-niv="2">कुछ मिनटों में टैरो कार्ड गेम सीखें</h2>
 <p>इस पेज पर गॉथिक टैरो का एक गेम खेलने के लिए ज़रूरी सब कुछ है: खिलाड़ियों की संख्या के अनुसार कार्डों की संख्या, गॉथिक संस्करण के ख़ास नियम, हर कार्ड का मूल्य और Bouts के अनुसार ज़रूरी अंक। Android मोबाइल ऐप पर अपने पहले गेम के दौरान इसे पास रखें।</p>
 </div>
 <div class="rules-card">
-<h2>1. खिलाड़ियों की संख्या के अनुसार बदलाव (3, 4, 5 खिलाड़ी)</h2>
+<div class="ex-h2" data-niv="2">1. खिलाड़ियों की संख्या के अनुसार बदलाव (3, 4, 5 खिलाड़ी)</div>
 <ul>
 <li><strong>3 खिलाड़ी:</strong> हर खिलाड़ी को 24 कार्ड, डॉग में 6। हर कोई बाक़ी दो के ख़िलाफ़ अपने लिए खेलता है।</li>
 <li><strong>4 खिलाड़ी:</strong> हर खिलाड़ी को 18 कार्ड, डॉग में 6। बचाव पक्ष के ख़िलाफ़ क्लासिक अकेला खेल।</li>
@@ -386,7 +410,7 @@
             <figure class="section-photo"><picture><source srcset="jeux-de-cartes.webp" type="image/webp"><img src="jeux-de-cartes.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="कार्ड गेम: 5 खिलाड़ियों के टैरो में राजा की पुकार, चारों राजा टेबल के बीच में"></picture><figcaption>कार्ड गेम: 5 खिलाड़ियों के टैरो में राजा की पुकार, चारों राजा टेबल के बीच में</figcaption></figure>
 </div>
 <div class="rules-card">
-<h2>2. गॉथिक संस्करण के ख़ास नियम</h2>
+<h3 class="ex-h2" data-niv="2">टैरो कार्ड गेम का गॉथिक रूप</h3>
 <ul>
 <li><strong>बुलाए गए रंग का नियम:</strong> बुलाए गए बादशाह का रंग पहली ट्रिक में नहीं खेला जा सकता, <em>जब तक कि शुरुआत करने वाले खिलाड़ी के पास वही बादशाह न हो और वह उसे सीधे न खेले</em>।</li>
 <li><strong>आख़िरी ट्रिक में Excuse:</strong> अगर Excuse आख़िरी ट्रिक में खेला जाता है, तो वह उस ट्रिक को जीतने वाले पक्ष को मिलता है। अपवाद: स्लैम (chelem) के दौरान, स्लैम करने वाले पक्ष द्वारा आख़िरी ट्रिक में खेला गया Excuse वह ट्रिक जीत लेता है।</li>
@@ -394,7 +418,7 @@
 </ul>
 </div>
 <div class="rules-card">
-<h2>3. टैरो पत्तों का मूल्य (चालों की गिनती)</h2>
+<div class="ex-h2" data-niv="2">3. टैरो पत्तों का मूल्य (चालों की गिनती)</div>
 <p>राउंड के अंत में कार्ड जोड़ियों में गिने जाते हैं (एक ऊँचा कार्ड + एक नीचा कार्ड):</p>
 <table class="rules-table">
 <tr><th>कार्ड का प्रकार</th><th>अंक मूल्य</th></tr>
@@ -407,7 +431,7 @@
 </table>
 </div>
 <div class="rules-card">
-<h2>4. कॉन्ट्रैक्ट और ज़रूरी Bouts</h2>
+<div class="ex-h2" data-niv="2">4. कॉन्ट्रैक्ट और ज़रूरी Bouts</div>
 <p>टेकर को जीते गए Bouts (1, 21, Excuse) के आधार पर तय अंक-सीमा तक पहुँचना होता है:</p>
 <ul>
 <li><strong>3 Bouts के साथ:</strong> कम से कम 36 अंक ज़रूरी।</li>
@@ -417,7 +441,7 @@
 </ul>
 </div>
 <div class="rules-card wide">
-<h2>5. कॉन्ट्रैक्ट: Petite, Garde, Garde sans, Garde contre</h2>
+<h4 class="ex-h2" data-niv="2">गॉथिक टैरो कार्ड गेम के कॉन्ट्रैक्ट</h4>
 <p>बोली के दौरान हर खिलाड़ी पास करता है या पिछले से ऊँचा कॉन्ट्रैक्ट घोषित करता है। कॉन्ट्रैक्ट जितना ऊँचा, राउंड का मूल्य (या क़ीमत) उतना ज़्यादा:</p>
 <table class="rules-table">
 <tr><th>कॉन्ट्रैक्ट</th><th>डॉग</th><th>गुणक</th></tr>
@@ -428,7 +452,7 @@
 </table>
 </div>
 <div class="rules-card wide">
-<h2>6. एक राउंड कैसे चलता है</h2>
+<div class="ex-h2" data-niv="2">6. एक राउंड कैसे चलता है</div>
 <ol>
 <li><strong>बँटवारा:</strong> कार्ड बाँटे जाते हैं और डॉग बनाने के लिए कुछ अलग रखे जाते हैं।</li>
 <li><strong>बोली:</strong> हर खिलाड़ी बताता है कि वह लेना चाहता है या नहीं; सबसे ऊँची बोली टेकर तय करती है।</li>
@@ -439,7 +463,7 @@
             <figure class="section-photo"><picture><source srcset="divertissement.webp" type="image/webp"><img src="divertissement.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="5 खिलाड़ियों के टैरो खेल में पत्ते बाँटना"></picture><figcaption>5 खिलाड़ियों के टैरो खेल में पत्ते बाँटना</figcaption></figure>
 </div>
 <div class="rules-card wide">
-<h2>7. टैरो में अंक कैसे गिनें</h2>
+<h5 class="ex-h2" data-niv="2">टैरो कार्ड गेम में अंक गिनना</h5>
 <p>राउंड के अंत में फेंके गए कार्डों सहित टेकर की (5 खिलाड़ियों में उसके साथी की भी) ट्रिक के अंक जोड़ें। इस कुल को जीते गए Bouts की संख्या से तय लक्ष्य से तुलना करें: इस अंतर को मार्जिन कहते हैं।</p>
             <figure class="section-photo portrait"><picture><source srcset="applications.webp" type="image/webp"><img src="applications.jpg" width="720" height="1600" loading="lazy" decoding="async" alt="टैरो ऐप Tarot Gothique 2026 में एक राउंड की पूरी स्कोर तालिका"></picture><figcaption>टैरो ऐप Tarot Gothique 2026 में एक राउंड की पूरी स्कोर तालिका</figcaption></figure>
 <ul>
@@ -451,14 +475,14 @@
 <p>गॉथिक टैरो में ऐप आपके लिए यह हिसाब करता है और हर राउंड के अंत में स्कोर शीट पर दिखाता है।</p>
 </div>
 <div class="rules-card wide">
-<h2>8. Petit au bout, पोइन्ये और बोनस</h2>
+<div class="ex-h2" data-niv="2">8. Petit au bout, पोइन्ये और बोनस</div>
 <ul>
 <li><strong>Petit au bout:</strong> जो पक्ष आख़िरी ट्रिक Petit (तुरुप का 1) से जीतता है, उसे कॉन्ट्रैक्ट से गुणा किया हुआ 10 अंक का बोनस मिलता है। यह तब भी लागू होता है जब वह पक्ष राउंड हार जाए।</li>
 <li><strong>पोइन्ये (poignée):</strong> बहुत सारे तुरुप वाला खिलाड़ी अपना पहला कार्ड खेलने से पहले उन्हें दिखा सकता है। गॉथिक टैरो में बोनस एकल पोइन्ये के लिए 20 अंक, दोहरी के लिए 30 और तिहरी के लिए 40 अंक है। इसे कॉन्ट्रैक्ट से गुणा नहीं किया जाता और यह राउंड जीतने वाले पक्ष को मिलता है, भले ही दूसरे पक्ष ने दिखाया हो। जैसे ही आपका हाथ योग्य होता है, ऐप “पोइन्ये घोषित करें” बटन दिखाता है।</li>
 </ul>
 </div>
 <div class="rules-card wide">
-<h2>9. जीत की तालिका</h2>
+<div class="ex-h2" data-niv="2">9. जीत की तालिका</div>
 <p>नीचे की तालिका हर दाँव के लिए जीत दिखाती है।</p>
 <table class="rules-table">
 <tr><th>दाँव</th><th>जीत</th></tr>
@@ -469,14 +493,14 @@
 </table>
 </div>
 <div class="rules-card wide">
-<h2>टैरो के नियमों के बारे में अक्सर पूछे जाने वाले सवाल</h2>
-<h3>टैरो में हर खिलाड़ी को कितने कार्ड मिलते हैं?</h3>
+<h6 class="ex-h2" data-niv="2">टैरो कार्ड गेम के नियमों पर सवाल</h6>
+<div class="ex-h3" data-niv="3">टैरो में हर खिलाड़ी को कितने कार्ड मिलते हैं?</div>
 <p>3 खिलाड़ियों में हर एक को 24 कार्ड मिलते हैं और 6 कार्ड डॉग बनाते हैं। 4 खिलाड़ियों में हर एक को 18 कार्ड और डॉग में 6। 5 खिलाड़ियों में हर एक को 15 कार्ड और डॉग में 3।</p>
-<h3>टैरो में अंक कैसे गिने जाते हैं?</h3>
+<div class="ex-h3" data-niv="3">टैरो में अंक कैसे गिने जाते हैं?</div>
 <p>टेकर की ट्रिक के अंक जोड़ें और उसके Bouts से तय लक्ष्य (56, 51, 41 या 36 अंक) से तुलना करें। फिर राउंड का मूल्य 25 अंक जमा मार्जिन होता है, जिसे कॉन्ट्रैक्ट से गुणा किया जाता है: Petite के लिए 1, Garde के लिए 2, Garde sans के लिए 4 और Garde contre के लिए 6।</p>
-<h3>Petit au bout क्या है?</h3>
+<div class="ex-h3" data-niv="3">Petit au bout क्या है?</div>
 <p>इसका मतलब है आख़िरी ट्रिक Petit यानी तुरुप के 1 से जीतना। ऐसा करने वाले पक्ष को कॉन्ट्रैक्ट से गुणा किया हुआ 10 अंक का बोनस मिलता है, भले ही वह राउंड हार जाए।</p>
-<h3>5 खिलाड़ियों के साथ टैरो कैसे खेलें?</h3>
+<div class="ex-h3" data-niv="3">5 खिलाड़ियों के साथ टैरो कैसे खेलें?</div>
 <p>5 खिलाड़ियों में हर एक को 15 कार्ड मिलते हैं और डॉग में 3 कार्ड होते हैं। टेकर एक बादशाह बुलाता है: जिसके पास वह होता है, वह उसका गुप्त साथी बन जाता है। टेकर राउंड के मूल्य का दोगुना जीतता या हारता है, उसका साथी एक गुना।</p>
 <p>अभ्यास करना चाहते हैं? <a href="ia-tarot_hi.html">गेम के AI</a> से अकेले मुक़ाबला करें या विजेताओं के लिए आरक्षित <a href="divination-faucheuse_hi.html">यमदूत की भविष्यवाणी</a> खोजें।</p>
 </div>

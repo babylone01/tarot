@@ -162,6 +162,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -196,6 +204,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -244,6 +259,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -314,6 +336,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -322,11 +345,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>ゴシックタロットのカードゲームについて</h1>
+        <h1 class="ex-h1" data-niv="1">ゴシック・タロットカードゲームについて</h1>
         
         <nav class="main-nav">
             <a href="index_ja.html" class="">ホーム</a>
@@ -357,7 +381,7 @@
     <main>
 
         <div class="info-card">
-            <h2>ゴシック・タロット 2026 プロジェクト</h2>
+            <h2 class="ex-h2" data-niv="2">タロットカードゲーム「Tarot Gothique 2026」の企画</h2>
             <p><strong>Cyril Darbost</strong>が企画・開発・配信する<strong>ゴシック・タロット2026</strong>は、力強くダークで洗練されたビジュアルを持つ伝統的なカードゲームを、スマートフォンとタブレットで快適に遊べる技術品質とともに届けたいという思いから生まれました。</p>
             <figure class="section-photo"><picture><source srcset="jeux-video.webp" type="image/webp"><img src="jeux-video.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="ゴシックタロットのビデオゲーム：死神が大鎌でカードを切り裂く"></picture><figcaption>ゴシックタロットのビデオゲーム：死神が大鎌でカードを切り裂く</figcaption></figure>
             <p>AIとの滑らかなソロゲームエンジン、リアルタイムマルチプレイヤーシステム、没入型の体験を融合しています。</p>
@@ -365,28 +389,28 @@
         </div>
 
         <div class="info-card">
-            <h2>開発者・パブリッシャー</h2>
+            <h3 class="ex-h2" data-niv="2">タロットカードゲームの制作者</h3>
             <p>ゴシック・タロット2026は、Cyril Darbostが単独で制作・開発・配信しています。ご質問、ご提案、不具合のご報告は<a href="mailto:babylone.ch@gmail.com">babylone.ch@gmail.com</a>または<a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>までお寄せください。</p>
         </div>
 
         <div class="info-card">
-            <h2>安定性を重視したモバイルゲームアプリ</h2>
+            <h4 class="ex-h2" data-niv="2">安定性を重視したモバイルのタロットカードゲーム</h4>
             <p>ゴシック・タロット2026はFlutterで開発され、アカウント、スコア、リアルタイムのマルチプレイ卓にSupabaseを採用しています。アプリはAndroidのスマートフォンとタブレットで動作し、15か国語に対応。Google Playで配信中です。</p>
         </div>
 
 
         <div class="info-card">
-            <h2>よくある質問 (FAQ)</h2>
-            <h3>アプリは無料ですか？</h3>
+            <h5 class="ex-h2" data-niv="2">ゴシック・タロットカードゲームのFAQ</h5>
+            <div class="ex-h3" data-niv="3">アプリは無料ですか？</div>
             <p>はい、ダウンロードもプレイも無料です。オンラインのテーブルではゲーム内で獲得したチップを使います。チップやカスタマイズ用アイテムは任意のアプリ内課金でも提供しています。</p>
-            <h3>どの端末で遊べますか？</h3>
+            <div class="ex-h3" data-niv="3">どの端末で遊べますか？</div>
             <p>Tarot Gothique 2026 は <strong>Android</strong>（スマートフォン・タブレット、<a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a> から）、<a href="jouer/">ウェブブラウザ</a>上で直接、そして <a href="linux_en.html">Linux</a> でプレイできます。Windows PC 版も発売中です（9,90 €）。ゲームとこのサイトは15言語に対応しています。</p>
-            <h3>開発者への連絡先は？</h3>
+            <div class="ex-h3" data-niv="3">開発者への連絡先は？</div>
             <p>Cyril Darbost（<a href="mailto:babylone.ch@gmail.com">babylone.ch@gmail.com</a> または <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>）までメールでご連絡ください。コミュニティのDiscordサーバーで他のプレイヤーと交流することもできます。</p>
         </div>
 
         <div class="info-card">
-            <h2>謝辞と音楽クレジット</h2>
+            <h6 class="ex-h2" data-niv="2">タロットカードゲームの音楽</h6>
             <p>アプリの音楽はAlex-Productionsが作曲しています：</p>
             <ul>
                 <li><strong>「Slice」</strong>—タイトル画面の音楽。出典：<a href="https://onsound.eu" target="_blank" rel="noopener">onsound.eu</a>。</li>

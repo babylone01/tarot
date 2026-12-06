@@ -205,6 +205,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.78);
@@ -241,6 +249,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.6rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.6rem;
@@ -296,6 +311,12 @@
             margin: 0 0 0.3rem 0;
             text-shadow: 0 1px 3px rgba(0,0,0,0.8);
         }
+.top-description .ex-h2 {
+            color: #ffffff;
+            font-size: 1.25rem;
+            margin: 0 0 0.3rem 0;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+        }
         .top-description p {
             color: var(--text-muted);
             font-size: 0.92rem;
@@ -343,6 +364,11 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .feature-card h3 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.02rem;
+        }
+.feature-card .ex-h3 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.02rem;
@@ -407,7 +433,17 @@
             font-size: 1.12rem;
             margin: 0 0 0.45rem 0;
         }
+.content-card .ex-h2 {
+            color: var(--primary-gold);
+            font-size: 1.12rem;
+            margin: 0 0 0.45rem 0;
+        }
         .content-card h3 {
+            color: #ffffff;
+            font-size: 0.98rem;
+            margin: 0.7rem 0 0.25rem 0;
+        }
+.content-card .ex-h3 {
             color: #ffffff;
             font-size: 0.98rem;
             margin: 0.7rem 0 0.25rem 0;
@@ -461,6 +497,7 @@
         .video-facade:focus-visible { outline: 3px solid var(--primary-gold); outline-offset: 2px; }
         .teaser-faucheuse { border: 1px solid var(--primary-gold); box-shadow: 0 0 18px rgba(243, 208, 96, 0.25); }
         .teaser-faucheuse h2 { color: var(--primary-gold); }
+.teaser-faucheuse .ex-h2 { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -470,6 +507,7 @@
         /* Section « Télécharger » : une carte par plateforme. */
         .telechargement { width: 100%; max-width: 1170px; box-sizing: border-box; margin: 2rem auto; padding: 0 16px; text-align: center; }
         .telechargement > h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
+.telechargement > .ex-h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
         .telechargement > p { opacity: 0.85; margin-top: 0; }
         .plateformes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 1.2rem 0; }
         @media (max-width: 900px) { .plateformes { grid-template-columns: repeat(2, 1fr); } }
@@ -478,6 +516,7 @@
                       border: 1px solid rgba(212, 175, 55, 0.35); background: rgba(20, 16, 28, 0.85); color: inherit; }
         .plateforme svg { color: var(--primary-gold); }
         .plateforme h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
+.plateforme .ex-h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
         .plateforme p { margin: 0; font-size: 0.92rem; opacity: 0.85; flex-grow: 1; }
         .plateforme .bouton-plateforme { display: inline-block; margin-top: 0.4rem; padding: 0.6rem 1.2rem; border-radius: 30px; font-weight: 700;
                       text-decoration: none; background: var(--primary-gold); color: #14101c; }
@@ -487,11 +526,12 @@
         .plateforme .badge { margin-top: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 30px; border: 1px solid var(--primary-gold);
                       color: var(--primary-gold); font-size: 0.85rem; font-weight: 700; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>Main tarot gratis secara online, bertiga, berempat atau berlima</h1>
+<h1 class="ex-h1" data-niv="1">Permainan kartu tarot gotik</h1>
 <nav class="main-nav">
 <a class="active" href="index_id.html">Beranda / Permainan</a>
 <a class="" href="regles_id.html">Aturan tarot</a>
@@ -519,12 +559,12 @@
 </header>
 <main>
 <div class="top-description">
-<h2>Game tarot online di browser, di Linux, dan di Android</h2>
+<h2 class="ex-h2" data-niv="2">Permainan kartu tarot gotik yang istimewa</h2>
 <p>Selamat datang di situs resmi Tarot Gotik 2026, permainan tarot sosial untuk Android. Bermain melawan orang lain secara online atau berlatih solo melawan AI, di dunia gotik bernuansa emas, dengan aturan tarot Prancis untuk 3, 4, dan 5 pemain.</p>
 <p>Main di Android, langsung di peramban, atau di Linux: bergabunglah ke meja multipemain waktu nyata atau mulai permainan solo, meski tidak ada pemain lain.</p>
             <div class="cta-container"><a class="cta-button" href="jouer/">Main sekarang</a></div>
 </div>
-<!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">Hadiah Natal – kode NOEL 2026</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Versi Windows 7,92 €, bukan 9,90 €, token dan paket dua kali lipat, 1 tahun turnamen. Sampai 31 Desember 2026.</p><a class="cta-button" href="noel-2026_id.html">Lihat penawaran Natal</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">Sekolah tarot</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Belajar bermain tarot langkah demi langkah: pelajaran animasi, permainan terpandu, dan aturan yang dijelaskan. Gratis.</p><a class="cta-button" href="ecole-du-tarot_id.html">Kenali Sekolah tarot</a></div></section><!-- ECOLE-NOEL:FIN -->
+<!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><div class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">Hadiah Natal – kode NOEL 2026</div><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Versi Windows 7,92 €, bukan 9,90 €, token dan paket dua kali lipat, 1 tahun turnamen. Sampai 31 Desember 2026.</p><a class="cta-button" href="noel-2026_id.html">Lihat penawaran Natal</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h3 class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">Permainan kartu tarot sendirian di Sekolah: belajar bermain</h3><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Belajar bermain tarot langkah demi langkah: pelajaran animasi, permainan terpandu, dan aturan yang dijelaskan. Gratis.</p><a class="cta-button" href="ecole-du-tarot_id.html">Kenali Sekolah tarot</a></div></section><!-- ECOLE-NOEL:FIN -->
 <!-- LIENS-AXES:DEBUT --><nav class="liens-axes" style="text-align:center;line-height:2;margin:1rem 0"><a href="code-promo-jeu-de-tarot_id.html" style="color:#f1dc8c">Kode promo game tarot</a> &nbsp;·&nbsp; <a href="jeu-de-tarot-multijoueur-sans-pub_id.html" style="color:#f1dc8c">Game tarot multipemain tanpa iklan</a> &nbsp;·&nbsp; <a href="offre-speciale-noel-jeu-de-tarot_id.html" style="color:#f1dc8c">Penawaran spesial Natal game tarot</a></nav><!-- LIENS-AXES:FIN -->
         <div class="media-row">
 <div class="media-item">
@@ -538,44 +578,44 @@
 </div>
 <div class="features-grid">
 <div class="feature-card">
-<h3>Game online dan solo</h3>
+<div class="ex-h3" data-niv="3">Game online dan solo</div>
 <p>Tantang penggemar tarot lain secara online atau berlatih solo melawan kecerdasan buatan.</p>
 </div>
 <div class="feature-card">
-<h3>Tarot gotik</h3>
+<div class="ex-h3" data-niv="3">Tarot gotik</div>
 <p>Benamkan diri dalam estetika gotik gelap yang memukau dengan detail emas yang elegan.</p>
 </div>
 <div class="feature-card">
-<h3>Aturan permainan kartu</h3>
+<div class="ex-h3" data-niv="3">Aturan permainan kartu</div>
 <p>Kuasai aturan tarot Prancis, strategi kontrak, dan penghitungan skor untuk 3, 4, dan 5 pemain.</p>
 </div>
 </div>
 <section class="telechargement" id="telecharger">
-            <h2>Unduh Tarot Gothique 2026: Android, Web, Linux, dan Windows</h2>
+            <div class="ex-h2" data-niv="2">Unduh Tarot Gothique 2026: Android, Web, Linux, dan Windows</div>
             <p>Pilih platform Anda: permainan tarot yang sama, sendirian melawan AI atau daring melawan pemain lain.</p>
             <div class="plateformes">
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M10 22a14 14 0 0 1 28 0z" fill="#3DDC84"/><line x1="15" y1="9" x2="18" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><line x1="33" y1="9" x2="30" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><circle cx="18.5" cy="17" r="1.8" fill="#ffffff"/><circle cx="29.5" cy="17" r="1.8" fill="#ffffff"/><rect x="10" y="24" width="28" height="15" rx="3" fill="#3DDC84"/><rect x="4" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="39.5" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="16" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/><rect x="27.5" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/></svg>
-                    <h3>Android</h3>
+                    <div class="ex-h3" data-niv="3">Android</div>
                     <p>Aplikasi untuk ponsel pintar dan tablet, tersedia di Google Play.</p>
                     <a class="bouton-plateforme" href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="8" ry="18"/><line x1="6" y1="24" x2="42" y2="24"/><path d="M9 15h30M9 33h30"/></svg>
-                    <h3>Peramban</h3>
+                    <div class="ex-h3" data-niv="3">Peramban</div>
                     <p>Main daring sekarang juga, tanpa memasang apa pun.</p>
                     <a class="bouton-plateforme" href="jouer/">Main sekarang</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><ellipse cx="24" cy="27" rx="12" ry="16" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="24" cy="30" rx="7.5" ry="11" fill="#ffffff"/><circle cx="24" cy="13" r="8" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="21" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><ellipse cx="27" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><circle cx="21.4" cy="12.5" r="0.9" fill="#1b1b1b"/><circle cx="26.6" cy="12.5" r="0.9" fill="#1b1b1b"/><path d="M20 16.2 24 19.6l4-3.4z" fill="#F9B21B"/><ellipse cx="16" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/><ellipse cx="32" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/></svg>
-                    <h3>Linux</h3>
+                    <div class="ex-h3" data-niv="3">Linux</div>
                     <p>Arsip .tar.gz untuk PC Linux 64-bit (Ubuntu, Debian, Fedora…).</p>
                     <a class="bouton-plateforme" href="https://github.com/babylone01/tarot/releases/download/v1.0.17-linux/tarot-gothique-1.0.17-linux-x64.tar.gz" rel="noopener">Unduh untuk Linux</a>
                     <a class="lien-guide" href="linux_en.html">Panduan instalasi (bahasa Inggris)</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M4 11.5C9.5 8 15 8 22 11V23.5C15 20.5 9.5 20.5 4 24Z" fill="#F25022"/><path d="M24 11.8C30.5 14.8 37 14.6 44 10.6V23C37 27 30.5 27.2 24 24.3Z" fill="#7FBA00"/><path d="M4 26.5C9.5 23 15 23 22 26V38.5C15 35.5 9.5 35.5 4 39Z" fill="#00A4EF"/><path d="M24 26.8C30.5 29.8 37 29.6 44 25.6V38C37 42 30.5 42.2 24 39.3Z" fill="#FFB900"/></svg>
-                    <h3>Windows</h3>
+                    <div class="ex-h3" data-niv="3">Windows</div>
                     <p>Versi PC untuk Windows 10 dan 11.</p>
                     <a class="bouton-plateforme" href="windows.html">Beli – 9,90 €</a>
                 </div>
@@ -583,40 +623,40 @@
         </section>
 <div class="seo-content">
 <section class="content-card">
-<h2>Cara bermain permainan kartu tarot gotik</h2>
+<div class="ex-h2" data-niv="2">Cara bermain permainan kartu tarot gotik</div>
 <p>Tarot Gotik mengikuti <strong>tarot Prancis tradisional</strong>: 78 kartu, lelang di awal setiap ronde, lalu seorang penawar yang menghadapi pihak bertahan trik demi trik. Prinsipnya bisa dipahami dalam beberapa menit, tetapi butuh banyak permainan untuk menguasainya: penuhi kontrak Anda dengan memenangkan kartu yang tepat pada saat yang tepat.</p>
 <p>Permainan menghitung poin untuk Anda dan menampilkan tabel skor di akhir setiap ronde, sehingga Anda bisa fokus pada strategi, bukan hitungan.</p>
 <p>Nilai kartu, Bouts, dan poin yang dibutuhkan untuk setiap kontrak dijelaskan lengkap di halaman <a href="regles_id.html">aturan tarot Prancis</a>.</p>
 </section>
 <section class="content-card">
-<h2>Permainan kartu tarot untuk 3, 4 dan 5 pemain</h2>
+<div class="ex-h2" data-niv="2">Permainan kartu tarot untuk 3, 4 dan 5 pemain</div>
 <ul>
 <li><strong>3 pemain:</strong> permainan cepat di mana setiap orang bermain untuk dirinya sendiri. Setiap pemain mendapat 24 kartu dan 6 kartu membentuk anjing (chien).</li>
 <li><strong>4 pemain:</strong> format acuan: 18 kartu per pemain, 6 di anjing, dan seorang penawar sendirian melawan tiga pihak bertahan.</li>
 <li><strong>5 pemain:</strong> setiap pemain mendapat 15 kartu dan 3 kartu membentuk anjing. Penawar memanggil seorang raja. Pemain yang memegangnya menjadi rekan rahasianya untuk ronde itu, dan yang lain harus membongkarnya sebelum raja yang dipanggil dimainkan.</li>
 </ul>
 <p>Berapa pun jumlah pemainnya, penawar harus mencapai skor yang bergantung pada Bouts (Petit, 21 truf, dan Excuse) yang ia menangkan: 56 poin tanpa Bout, 51 dengan satu, 41 dengan dua, dan 36 dengan ketiganya. Kursi kosong di meja diisi oleh AI, jadi Anda bisa bermain bertiga, berempat, atau berlima meski sendirian.</p>
-<h3>Varian tarot gotik</h3>
+<div class="ex-h3" data-niv="3">Varian tarot gotik</div>
 <p>Tarot Gotik menerapkan aturan khusus untuk raja yang dipanggil: pada trik pertama, jenisnya hanya boleh dibuka dengan raja itu sendiri. Aturan ini dijelaskan lengkap bersama aturan permainan.</p>
 </section>
 <section class="content-card">
-<h2>Game mobile: aplikasi Android gratis, solo atau multipemain</h2>
+<h4 class="ex-h2" data-niv="2">Aplikasi Android: permainan kartu tarot</h4>
 <p>Berlatihlah solo melawan kecerdasan buatan untuk mempelajari aturan sesuai kecepatan Anda, lalu bergabunglah ke meja multipemain waktu nyata untuk menantang penggemar tarot lain.</p>
 <p><strong>Permainan ini gratis diunduh dan dimainkan</strong>: permainan offline melawan AI tidak memerlukan biaya, dan meja online memakai token yang didapat dengan bermain. Token dan item personalisasi (sampul kartu, alas meja) juga ditawarkan sebagai pembelian dalam aplikasi yang opsional. Iklan tetap tidak mengganggu dan tidak pernah memotong permainan yang sedang berlangsung. Aplikasi dan situs ini tersedia dalam lima belas bahasa.</p>
 
                 <figure class="section-photo"><picture><source srcset="jeux-mobile-800.webp 800w, jeux-mobile.webp 1600w" sizes="(max-width: 900px) 100vw, 900px" type="image/webp"><img src="jeux-mobile.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Game mobile: beranda aplikasi tarot Android, offline dan online untuk 3, 4 atau 5 pemain"></picture><figcaption>Game mobile: beranda aplikasi tarot Android, offline dan online untuk 3, 4 atau 5 pemain</figcaption></figure>
             </section>
 <section class="content-card">
-<h2>Tarot gotik: dunia video game yang unik</h2>
+<div class="ex-h2" data-niv="2">Tarot gotik: dunia video game yang unik</div>
 <p>Meja permainan yang imersif, kartu berbingkai emas, dan latar katedral: Tarot Gotik 2026 dirancang dan dikembangkan oleh Cyril Darbost untuk menghadirkan permainan tarot yang setia pada aturan asli malam permainan bersama teman, dengan identitas visual yang kuat.</p>
 <p>Temukan papan permainan dan antarmukanya di <a href="galerie_id.html">galeri tangkapan layar permainan</a>, atau baca kisah proyek ini di halaman <a href="apropos_id.html">tentang dan pertanyaan umum</a>.</p>
 </section>
 <section class="content-card wide teaser-faucheuse">
-<h2>Kejutan: Ramalan Malaikat Maut</h2>
+<h5 class="ex-h2" data-niv="2">Permainan kartu tarot untuk ramalan</h5>
 <p>Raih <strong>peringkat pertama</strong> dalam permainan online untuk menemukan pembacaan Malaikat Maut. Rahasia ini khusus untuk pemenang: <a href="divination-faucheuse_id.html">pelajari lebih lanjut tanpa bocoran</a>.</p>
 </section>
 <section class="content-card wide">
-<h2>AI permainan kartu yang mengingat cara Anda bermain</h2>
+<h6 class="ex-h2" data-niv="2">AI permainan kartu tarot bermain sempurna</h6>
 <p>Di Tarot Gotik, kecerdasan buatan mengisi kursi kosong di meja: ia ikut lelang, memanggil raja saat 5 pemain, memainkan kartunya, dan menghitung poin seperti pemain manusia. Ia tidak pernah melakukan langkah ilegal.</p>
 <ul>
 <li><strong>Ingatan ronde:</strong> ia mengingat setiap kartu yang dimainkan, mencatat jenis kartu yang tidak dimiliki setiap pemain, dan tahu siapa yang sudah kehabisan truf.</li>
@@ -628,14 +668,14 @@
 <p>Dalam turnamen akhir pekan, level bot menyesuaikan dengan kategori Anda: mereka memainkan 30% langkah acak di kategori Hijau, 12% di Kuning, dan tidak ada di Merah. Semua detailnya ada di halaman <a href="ia-tarot_id.html">cara kerja AI permainan</a>.</p>
 </section>
 <section class="content-card wide">
-<h2>Pertanyaan umum tentang permainan tarot</h2>
-<h3>Apakah Tarot Gotik gratis?</h3>
+<div class="ex-h2" data-niv="2">Pertanyaan umum tentang permainan tarot</div>
+<div class="ex-h3" data-niv="3">Apakah Tarot Gotik gratis?</div>
 <p>Ya, gratis diunduh dan dimainkan. Permainan offline melawan AI gratis; meja online memakai token yang didapat dengan bermain. Token dan item personalisasi juga tersedia sebagai pembelian dalam aplikasi yang opsional. Iklan tidak mengganggu dan tidak pernah memotong permainan yang sedang berlangsung.</p>
-<h3>Bisakah saya bermain tarot sendirian melawan AI?</h3>
+<div class="ex-h3" data-niv="3">Bisakah saya bermain tarot sendirian melawan AI?</div>
 <p>Ya. Mode solo mempertemukan Anda dengan kecerdasan buatan, ideal untuk mempelajari aturan atau berlatih di sela permainan bersama teman.</p>
-<h3>Tarot dimainkan oleh berapa orang?</h3>
+<div class="ex-h3" data-niv="3">Tarot dimainkan oleh berapa orang?</div>
 <p>Permainan ini menawarkan tiga format klasik, dengan 3, 4, atau 5 pemain. Dengan 5 pemain, penawar memanggil seorang raja untuk memilih rekan rahasia.</p>
-<h3>Di perangkat apa game mobile ini bisa dimainkan?</h3>
+<div class="ex-h3" data-niv="3">Di perangkat apa game mobile ini bisa dimainkan?</div>
 <p>Tarot Gothique 2026 bisa dimainkan di <strong>Android</strong> (ponsel pintar dan tablet, melalui <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>), langsung <a href="jouer/">di peramban web</a>, dan di <a href="linux_en.html">Linux</a>; versi yang dirancang khusus untuk Windows kini tersedia. Game dan situs ini tersedia dalam 15 bahasa.</p>
 </section>
 </div>

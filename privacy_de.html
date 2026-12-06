@@ -116,6 +116,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -150,6 +158,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.4rem;
@@ -219,6 +234,7 @@
             flex-shrink: 0;
         }
         .feature-card h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
+.feature-card .ex-h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
         .feature-card p { color: var(--text-muted); font-size: 0.85rem; margin: 0; line-height: 1.3; }
         .cta-container { text-align: center; margin: 0.2rem 0; flex-shrink: 0; }
         .cta-button {
@@ -269,11 +285,12 @@
         main a { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Datenschutzrichtlinie</h1>
+        <h1 class="ex-h1" data-niv="1">Datenschutz im Tarot-Kartenspiel</h1>
         
         <nav class="main-nav">
             <a href="index_de.html" class="">Startseite</a>
@@ -308,57 +325,57 @@
             </div>
 
             <div>
-                <h2>1. Verantwortlicher</h2>
+                <div class="ex-h2" data-niv="2">1. Verantwortlicher</div>
                 <p><strong>Cyril Darbost</strong> — für Fragen oder Anträge: <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>.</p>
             </div>
 
             <div>
-                <h2>2. An unsere Server gesendete Daten</h2>
+                <h2 class="ex-h2" data-niv="2">An Server gesendete Daten des Tarot-Kartenspiels</h2>
                 <ul><li><strong>Konto</strong> (Online-Spiel): Kennung, E-Mail-Adresse und bei Google-Anmeldung Name und Foto des Kontos.</li><li><strong>Profil</strong>: Spitzname, Avatar, Geschlecht, Region und Stadt, falls angegeben, von dir hinzugefügte Fotos.</li><li><strong>Spiel</strong>: Tische, Punktestände, Wettbewerb (gespielte und gewonnene Runden), Chip-Guthaben und -Bewegungen, Käufe über Google Play.</li><li><strong>Austausch</strong>: Chatnachrichten, Einladungen, Freundesliste und Online-Status (für deine Freunde sichtbar), Meldungen.</li><li><strong>Technische Daten</strong>: Fehler- und Absturzberichte (Fehlermeldung und Stacktrace, Modell und System des Geräts oder Browsers, App-Version, Konto-Kennung, wenn du angemeldet bist) sowie Probleme, die du in den Einstellungen meldest.</li><li><strong>Werbung</strong>: Das Google-AdMob-SDK kann die Werbe-ID des Geräts, die IP-Adresse (ungefährer Standort) sowie Nutzungs- und Absturzdaten erheben. In Europa fragt Google beim Start nach deiner Wahl; du kannst sie jederzeit über die Schaltfläche für Werbeeinstellungen in der App ändern.</li><li><strong>Zustimmung</strong> zu den Nutzungsbedingungen und dieser Erklärung (Datum und Version).</li></ul><p>Der Offline-Modus überträgt keine Spieldaten.</p>
             </div>
 
             <div>
-                <h2>3. Daten, die auf deinem Gerät bleiben</h2>
+                <h3 class="ex-h2" data-niv="2">Auf dem Gerät gespeicherte Daten des Tarot-Kartenspiels</h3>
                 <p>Niemals gesendet: deine Einstellungen, das Gedächtnis der App-Gegner (deine während der Partien beobachteten Spielgewohnheiten), Name, Stadt und Geburtsdatum für das Wahrsage-Tarot, Video- und Werbezähler sowie deine Anmeldesitzung. Deinstallieren der App oder Löschen ihrer Daten entfernt sie.</p>
             </div>
 
             <div>
-                <h2>4. Zwecke und Rechtsgrundlagen</h2>
+                <div class="ex-h2" data-niv="2">4. Zwecke und Rechtsgrundlagen</div>
                 <ul><li>Betrieb des Online-Spiels (Tische, Rangliste, Chat, Freunde, Profil), Verwaltung von Chips und Käufen: Erfüllung des von dir genutzten Dienstes.</li><li>Moderation, Sicherheit, Betrugsprävention und Fehlerbehebung: berechtigtes Interesse des Herausgebers.</li><li>Personalisierte Werbung: deine Einwilligung, die du jederzeit widerrufen kannst.</li></ul><p>Deine Daten werden niemals verkauft.</p>
             </div>
 
             <div>
-                <h2>5. Sicherheit und Verschlüsselung</h2>
+                <div class="ex-h2" data-niv="2">5. Sicherheit und Verschlüsselung</div>
                 <p>Der gesamte Austausch zwischen App und Server ist verschlüsselt (HTTPS / TLS). Die Daten werden bei Supabase gehostet und dort verschlüsselt gespeichert. Vom Server geprüfte Zugriffsregeln verhindern, dass ein Spieler die Daten eines anderen liest oder ändert. Bei der Google-Anmeldung sieht die App dein Passwort nie; ein Passwort wird verschlüsselt übertragen und nur in geschützter (gehashter) Form gespeichert. Sensible Vorgänge (Chips, Boni, Käufe, Wettbewerb) prüft der Server.</p>
             </div>
 
             <div>
-                <h2>6. Weitergabe und Dienstleister</h2>
+                <h4 class="ex-h2" data-niv="2">Weitergabe der Daten des Tarot-Kartenspiels</h4>
                 <p>Nur an die für den Dienst nötigen Dienstleister: <strong>Supabase</strong> (Hosting und Datenbank), <strong>Google</strong> (Anmeldung, Google Play, AdMob-Werbung), <strong>Cloudflare</strong> (Bot-Schutz bei der Anmeldung), <strong>Stripe</strong> (Zahlungen im Web-Shop: deine Kartendaten verarbeitet nur Stripe; Rechnung 10 Jahre aufbewahrt) und <strong>Resend</strong> (Versand von Fehlerwarnungen an den Entwickler). Einige verarbeiten Daten außerhalb der Europäischen Union, mit den von der DSGVO vorgesehenen Garantien (Standardvertragsklauseln). Dein Spitzname, dein Avatar und dein öffentliches Profil sind für andere Online-Spieler sichtbar.</p>
             </div>
 
             <div>
-                <h2>7. Speicherdauer</h2>
+                <div class="ex-h2" data-niv="2">7. Speicherdauer</div>
                 <ul><li>Konto, Profil und Spieldaten: solange dein Konto aktiv ist.</li><li>Fehlerberichte: 90 Tage, danach automatisch gelöscht.</li><li>Nach Löschung des Kontos: Nur der Nachweis deiner Käufe bleibt erhalten, ohne deine Identität, sowie ein unlesbarer Fingerabdruck deiner E-Mail, der verhindert, dass derselben Adresse der Willkommensbonus erneut gewährt wird.</li></ul>
             </div>
 
             <div>
-                <h2>8. Löschung des Kontos</h2>
+                <h5 class="ex-h2" data-niv="2">Das Konto im Tarot-Kartenspiel löschen</h5>
                 <p>In der App: Fenster „Mein Konto“, Schaltfläche zum Löschen des Kontos; die Löschung erfolgt sofort. Ohne Zugang zur App: Folge der Seite <a href="delete_de.html">Konto löschen</a>; der Antrag wird innerhalb von 72 Stunden bearbeitet.</p>
             </div>
 
             <div>
-                <h2>9. Deine Rechte (DSGVO)</h2>
+                <h6 class="ex-h2" data-niv="2">Ihre DSGVO-Rechte im Tarot-Kartenspiel</h6>
                 <p>Du kannst Auskunft, Berichtigung, Löschung, Widerspruch, Datenübertragbarkeit verlangen oder deine Einwilligung widerrufen, indem du an <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a> schreibst. Du kannst dich auch bei einer Datenschutzbehörde beschweren (in Frankreich die CNIL: <a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
             </div>
 
             <div>
-                <h2>10. Minderjährige</h2>
+                <div class="ex-h2" data-niv="2">10. Minderjährige</div>
                 <p>Das Online-Spiel ist Spielern ab 15 Jahren vorbehalten oder solchen mit Zustimmung eines Elternteils.</p>
             </div>
 
             <div>
-                <h2>11. Diese Website</h2>
+                <div class="ex-h2" data-niv="2">11. Diese Website</div>
                 <p>Diese Website verwendet weder Cookies noch Reichweitenmessung. Sie wird bei GitHub Pages gehostet, das die IP-Adresse der Besucher technisch verarbeitet, um die Seiten auszuliefern und abzusichern.</p>
                 <p>Die Web-, Linux- und Windows-Versionen des Spiels können nach einer Partie Werbung zeigen, nie währenddessen; ihre Banner werden von unserer Website ohne Werbe-Cookies ausgeliefert.</p>
             </div>

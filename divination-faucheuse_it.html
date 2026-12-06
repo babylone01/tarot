@@ -173,6 +173,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -207,6 +215,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -255,6 +270,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -325,6 +347,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -343,11 +366,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>La Divinazione della Morte: la ricompensa segreta del vincitore</h1>
+<h1 class="ex-h1" data-niv="1">La Divinazione della Mietitrice, la sorpresa del gioco dei tarocchi</h1>
 <nav class="main-nav">
 <a class="" href="index_it.html">Home / Gioco</a>
 <a class="" href="regles_it.html">Regole dei tarocchi</a>
@@ -380,7 +404,7 @@
 <p>Qui non sveleremo tutto: la sorpresa fa parte del gioco. Ecco semplicemente ciò che devi sapere per avere una possibilità di viverla.</p>
 </div>
 <div class="info-card">
-<h2>L'essenziale</h2>
+<h2 class="ex-h2" data-niv="2">La stesa del gioco dei tarocchi in breve</h2>
 <ul>
 <li><strong>Riservata al vincitore:</strong> ne ha diritto solo il giocatore che finisce <strong>primo</strong> nel totale finale.</li>
 <li><strong>Solo online:</strong> si conquista a un tavolo multigiocatore online o in un torneo, con 3-5 giocatori.</li>
@@ -391,7 +415,7 @@
             <figure class="section-photo"><picture><source srcset="gaming.webp" type="image/webp"><img src="gaming.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Tarocchi gotici: la cripta della Morte, scenario della divinazione finale"></picture><figcaption>Tarocchi gotici: la cripta della Morte, scenario della divinazione finale</figcaption></figure>
 </div>
 <div class="info-card">
-<h2>Come si sblocca la lettura della Morte?</h2>
+<h3 class="ex-h2" data-niv="2">Sbloccare la stesa del gioco dei tarocchi gotico</h3>
 <p>La condizione è semplice da dire, molto più difficile da soddisfare:</p>
 <ul>
 <li><strong>Unisciti a una partita online</strong> o a un torneo, a 3, 4 o 5 giocatori. Le partite offline contro l'IA non danno accesso alla divinazione.</li>
@@ -401,28 +425,28 @@
 <p>In altre parole, devi battere avversari reali. Per darti ogni possibilità, ripassa le <a href="regles_it.html">regole dei tarocchi</a> e allenati contro <a href="ia-tarot_it.html">l'IA del gioco</a> prima di giocare online.</p>
 </div>
 <div class="info-card">
-<h2>Cosa succede quando vinci?</h2>
+<h4 class="ex-h2" data-niv="2">Vincere al gioco dei tarocchi e scoprire la stesa</h4>
 <p>Lo teniamo segreto. Diciamo solo che la Morte non si limita a congratularsi: apre le porte del suo regno e si prende il tempo di <strong>leggere il tuo destino negli arcani dei tarocchi</strong>.</p>
             <figure class="section-photo"><picture><source srcset="tarot-gothique.webp" type="image/webp"><img src="tarot-gothique.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Tarocchi gotici: tre carte coperte scelte nella stesa della Morte"></picture><figcaption>Tarocchi gotici: tre carte coperte scelte nella stesa della Morte</figcaption></figure>
 <p>Il momento è stato pensato come una vera messa in scena gotica, nel mondo oscuro del gioco. Cosa ti diranno le carte lo saprai solo tu.</p>
 </div>
 <div class="info-card">
-<h2>Previsioni più personali</h2>
+<div class="ex-h2" data-niv="2">Previsioni più personali</div>
 <p>Nel tuo profilo, la sezione <strong>Tarocchi divinatori</strong> ti permette di inserire, se lo desideri, alcuni dati personali per previsioni personalizzate. Sono facoltativi e <strong>restano sul tuo telefono</strong>: non vengono inviati online.</p>
 </div>
 <div class="info-card">
-<h2>Una sorpresa da vivere con un sorriso</h2>
+<h5 class="ex-h2" data-niv="2">Un gioco dei tarocchi da prendere col sorriso</h5>
 <p>La Divinazione della Morte è un <strong>intrattenimento</strong> che prolunga l'atmosfera del gioco. Le sue previsioni non hanno alcun valore reale e non sostituiscono alcun consiglio, che si tratti di amore, denaro o salute.</p>
 </div>
 <div class="info-card">
-<h2>Domande frequenti sulla Divinazione della Morte</h2>
-<h3>Posso ottenere la lettura della Morte giocando da solo contro l'IA?</h3>
+<h6 class="ex-h2" data-niv="2">La Mietitrice del gioco dei tarocchi in domande</h6>
+<div class="ex-h3" data-niv="3">Posso ottenere la lettura della Morte giocando da solo contro l'IA?</div>
 <p>No. La divinazione è riservata al vincitore di una partita online o di un torneo, con 3-5 giocatori. Le partite offline servono per allenarsi.</p>
-<h3>Devo vincere ogni smazzata?</h3>
+<div class="ex-h3" data-niv="3">Devo vincere ogni smazzata?</div>
 <p>No. Conta solo la classifica sul totale finale della partita: devi finire primo.</p>
-<h3>La Divinazione della Morte costa qualcosa?</h3>
+<div class="ex-h3" data-niv="3">La Divinazione della Morte costa qualcosa?</div>
 <p>No. Fa parte di Tarot Gotico 2026, disponibile su <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" target="_blank">Google Play</a>.</p>
-<h3>Le informazioni del mio profilo vengono condivise?</h3>
+<div class="ex-h3" data-niv="3">Le informazioni del mio profilo vengono condivise?</div>
 <p>No. I dati facoltativi della sezione Tarocchi divinatori sono salvati sul tuo telefono.</p>
 </div>
 <div class="info-card">

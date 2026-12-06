@@ -79,6 +79,14 @@
 }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -113,6 +121,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -161,6 +176,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -231,6 +253,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -248,6 +271,7 @@
                          overflow-x: auto; white-space: pre; font-size: 0.9rem; }
         .info-card code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; }
         .info-card h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
+.info-card .ex-h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
         pre, pre code { white-space: pre-wrap; word-break: break-all; overflow-x: auto; max-width: 100%; }
     
         .article-meta { color: var(--text-muted); font-size: 0.9rem; margin: 0 0 0.8rem; opacity: 0.85; }
@@ -273,7 +297,7 @@
 <body>
 
     <header>
-        <h1>Blog Tarot Gothique 2026</h1>
+        <h1 class="ex-h1" data-niv="1">Compter les points au jeu de tarot : la méthode</h1>
         <nav class="main-nav">
             <a href="../">Jeu de tarot</a>
             <a href="../regles.html">Règles du Tarot</a>
@@ -286,11 +310,10 @@
     <main>
 
         <article class="info-card">
-            <h2>Comment compter les points au tarot : méthode et exemples chiffrés</h2>
             <p class="article-meta">Publié le <time datetime="2026-11-23T06:00:00+00:00">23 novembre 2026</time> par Cyril Darbost</p>
             <div class="article-corps">
 <p>Compter les points au tarot fait peur aux débutants, alors que tout repose sur trois étapes : compter les cartes gagnées par le preneur, comparer ce total à un seuil, puis appliquer le contrat. Voici la méthode utilisée dans Tarot Gothique 2026, avec des exemples chiffrés que vous pouvez refaire à la main.</p>
-<h2>Étape 1 : la valeur des cartes</h2>
+<h2 class="ex-h2" data-niv="2">La valeur des cartes du jeu de tarot</h2>
 <p>Un jeu de tarot compte 78 cartes et vaut <strong>91 points</strong> au total. Chaque carte a une valeur :</p>
 <table>
 <thead>
@@ -327,7 +350,7 @@
 </tbody>
 </table>
 <p>Pour aller vite, on regroupe souvent une carte forte avec une petite carte : un Roi et une petite carte font 5 points, une Dame et une petite carte 4 points. Le résultat est le même, c'est seulement plus rapide à additionner. À la fin de la donne, on ne compte que les plis du preneur (et ceux de son partenaire à 5 joueurs), <strong>écart compris</strong> : les cartes écartées au chien appartiennent au preneur.</p>
-<h2>Étape 2 : le seuil fixé par les Bouts</h2>
+<h3 class="ex-h2" data-niv="2">Les Bouts et le seuil du jeu de tarot</h3>
 <p>Plus le preneur a remporté de Bouts, moins il lui faut de points pour réussir son contrat :</p>
 <ul>
 <li>3 Bouts : 36 points ;</li>
@@ -336,19 +359,19 @@
 <li>aucun Bout : 56 points.</li>
 </ul>
 <p>La différence entre le total du preneur et ce seuil s'appelle l'<strong>écart</strong>. Si le total atteint ou dépasse le seuil, le contrat est réussi ; sinon, le preneur « chute ».</p>
-<h2>Étape 3 : la formule de la donne</h2>
+<h4 class="ex-h2" data-niv="2">La formule d'une donne de jeu de tarot</h4>
 <p>La valeur de la donne se calcule ainsi :</p>
 <p><strong>(25 + écart) × multiplicateur du contrat</strong></p>
 <p>Le multiplicateur vaut 1 pour une Petite, 2 pour une Garde, 4 pour une Garde sans et 6 pour une Garde contre. À 3 et 4 joueurs, chaque défenseur paie cette valeur au preneur s'il réussit, ou la reçoit s'il chute. Le preneur gagne donc la valeur de la donne autant de fois qu'il a d'adversaires.</p>
-<h2>Cinq exemples</h2>
+<h5 class="ex-h2" data-niv="2">Cinq exemples de donnes de jeu de tarot</h5>
 <p><strong>1. Une Petite qui chute (4 joueurs).</strong> Le preneur a 1 Bout et 48 points. Il lui en fallait 51 : il chute de 3. La donne vaut (25 + 3) × 1 = 28. Chaque défenseur gagne 28 points, le preneur en perd 84.</p>
 <p><strong>2. Une Garde sans réussie (4 joueurs).</strong> Avec les 3 Bouts et 50 points, le preneur dépasse son seuil de 36 de 14 points. La donne vaut (25 + 14) × 4 = 156. Il gagne 468 points, chaque défenseur en perd 156.</p>
 <p><strong>3. Une Garde avec petit au bout.</strong> Le preneur a 2 Bouts, 44 points, et il remporte le dernier pli avec le Petit. L'écart est de 3. Le petit au bout ajoute 10 points avant le multiplicateur : (25 + 3 + 10) × 2 = 76 par défenseur, soit 228 points pour le preneur. Si c'était la défense qui avait mené le Petit au bout, on aurait retiré ces 10 points : (25 + 3 − 10) × 2 = 36.</p>
 <p><strong>4. Une Garde avec une poignée.</strong> Même contrat, 2 Bouts, 46 points (écart de 5), et un défenseur a montré une poignée simple. Dans Tarot Gothique, la prime de poignée (20, 30 ou 40 points) n'est pas multipliée et revient au camp qui gagne la donne, même si c'est l'autre camp qui l'a montrée. Ici, le preneur gagne : (25 + 5) × 2 + 20 = 80 par défenseur, 240 pour le preneur.</p>
 <p><strong>5. Une Garde à 5 joueurs.</strong> Le preneur et son partenaire ont 1 Bout et 55 points : l'écart est de 4 et la donne vaut (25 + 4) × 2 = 58. Les trois défenseurs perdent 58 points chacun ; le preneur gagne deux fois la valeur (116) et son partenaire une fois (58). Le total fait bien zéro.</p>
-<h2>Le chelem, à part</h2>
+<div class="ex-h2" data-niv="2">Le chelem, à part</div>
 <p>Remporter tous les plis donne une prime qui s'ajoute sans multiplicateur : 400 points pour un chelem annoncé et réussi, 200 points s'il n'était pas annoncé. Un chelem annoncé puis manqué coûte 200 points.</p>
-<h2>Vérifier sans calculatrice</h2>
+<h6 class="ex-h2" data-niv="2">Vérifier ses points de jeu de tarot sans calculatrice</h6>
 <p>Une astuce pour contrôler un total : les deux camps doivent toujours totaliser 91 points. Si vous comptez les plis de la défense plutôt que ceux du preneur, il suffit de soustraire de 91.</p>
 <p>Dans <a href="../index.html">Tarot Gothique 2026</a>, tout ce calcul est fait par l'application et affiché dans la feuille de marque en fin de donne, avec le détail des primes. Pour réviser l'ensemble des règles, consultez la page <a href="../regles.html">règles du jeu de tarot</a>, ou entraînez-vous directement <a href="../jouer/">dans le navigateur</a>.</p>
             </div>
@@ -356,7 +379,7 @@
         </article>
 
         <section class="info-card" id="commentaires">
-            <h2>Commentaires</h2>
+            <div class="ex-h2" data-niv="2">Commentaires</div>
             <div id="liste-commentaires">Chargement des commentaires…</div>
             <form id="form-commentaire" class="form-commentaire">
                 <label for="pseudo">Pseudo</label>

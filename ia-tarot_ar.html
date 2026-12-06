@@ -173,6 +173,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -207,6 +215,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -255,6 +270,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -325,6 +347,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -343,11 +366,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>الذكاء الاصطناعي في لعبة التاروت القوطي: خصم يتذكر لعبك</h1>
+<h1 class="ex-h1" data-niv="1">الذكاء الاصطناعي في لعبة ورق التاروت القوطية</h1>
 <nav class="main-nav">
 <a class="" href="index_ar.html">الرئيسية / اللعبة</a>
 <a class="" href="regles_ar.html">قواعد التاروت</a>
@@ -380,7 +404,7 @@
 <p>تصف هذه الصفحة بدقة ما يفعله هذا الذكاء الاصطناعي: ما يتذكره خلال الجولة، وما يتعلمه عنك من مباراة إلى أخرى، ولماذا يخطئ أحيانًا عمدًا، وكيف يتكيّف مستواه في المنافسات.</p>
 </div>
 <div class="info-card">
-<h2>ما الذي يجعل ذكاء لعبة الورق هذه قويًا</h2>
+<h2 class="ex-h2" data-niv="2">قوة الذكاء الاصطناعي في لعبة ورق التاروت</h2>
 <ul>
 <li><strong>صفر حركات مخالفة:</strong> كل ورقة يلعبها تحترم قواعد التاروت.</li>
 <li><strong>مزايدة مدروسة:</strong> يقيّم يده كلاعب متمرّس قبل أن يأخذ.</li>
@@ -394,16 +418,16 @@
             <figure class="section-photo"><picture><source srcset="jeux-en-ligne.webp" type="image/webp"><img src="jeux-en-ligne.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="ألعاب أونلاين: الأكلة الأولى في مباراة تاروت لأربعة لاعبين على الطاولة القوطية"></picture><figcaption>ألعاب أونلاين: الأكلة الأولى في مباراة تاروت لأربعة لاعبين على الطاولة القوطية</figcaption></figure>
 </div>
 <div class="info-card">
-<h2>لاعب يحترم القواعد دائمًا</h2>
+<div class="ex-h2" data-niv="2">لاعب يحترم القواعد دائمًا</div>
 <p>قبل كل حركة لا يأخذ الذكاء الاصطناعي في الحسبان إلا الأوراق التي تسمح بها القواعد: <strong>اتّباع اللون المفتتح</strong>، و<strong>القطع بالأتو</strong> عند التعذّر، و<strong>القطع بأتو أعلى</strong> عند الإلزام. ولا يلعب أبدًا ورقة مخالفة، لذا تجري المباراة ضده تمامًا كما تجري حول طاولة حقيقية.</p>
 </div>
 <div class="info-card">
-<h2>مزايدة مدروسة</h2>
+<h3 class="ex-h2" data-niv="2">مزايدات مدروسة في لعبة ورق التاروت</h3>
 <p>ليقرر هل يأخذ أم لا، يفحص الذكاء الاصطناعي يده كلاعب خبير: <strong>الـBouts</strong> لديه، و<strong>طول أوراق الأتو وقوتها</strong>، و<strong>ملوكه وملكاته</strong>، و<strong>ألوانه الطويلة</strong>، و<strong>ألوانه الفارغة وأوراقه المنفردة</strong>. ومن ذلك يختار العقد المناسب، من الـPetite إلى الـGarde contre، أو يمرّر.</p>
 <p>كما يحذر من <strong>Petit ضعيف الحماية</strong>: فمع قلة الأتو اللازمة للدفاع عنه قد يُؤسر، والذكاء الاصطناعي يأخذ ذلك في الحسبان قبل الالتزام.</p>
 </div>
 <div class="info-card">
-<h2>استدعاء الملك والرمي كلاعب خبير</h2>
+<div class="ex-h2" data-niv="2">استدعاء الملك والرمي كلاعب خبير</div>
 <p>في مباريات الخمسة <strong>يستدعي الذكاء الاصطناعي الآخذ ملك أطول ألوانه</strong> الذي لا يملكه: فيعتمد على قوته ويجبر الآخرين على قطع ذلك اللون بالأتو. ولا يستدعي نفسه إلا كحل أخير. أما في الرمي فيتصرف هكذا:</p>
 <ul>
 <li><strong>ألوان فارغة مُعدّة مسبقًا:</strong> يرمي أولًا ألوانه الأقصر ليصنع ألوانًا فارغة.</li>
@@ -413,7 +437,7 @@
 </ul>
 </div>
 <div class="info-card">
-<h2>ذاكرة كاملة للجولة</h2>
+<h4 class="ex-h2" data-niv="2">ذكاء اصطناعي للعبة ورق التاروت بذاكرة كاملة</h4>
 <p>خلال كل جولة يدوّن الذكاء الاصطناعي ما يحفظه لاعب ممتاز في ذهنه. ويُعاد ضبط كل شيء في الجولة التالية.</p>
 <ul>
 <li><strong>الأوراق الملعوبة:</strong> كل ورقة لُعبت منذ اللمّة الأولى. لذا يعرف أي أوراق كل لون ما زالت مخفية، ويتعرّف إلى <strong>الورقة المسيطرة</strong>.</li>
@@ -425,7 +449,7 @@
 <p><strong>في مباريات الخمسة يتحرى عن الشريك المخفي</strong>: اللاعب الذي يحمّل لمّات الآخذ بالنقاط يصبح مشتبهًا به، ومن يحمّل لمّات الدفاع يبعث على الطمأنينة، ويتأكد الشريك فور ظهور الملك المستدعى. وفي الدفاع، في اللمّة الثانية، قد يفتتح بأصغر ورقة من اللون المستدعى لإخراج الملك.</p>
 </div>
 <div class="info-card">
-<h2>احتمالات في كل لمّة</h2>
+<div class="ex-h2" data-niv="2">احتمالات في كل لمّة</div>
 <p>بفضل ذاكرته يحسب الذكاء الاصطناعي قبل أن يلعب:</p>
 <ul>
 <li><strong>خطر القطع بالأتو:</strong> اللاعب الذي نفد منه اللون لكنه ما زال يملك أتو سيقطع؛ وإلا يقدّر الذكاء الاصطناعي احتمال ألّا يملك أيًّا من الأوراق المخفية، آخذًا في الحسبان ميله إلى القطع.</li>
@@ -434,7 +458,7 @@
 <p><strong>عند اتّباع اللون</strong> يحمّل اللمّة بالنقاط إذا كان ذلك آمنًا أو إذا كانت ذاهبة إلى حليف مؤكد. <strong>وعند الرمي</strong> يشير إلى لون ملكه أو يصنع لونًا فارغًا بورقة منخفضة من لون قصير. <strong>وعند الافتتاح</strong> يتبع استراتيجية مختلفة في الهجوم والدفاع، ويفضّل لونًا لا يستطيع أي خصم قطعه.</p>
 </div>
 <div class="info-card">
-<h2>إتقان الـPetit</h2>
+<div class="ex-h2" data-niv="2">إتقان الـPetit</div>
 <ul>
 <li><strong>مع يد غنية بالأتو:</strong> يحتفظ بالـPetit إلى <strong>اللمّة الأخيرة</strong>، بشرط أن يمنحه حسابه فرصًا جيدة: يقارن أوراق أتوه بتلك التي ما زالت مخفية في أيدي الخصوم.</li>
 <li><strong>مع قليل من الأتو، أو حين يزداد الخطر:</strong> <strong>ينقذ الـPetit</strong> في أسرع وقت ممكن، بإدخاله في لمّة آمنة.</li>
@@ -442,7 +466,7 @@
 <p>الـPetit (1 الأتو) أحد الـBouts الثلاثة ويمنح مكافأة إذا لُعب في اللمّة الأخيرة. ويديره الذكاء الاصطناعي بمنهجية:</p>
 </div>
 <div class="info-card">
-<h2>ذكاء اصطناعي يتعلم عاداتك</h2>
+<h5 class="ex-h2" data-niv="2">ذكاء اصطناعي للعبة ورق التاروت يتعلّم عاداتك</h5>
 <p>من جولة إلى أخرى يراقب الذكاء الاصطناعي طريقة لعب كل لاعب ويبني ملفًا مرتّبًا حسب الدور الذي شغله: آخذ أو دفاع أو شريك.</p>
 <p>ويكمّل هذه المتابعة بـ<strong>ملف عام</strong> لكل لاعب: كم مرة يأخذ، وعقده المفضل، وعدوانيته، وميله إلى القطع، ونسبة نجاحه.</p>
 <p>لا تُحتسب العادة إلا بعد <strong>ملاحظتها مرات كافية</strong>، و<strong>للمواقف الحديثة وزن أكبر</strong>: اللاعب الذي يغيّر أسلوبه يُعاد تقييمه بسرعة، ومباراة واحدة لا تكفي أبدًا لتصنيفه.</p>
@@ -463,12 +487,12 @@
 </table></div>
 </div>
 <div class="info-card">
-<h2>عامل بشري بنسبة 7% على الأوراق المحايدة</h2>
+<div class="ex-h2" data-niv="2">عامل بشري بنسبة 7% على الأوراق المحايدة</div>
 <p>الذكاء الاصطناعي الذي يلعب الحركة المثالية دائمًا يكون متوقَّعًا وقليل المتعة في مواجهته. لذلك يلعب الذكاء الاصطناعي في التاروت القوطي، في <strong>نحو 7% من قراراته</strong>، ورقة منخفضة مختلفة عن الأفضل، كما يفعل لاعب بشري.</p>
 <p>لا يُطبَّق هذا العامل البشري إلا على <strong>الأوراق المحايدة</strong>: <strong>أبدًا</strong> لا على ورقة ذات نقاط، ولا على أتو، ولا على الـPetit أو الـExcuse، وأبدًا لا على حركة تغيّر الفائز باللمّة. ينوّع الذكاء الاصطناعي لعبه دون أن يمنح خصومه أي نقاط.</p>
 </div>
 <div class="info-card">
-<h2>مستوى مكيّف للبطولات</h2>
+<div class="ex-h2" data-niv="2">مستوى مكيّف للبطولات</div>
 <p>خارج البطولات يلعب الذكاء الاصطناعي بكامل قوته، مع عامله البشري بنسبة 7% فقط. وفي <strong>بطولة نهاية الأسبوع</strong> يتوقف مستوى الروبوتات على فئة اللاعب، التي يحددها الخادم حسب <strong>نسبة فوزه</strong>.</p>
 <div class="table-defile"><table>
 <tr><th scope="col">الفئة</th><th scope="col">معيار التصنيف</th><th scope="col">الحركات العشوائية لروبوتات الطاولة</th></tr>
@@ -479,14 +503,14 @@
 <p>تُحدَّد الفئة في نهاية تصفيات الجمعة ولا يمكن اختيارها. الروبوت ذو المستوى الأدنى يخطئ أكثر، في اللعب كما في المزايدة، ويولي عاداتك اهتمامًا أقل.</p>
 </div>
 <div class="info-card">
-<h2>أسئلة شائعة عن الذكاء الاصطناعي</h2>
-<h3>هل يمكنني لعب التاروت وحدي ضد الحاسوب؟</h3>
+<h6 class="ex-h2" data-niv="2">الذكاء الاصطناعي في لعبة ورق التاروت: أسئلة</h6>
+<div class="ex-h3" data-niv="3">هل يمكنني لعب التاروت وحدي ضد الحاسوب؟</div>
 <p>نعم. يملأ الذكاء الاصطناعي المقاعد الفارغة: يمكنك لعب مباراة تاروت كاملة بـ3 أو 4 أو 5 لاعبين وحدك، على هاتف ذكي أو جهاز لوحي يعمل بنظام Android.</p>
-<h3>هل يرى الذكاء الاصطناعي أوراقي؟</h3>
+<div class="ex-h3" data-niv="3">هل يرى الذكاء الاصطناعي أوراقي؟</div>
 <p>لا. لا يعرف إلا يده والأوراق التي يراها الجميع؛ واستنتاجاته تأتي من اللمّات الملعوبة، تمامًا مثل اللاعب البشري.</p>
-<h3>هل يتكيّف الذكاء الاصطناعي مع مستواي؟</h3>
+<div class="ex-h3" data-niv="3">هل يتكيّف الذكاء الاصطناعي مع مستواي؟</div>
 <p>في البطولات نعم: يتوقف مستوى الروبوتات على فئتك المحسوبة من نسبة فوزك. وخارج البطولات يلعب الذكاء الاصطناعي بكامل قوته، مع نحو 7% من الحركات غير المثالية عمدًا.</p>
-<h3>هل تُرسل عادات لعبي عبر الإنترنت؟</h3>
+<div class="ex-h3" data-niv="3">هل تُرسل عادات لعبي عبر الإنترنت؟</div>
 <p>لا. يبقى ملف عاداتك على جهازك. ولا يُرسل إلى الخادم سوى عدد الجولات التي لعبتها وفزت بها، لتحديد فئتك في البطولة.</p>
 </div>
 <div class="info-card">

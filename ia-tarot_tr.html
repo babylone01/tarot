@@ -173,6 +173,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -207,6 +215,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -255,6 +270,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -325,6 +347,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -343,11 +366,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>Gotik tarot kart oyununun yapay zekâsı: oyununuzu hatırlayan bir rakip</h1>
+<h1 class="ex-h1" data-niv="1">Gotik tarot kart oyununun yapay zekâsı</h1>
 <nav class="main-nav">
 <a class="" href="index_tr.html">Ana sayfa / Oyun</a>
 <a class="" href="regles_tr.html">Tarot kuralları</a>
@@ -380,7 +404,7 @@
 <p>Bu sayfa yapay zekânın tam olarak ne yaptığını anlatır: bir el boyunca neyi hatırladığını, oyundan oyuna sizin hakkınızda ne öğrendiğini, neden bazen bilerek hata yaptığını ve seviyesinin rekabette nasıl ayarlandığını.</p>
 </div>
 <div class="info-card">
-<h2>Bu kart oyununun yapay zekâsını güçlü kılan nedir?</h2>
+<h2 class="ex-h2" data-niv="2">Tarot kart oyunu yapay zekâsının gücü</h2>
 <ul>
 <li><strong>Sıfır kural dışı hamle:</strong> oynadığı her kart tarot kurallarına uyar.</li>
 <li><strong>Düşünülmüş ihale:</strong> almadan önce elini deneyimli bir oyuncu gibi değerlendirir.</li>
@@ -394,16 +418,16 @@
             <figure class="section-photo"><picture><source srcset="jeux-en-ligne.webp" type="image/webp"><img src="jeux-en-ligne.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Çevrimiçi oyunlar: gotik masada 4 oyunculu tarot oyununun ilk eli"></picture><figcaption>Çevrimiçi oyunlar: gotik masada 4 oyunculu tarot oyununun ilk eli</figcaption></figure>
 </div>
 <div class="info-card">
-<h2>Kurallara her zaman uyan bir oyuncu</h2>
+<div class="ex-h2" data-niv="2">Kurallara her zaman uyan bir oyuncu</div>
 <p>Her hamleden önce yapay zekâ yalnızca kuralların izin verdiği kartları değerlendirir: <strong>açılan renge uymak</strong>, uyamadığında <strong>kozlamak</strong>, gerektiğinde <strong>üstten kozlamak</strong>. Asla kural dışı bir kart oynamaz; bu yüzden ona karşı bir oyun, gerçek bir masa başındaki gibi geçer.</p>
 </div>
 <div class="info-card">
-<h2>Düşünülmüş ihale</h2>
+<h3 class="ex-h2" data-niv="2">Tarot kart oyununda düşünülmüş ihaleler</h3>
 <p>Almaya karar vermek için yapay zekâ elini deneyimli bir oyuncu gibi inceler: <strong>Bouts</strong>'ı, <strong>kozlarının uzunluğu ve gücü</strong>, <strong>papaz ve kızları</strong>, <strong>uzun renkleri</strong>, <strong>eksik renkleri ve tekleri</strong>. Buna göre Petite'ten Garde contre'a kadar doğru kontratı seçer ya da pas der.</p>
 <p>Ayrıca <strong>iyi korunmayan bir Petit</strong> konusunda dikkatlidir: onu savunacak kadar koz yoksa ele geçirilebilir; yapay zekâ bunu hesaba katarak karar verir.</p>
 </div>
 <div class="info-card">
-<h2>Deneyimli bir oyuncu gibi papaz çağırma ve kart atma</h2>
+<div class="ex-h2" data-niv="2">Deneyimli bir oyuncu gibi papaz çağırma ve kart atma</div>
 <p>5 oyunculu oyunlarda alıcı yapay zekâ, elinde olmayan <strong>en uzun renginin papazını çağırır</strong>: gücüne dayanır ve diğerlerini o renkte kozlamaya zorlar. Kendini ancak son çare olarak çağırır. Kart atarken şöyle ilerler:</p>
 <ul>
 <li><strong>Önceden hazırlanan eksik renkler:</strong> önce eksik renk oluşturmak için en kısa renklerini atar.</li>
@@ -413,7 +437,7 @@
 </ul>
 </div>
 <div class="info-card">
-<h2>Elin eksiksiz hafızası</h2>
+<h4 class="ex-h2" data-niv="2">Tam hafızalı bir tarot kart oyunu yapay zekâsı</h4>
 <p>Her el boyunca yapay zekâ, çok iyi bir oyuncunun aklında tuttuklarını kaydeder. Bir sonraki el için her şey sıfırlanır.</p>
 <ul>
 <li><strong>Oynanan kartlar:</strong> ilk elden beri oynanan her kart. Böylece her rengin hangi kartlarının hâlâ gizli olduğunu bilir ve bir <strong>hâkim kartı</strong> tanır.</li>
@@ -425,7 +449,7 @@
 <p><strong>5 oyunculu oyunlarda gizli ortağı araştırır</strong>: alıcının ellerine puan yükleyen oyuncu şüpheli olur, savunmanın ellerine yükleyen güven verir ve çağrılan papaz çıktığı anda ortak doğrulanır. Savunmada, ikinci elde, papazı çıkarmak için çağrılan rengin en küçük kartıyla bile açar.</p>
 </div>
 <div class="info-card">
-<h2>Her elde olasılıklar</h2>
+<div class="ex-h2" data-niv="2">Her elde olasılıklar</div>
 <p>Hafızası sayesinde yapay zekâ oynamadan önce hesaplar:</p>
 <ul>
 <li><strong>Kozlanma riski:</strong> o renkten kartı bitmiş ama kozu olan bir oyuncu kozlayacaktır; aksi hâlde yapay zekâ, kozlama eğilimini de hesaba katarak onun gizli kartların hiçbirine sahip olmama olasılığını tahmin eder.</li>
@@ -434,7 +458,7 @@
 <p><strong>Renge uyarken</strong>, güvenli olduğunda ya da kesin bir müttefike gittiğinde ele puan yükler. <strong>Kart atarken</strong>, papazının rengini işaret eder ya da kısa bir renkten küçük bir kartla eksik renk oluşturur. <strong>Eli açarken</strong>, saldırıda ve savunmada farklı bir strateji izler ve hiçbir rakibin kozlayamayacağı bir rengi tercih eder.</p>
 </div>
 <div class="info-card">
-<h2>Petit'e hâkimiyet</h2>
+<div class="ex-h2" data-niv="2">Petit'e hâkimiyet</div>
 <ul>
 <li><strong>Kozu bol bir elle:</strong> hesabı ona iyi şans verdiği sürece Petit'i <strong>son el</strong> için saklar: kozlarını rakiplerin ellerinde hâlâ gizli olanlarla karşılaştırır.</li>
 <li><strong>Az kozla ya da risk arttığında:</strong> <strong>Petit'i</strong> mümkün olan en kısa sürede güvenli bir ele sıkıştırarak <strong>kurtarır</strong>.</li>
@@ -442,7 +466,7 @@
 <p>Petit (kozun 1'i) üç Bout'tan biridir ve son elde oynanırsa prim kazandırır. Yapay zekâ onu yöntemli bir şekilde yönetir:</p>
 </div>
 <div class="info-card">
-<h2>Alışkanlıklarınızı öğrenen bir yapay zekâ</h2>
+<h5 class="ex-h2" data-niv="2">Alışkanlıklarınızı öğrenen tarot kart oyunu yapay zekâsı</h5>
 <p>Bir elden diğerine yapay zekâ her oyuncunun nasıl oynadığını gözlemler ve üstlendiği role göre sınıflanmış bir profil oluşturur: alıcı, savunma ya da ortak.</p>
 <p>Bu takibi her oyuncunun <strong>genel profiliyle</strong> tamamlar: ne sıklıkla aldığı, sevdiği kontrat, saldırganlığı, kozlama eğilimi, başarı oranı.</p>
 <p>Bir alışkanlık ancak <strong>yeterince sık gözlemlendiğinde</strong> sayılır ve <strong>yakın tarihli durumlar daha ağır basar</strong>: tarzını değiştiren bir oyuncu hızla yeniden değerlendirilir ve tek bir oyun onu etiketlemeye asla yetmez.</p>
@@ -463,12 +487,12 @@
 </table></div>
 </div>
 <div class="info-card">
-<h2>Nötr kartlarda %7 insan faktörü</h2>
+<div class="ex-h2" data-niv="2">Nötr kartlarda %7 insan faktörü</div>
 <p>Her zaman kusursuz hamleyi yapan bir yapay zekâ tahmin edilebilirdir ve karşısında oynamak pek eğlenceli değildir. Bu yüzden Gotik Tarot yapay zekâsı <strong>kararlarının yaklaşık %7'sinde</strong>, tıpkı bir insan oyuncu gibi, en iyisinden farklı küçük bir kart oynar.</p>
 <p>Bu insan faktörü yalnızca <strong>nötr kartlara</strong> uygulanır: <strong>asla</strong> puan değeri olan bir kart, koz, Petit ya da Excuse değil ve asla eli kimin kazanacağını değiştirecek bir hamle değil. Yapay zekâ oyununu çeşitlendirir ama rakiplerine asla puan vermez.</p>
 </div>
 <div class="info-card">
-<h2>Turnuvalara uyarlanmış bir seviye</h2>
+<div class="ex-h2" data-niv="2">Turnuvalara uyarlanmış bir seviye</div>
 <p>Turnuvalar dışında yapay zekâ, yalnızca %7 insan faktörüyle tam güçte oynar. <strong>Hafta sonu turnuvasında</strong> botların seviyesi, sunucunun <strong>kazanma oranına</strong> göre atadığı oyuncu kategorisine bağlıdır.</p>
 <div class="table-defile"><table>
 <tr><th scope="col">Kategori</th><th scope="col">Atama</th><th scope="col">Masadaki botların rastgele hamleleri</th></tr>
@@ -479,14 +503,14 @@
 <p>Kategori cuma elemelerinin sonunda atanır ve seçilemez. Daha düşük seviyeli bir bot, hem oyunda hem ihalede daha sık hata yapar ve alışkanlıklarınıza daha az dikkat eder.</p>
 </div>
 <div class="info-card">
-<h2>Yapay zekâ hakkında sık sorulan sorular</h2>
-<h3>Bilgisayara karşı tek başıma tarot oynayabilir miyim?</h3>
+<h6 class="ex-h2" data-niv="2">Tarot kart oyunu yapay zekâsı hakkında sorular</h6>
+<div class="ex-h3" data-niv="3">Bilgisayara karşı tek başıma tarot oynayabilir miyim?</div>
 <p>Evet. Boş yerleri yapay zekâ doldurur: Android akıllı telefon ya da tablette, tek başınıza 3, 4 ya da 5 oyunculu eksiksiz bir tarot oyunu oynayabilirsiniz.</p>
-<h3>Yapay zekâ kartlarımı görebilir mi?</h3>
+<div class="ex-h3" data-niv="3">Yapay zekâ kartlarımı görebilir mi?</div>
 <p>Hayır. Yalnızca kendi elini ve herkesin görebildiği kartları bilir; çıkarımları, tıpkı bir insan oyuncununki gibi, oynanan ellerden gelir.</p>
-<h3>Yapay zekâ seviyeme uyum sağlar mı?</h3>
+<div class="ex-h3" data-niv="3">Yapay zekâ seviyeme uyum sağlar mı?</div>
 <p>Turnuvalarda evet: botların seviyesi, kazanma oranınızdan hesaplanan kategorinize bağlıdır. Turnuvalar dışında yapay zekâ, kasıtlı olarak kusurlu yaklaşık %7 hamleyle tam güçte oynar.</p>
-<h3>Oyun alışkanlıklarım İnternet üzerinden gönderiliyor mu?</h3>
+<div class="ex-h3" data-niv="3">Oyun alışkanlıklarım İnternet üzerinden gönderiliyor mu?</div>
 <p>Hayır. Alışkanlık profiliniz cihazınızda kalır. Turnuva kategorinizi belirlemek için sunucuya yalnızca oynadığınız ve kazandığınız el sayıları gönderilir.</p>
 </div>
 <div class="info-card">

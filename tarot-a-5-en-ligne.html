@@ -105,6 +105,14 @@
 }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.78);
@@ -141,6 +149,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.6rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.6rem;
@@ -196,6 +211,12 @@
             margin: 0 0 0.3rem 0;
             text-shadow: 0 1px 3px rgba(0,0,0,0.8);
         }
+.top-description .ex-h2 {
+            color: #ffffff;
+            font-size: 1.25rem;
+            margin: 0 0 0.3rem 0;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+        }
         .top-description p {
             color: var(--text-muted);
             font-size: 0.92rem;
@@ -243,6 +264,11 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .feature-card h3 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.02rem;
+        }
+.feature-card .ex-h3 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.02rem;
@@ -307,7 +333,17 @@
             font-size: 1.12rem;
             margin: 0 0 0.45rem 0;
         }
+.content-card .ex-h2 {
+            color: var(--primary-gold);
+            font-size: 1.12rem;
+            margin: 0 0 0.45rem 0;
+        }
         .content-card h3 {
+            color: #ffffff;
+            font-size: 0.98rem;
+            margin: 0.7rem 0 0.25rem 0;
+        }
+.content-card .ex-h3 {
             color: #ffffff;
             font-size: 0.98rem;
             margin: 0.7rem 0 0.25rem 0;
@@ -361,6 +397,7 @@
         .video-facade:focus-visible { outline: 3px solid var(--primary-gold); outline-offset: 2px; }
         .teaser-faucheuse { border: 1px solid var(--primary-gold); box-shadow: 0 0 18px rgba(243, 208, 96, 0.25); }
         .teaser-faucheuse h2 { color: var(--primary-gold); }
+.teaser-faucheuse .ex-h2 { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -370,6 +407,7 @@
         /* Section « Télécharger » : une carte par plateforme. */
         .telechargement { width: 100%; max-width: 1170px; box-sizing: border-box; margin: 2rem auto; padding: 0 16px; text-align: center; }
         .telechargement > h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
+.telechargement > .ex-h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
         .telechargement > p { opacity: 0.85; margin-top: 0; }
         .plateformes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 1.2rem 0; }
         @media (max-width: 900px) { .plateformes { grid-template-columns: repeat(2, 1fr); } }
@@ -378,6 +416,7 @@
                       border: 1px solid rgba(212, 175, 55, 0.35); background: rgba(20, 16, 28, 0.85); color: inherit; }
         .plateforme svg { color: var(--primary-gold); }
         .plateforme h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
+.plateforme .ex-h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
         .plateforme p { margin: 0; font-size: 0.92rem; opacity: 0.85; flex-grow: 1; }
         .plateforme .bouton-plateforme { display: inline-block; margin-top: 0.4rem; padding: 0.6rem 1.2rem; border-radius: 30px; font-weight: 700;
                       text-decoration: none; background: var(--primary-gold); color: #14101c; }
@@ -387,12 +426,13 @@
         .plateforme .badge { margin-top: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 30px; border: 1px solid var(--primary-gold);
                       color: var(--primary-gold); font-size: 0.85rem; font-weight: 700; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 
     <header>
-        <h1>Le tarot à 5 en ligne et sur application</h1>
+        <h1 class="ex-h1" data-niv="1">Le jeu de tarot à 5 en ligne</h1>
         <nav class="main-nav">
             <a href="./">Jeu de tarot</a>
             <a href="regles.html">Règles du Tarot</a>
@@ -423,7 +463,7 @@
     <main>
         <p class="fil-ariane" style="font-size:0.85rem;opacity:0.8;margin:0 0 0.8rem;"><a href="./" style="color:var(--primary-gold, #d4af37);">Accueil</a> › Tarot à 5 en ligne</p>
         <div class="top-description">
-            <h2>Cinq joueurs, un Roi appelé, un partenaire secret</h2>
+            <h2 class="ex-h2" data-niv="2">Jeu de tarot à 5 : un Roi appelé, un partenaire secret</h2>
             <p>Le <strong>tarot à 5</strong> est la variante la plus conviviale du jeu de tarot, et la plus difficile à organiser autour d'une vraie table. L'<strong>application de tarot</strong> Tarot Gothique 2026 vous y installe en quelques secondes : seul contre quatre adversaires IA, entre amis ou face à des joueurs en ligne.</p>
             <div class="cta-container"><a class="cta-button" href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Installer sur Google Play</a></div>
         </div>
@@ -436,45 +476,45 @@
 
         <div class="features-grid">
             <div class="feature-card">
-                <h3>Appel du Roi</h3>
+                <div class="ex-h3" data-niv="3">Appel du Roi</div>
                 <p>Le preneur choisit une couleur ; le détenteur du Roi devient son partenaire, en secret.</p>
             </div>
             <div class="feature-card">
-                <h3>Scores calculés</h3>
+                <div class="ex-h3" data-niv="3">Scores calculés</div>
                 <p>Deux parts au preneur, une au partenaire, une à payer pour chaque défenseur.</p>
             </div>
             <div class="feature-card">
-                <h3>Toujours cinq à table</h3>
+                <div class="ex-h3" data-niv="3">Toujours cinq à table</div>
                 <p>En solo ou en salon privé, l&#x27;IA occupe les places libres.</p>
             </div>
         </div>
 
         <section class="telechargement" id="telecharger">
-            <h2>Télécharger Tarot Gothique 2026 : Android, Web, Linux et Windows</h2>
+            <div class="ex-h2" data-niv="2">Télécharger Tarot Gothique 2026 : Android, Web, Linux et Windows</div>
             <p>Choisissez votre plateforme : la même expérience partout, en solo face à l’IA ou en ligne face à de vrais adversaires.</p>
             <div class="plateformes">
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M10 22a14 14 0 0 1 28 0z" fill="#3DDC84"/><line x1="15" y1="9" x2="18" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><line x1="33" y1="9" x2="30" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><circle cx="18.5" cy="17" r="1.8" fill="#ffffff"/><circle cx="29.5" cy="17" r="1.8" fill="#ffffff"/><rect x="10" y="24" width="28" height="15" rx="3" fill="#3DDC84"/><rect x="4" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="39.5" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="16" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/><rect x="27.5" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/></svg>
-                    <h3>Android</h3>
+                    <div class="ex-h3" data-niv="3">Android</div>
                     <p>Application pour smartphones et tablettes, disponible sur Google Play.</p>
                     <a class="bouton-plateforme" href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="8" ry="18"/><line x1="6" y1="24" x2="42" y2="24"/><path d="M9 15h30M9 33h30"/></svg>
-                    <h3>Navigateur</h3>
+                    <div class="ex-h3" data-niv="3">Navigateur</div>
                     <p>Jouez en ligne tout de suite, sans rien installer.</p>
                     <a class="bouton-plateforme" href="jouer/">Jouer maintenant</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><ellipse cx="24" cy="27" rx="12" ry="16" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="24" cy="30" rx="7.5" ry="11" fill="#ffffff"/><circle cx="24" cy="13" r="8" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="21" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><ellipse cx="27" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><circle cx="21.4" cy="12.5" r="0.9" fill="#1b1b1b"/><circle cx="26.6" cy="12.5" r="0.9" fill="#1b1b1b"/><path d="M20 16.2 24 19.6l4-3.4z" fill="#F9B21B"/><ellipse cx="16" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/><ellipse cx="32" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/></svg>
-                    <h3>Linux</h3>
+                    <div class="ex-h3" data-niv="3">Linux</div>
                     <p>Archive .tar.gz pour PC Linux 64 bits (Ubuntu, Debian, Fedora…).</p>
                     <a class="bouton-plateforme" href="https://github.com/babylone01/tarot/releases/download/v1.0.17-linux/tarot-gothique-1.0.17-linux-x64.tar.gz" rel="noopener">Télécharger pour Linux</a>
                     <a class="lien-guide" href="linux.html">Guide d’installation</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M4 11.5C9.5 8 15 8 22 11V23.5C15 20.5 9.5 20.5 4 24Z" fill="#F25022"/><path d="M24 11.8C30.5 14.8 37 14.6 44 10.6V23C37 27 30.5 27.2 24 24.3Z" fill="#7FBA00"/><path d="M4 26.5C9.5 23 15 23 22 26V38.5C15 35.5 9.5 35.5 4 39Z" fill="#00A4EF"/><path d="M24 26.8C30.5 29.8 37 29.6 44 25.6V38C37 42 30.5 42.2 24 39.3Z" fill="#FFB900"/></svg>
-                    <h3>Windows</h3>
+                    <div class="ex-h3" data-niv="3">Windows</div>
                     <p>Version conçue spécifiquement pour Windows 10 et 11.</p>
                     <a class="bouton-plateforme" href="windows.html">Acheter – 9,90 €</a>
                 </div>
@@ -483,39 +523,39 @@
 
         <div class="seo-content">
             <section class="content-card wide">
-                <h2>Comment l&#x27;application déroule une donne à 5</h2>
+                <h3 class="ex-h2" data-niv="2">Une donne de jeu de tarot à 5 dans l'application</h3>
                 <p>Chaque joueur reçoit 15 cartes et 3 cartes vont au chien. Après les enchères (Petite, Garde, Garde sans, Garde contre), le preneur touche la couleur du Roi qu'il appelle. Sur une Petite ou une Garde, il prend le chien et écarte 3 cartes : l'application refuse d'elle-même les Rois et les Bouts à l'écart.</p>
                 <p>Le partenaire joue sans se faire connaître. Quand le Roi appelé tombe, les camps apparaissent. Si ce Roi était au chien, ou si le preneur a appelé un Roi qu'il tenait, le preneur joue seul contre quatre.</p>
                 <p>Une règle maison s'applique : au premier tour, la couleur appelée ne peut pas être entamée, sauf avec le Roi lui-même, tant qu'elle n'est pas tombée.</p>
             </section>
             <section class="content-card wide">
-                <h2>Le partage des points, sans calculette</h2>
+                <h4 class="ex-h2" data-niv="2">Le partage des points du jeu de tarot à 5, sans calculette</h4>
                 <p>La donne vaut (25 + écart au seuil + Petit au bout éventuel) × le multiplicateur du contrat (1, 2, 4 ou 6), plus les primes de poignée et de chelem. L'application partage ensuite ce montant : le preneur reçoit deux parts, son partenaire une, et chaque défenseur paie une part. Un preneur seul reçoit ou paie quatre parts.</p>
                 <p>Exemple : une Garde gagnée de 9 points vaut (25 + 9) × 2 = 68. Le preneur gagne 136, son partenaire 68, chaque défenseur perd 68. Les règles complètes sont sur la page des <a href="regles.html">règles du tarot</a> et dans l'article <a href="blog/tarot-5-joueurs-appel-du-roi.html">tarot à 5 joueurs et appel du Roi</a>.</p>
             </section>
             <section class="content-card wide">
-                <h2>Trois manières de jouer au tarot à 5</h2>
+                <h5 class="ex-h2" data-niv="2">Trois manières de jouer au jeu de tarot à 5</h5>
                 <p><strong>En solo</strong>, contre l'<a href="ia-tarot.html">intelligence artificielle</a> : gratuit et sans jetons. L'IA sait appeler un Roi utile, ménager la couleur appelée à l'écart et, avec dix atouts et deux Rois, jouer seule.</p>
                 <p><strong>Entre amis</strong>, dans un salon privé à 5 créé sur invitation : les places que vos amis ne prennent pas sont tenues par l'IA.</p>
                 <p><strong>En ligne</strong>, sur les tables de 5 et pendant le <a href="tarot-multijoueur.html">tournoi multijoueur du week-end</a>.</p>
             </section>
             <section class="content-card wide">
-                <h2>Une application de tarot, plusieurs écrans</h2>
+                <div class="ex-h2" data-niv="2">Une application de tarot, plusieurs écrans</div>
                 <p>L'<a href="application-tarot-android.html">application de tarot pour Android</a> est gratuite sur Google Play. Le même jeu tourne <a href="jouer-tarot-en-ligne-gratuit.html">dans le navigateur, sans téléchargement</a>, et sur <a href="linux.html">Linux</a>, avec le même compte. Une connexion Internet est nécessaire pour jouer. Les illustrations du jeu ont été réalisées avec l'aide de l'IA.</p>
             </section>
             <section class="content-card wide">
-                <h2>Rejoindre la communauté</h2>
+                <div class="ex-h2" data-niv="2">Rejoindre la communauté</div>
                 <p>Questions, recherche de partenaires, suggestions : retrouvez les joueurs de Tarot Gothique sur <a href="https://discord.gg/PAgE8Y3MSN" target="_blank" rel="noopener">notre serveur Discord</a>.</p>
             </section>
             <section class="content-card wide">
-                <h2>Questions fréquentes</h2>
-                <h3>Peut-on jouer au tarot à 5 seul ?</h3>
+                <h6 class="ex-h2" data-niv="2">Le jeu de tarot à 5 en questions</h6>
+                <div class="ex-h3" data-niv="3">Peut-on jouer au tarot à 5 seul ?</div>
                 <p>Oui. En solo, les quatre autres joueurs sont gérés par l&#x27;IA. C&#x27;est gratuit et sans jetons ; une connexion Internet est nécessaire.</p>
-                <h3>Quelle application pour jouer au tarot à 5 ?</h3>
+                <div class="ex-h3" data-niv="3">Quelle application pour jouer au tarot à 5 ?</div>
                 <p>Tarot Gothique 2026, gratuite sur Google Play, gère l&#x27;appel du Roi, le partenaire secret et le partage des points.</p>
-                <h3>Combien de cartes au tarot à 5 ?</h3>
+                <div class="ex-h3" data-niv="3">Combien de cartes au tarot à 5 ?</div>
                 <p>15 cartes par joueur et 3 au chien ; le preneur écarte 3 cartes.</p>
-                <h3>Que gagne le partenaire au tarot à 5 ?</h3>
+                <div class="ex-h3" data-niv="3">Que gagne le partenaire au tarot à 5 ?</div>
                 <p>Une part, quand le preneur en reçoit deux. Chaque défenseur paie une part.</p>
             </section>
         </div>

@@ -177,6 +177,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -211,6 +219,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -262,6 +277,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -338,17 +360,19 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Regeln des Tarot-Kartenspiels für 3, 4 und 5 Spieler: der Gothic-Tarot-Leitfaden</h1>
+        <h1 class="ex-h1" data-niv="1">Regeln des Tarot-Kartenspiels für 3, 4 und 5 Spieler</h1>
         
         <nav class="main-nav">
             <a href="index_de.html" class="">Startseite</a>
@@ -378,12 +402,12 @@
     </header>
     <main>
         <div class="rules-card wide">
-            <h2>Das Tarot-Kartenspiel in wenigen Minuten lernen</h2>
+            <h2 class="ex-h2" data-niv="2">Das Tarot-Kartenspiel in wenigen Minuten lernen</h2>
             <p>Diese Seite fasst alles zusammen, was du für eine Partie Gotisches Tarot brauchst: die Kartenzahl je nach Spieleranzahl, die Regeln der gotischen Variante, den Wert jeder Karte und die nötigen Punkte je nach Bouts. Halte sie bei deinen ersten Partien in der mobilen Android-App bereit.</p>
         </div>
         
         <div class="rules-card">
-            <h2>1. Varianten nach Spieleranzahl (3, 4, 5 Spieler)</h2>
+            <div class="ex-h2" data-niv="2">1. Varianten nach Spieleranzahl (3, 4, 5 Spieler)</div>
             <ul>
                 <li><strong>Zu 3 Spielern:</strong> 24 Karten pro Spieler, 6 im Talon. Jeder spielt für sich gegen die beiden anderen.</li>
                 <li><strong>Zu 4 Spielern:</strong> 18 Karten pro Spieler, 6 im Talon. Klassisches Solo gegen die Verteidigung.</li>
@@ -392,7 +416,7 @@
             <figure class="section-photo"><picture><source srcset="jeux-de-cartes.webp" type="image/webp"><img src="jeux-de-cartes.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Kartenspiel: Königsruf beim Tarot zu fünft, die vier Könige in der Tischmitte"></picture><figcaption>Kartenspiel: Königsruf beim Tarot zu fünft, die vier Könige in der Tischmitte</figcaption></figure>
         </div>
         <div class="rules-card">
-            <h2>2. Spezifische Gothic-Regeln</h2>
+            <h3 class="ex-h2" data-niv="2">Die gotische Variante des Tarot-Kartenspiels</h3>
             <ul>
                 <li><strong>Regel der gerufenen Farbe:</strong> Die Farbe des gerufenen Königs darf im ersten Stich nicht gespielt werden, <em>außer der anspielende Spieler besitzt und spielt diesen König direkt</em>.</li>
                 <li><strong>Regel der Excuse im letzten Stich:</strong> Wird die Excuse im letzten Stich gespielt, geht sie an die Partei, die diesen Stich gewinnt. Ausnahme: Beim Schlemm gewinnt die Excuse, die von der Schlemm-Partei im letzten Stich gespielt wird, diesen Stich.</li>
@@ -400,7 +424,7 @@
             </ul>
         </div>
         <div class="rules-card">
-            <h2>3. Kartenwerte beim Tarot (Zählen der Stiche)</h2>
+            <div class="ex-h2" data-niv="2">3. Kartenwerte beim Tarot (Zählen der Stiche)</div>
             <p>Am Ende der Runde werden Karten für die Wertung paarweise kombiniert (eine hohe + eine niedrige Karte):</p>
             <table class="rules-table">
                 <tr><th>Kartentyp</th><th>Punktwert</th></tr>
@@ -413,7 +437,7 @@
             </table>
         </div>
         <div class="rules-card">
-            <h2>4. Verträge und benötigte Bouts</h2>
+            <div class="ex-h2" data-niv="2">4. Verträge und benötigte Bouts</div>
             <p>Der Alleinspieler muss je nach eroberten Bouts (1, 21, Excuse) eine genaue Punkteschwelle erreichen:</p>
             <ul>
                 <li><strong>Mit 3 Bouts:</strong> 36 Punkte Mindestbedarf.</li>
@@ -423,7 +447,7 @@
             </ul>
         </div>
         <div class="rules-card wide">
-            <h2>5. Die Verträge: Petite, Garde, Garde sans, Garde contre</h2>
+            <h4 class="ex-h2" data-niv="2">Die Kontrakte des gotischen Tarot-Kartenspiels</h4>
             <p>Beim Reizen passt jeder Spieler oder sagt einen höheren Vertrag als den vorherigen an. Je höher der Vertrag, desto mehr Punkte bringt (oder kostet) das Spiel:</p>
             <table class="rules-table">
                 <tr><th>Vertrag</th><th>Der Talon</th><th>Multiplikator</th></tr>
@@ -434,7 +458,7 @@
             </table>
         </div>
         <div class="rules-card wide">
-            <h2>6. Ablauf einer Runde</h2>
+            <div class="ex-h2" data-niv="2">6. Ablauf einer Runde</div>
             <ol>
                 <li><strong>Austeilen:</strong> die Karten werden verteilt, einige werden beiseitegelegt und bilden den Hund.</li>
                 <li><strong>Reizen:</strong> jeder Spieler sagt an, ob er spielen will; das höchste Gebot bestimmt den Alleinspieler.</li>
@@ -446,7 +470,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>7. Wie man beim Tarot die Punkte zählt</h2>
+            <h5 class="ex-h2" data-niv="2">Punkte zählen im Tarot-Kartenspiel</h5>
             <p>Am Ende des Spiels werden die Punkte in den Stichen des Alleinspielers (und bei 5 Spielern seines Partners) einschließlich des Ablegens addiert. Diese Summe wird mit dem Ziel verglichen, das sich aus der Zahl der gewonnenen Bouts ergibt: Die Differenz heißt Abstand.</p>
             <figure class="section-photo portrait"><picture><source srcset="applications.webp" type="image/webp"><img src="applications.jpg" width="720" height="1600" loading="lazy" decoding="async" alt="Vollständige Punktetabelle einer Runde in der Tarot-App Tarot Gothique 2026"></picture><figcaption>Vollständige Punktetabelle einer Runde in der Tarot-App Tarot Gothique 2026</figcaption></figure>
             <ul>
@@ -459,7 +483,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>8. Petit au bout, Handvoll und Prämien</h2>
+            <div class="ex-h2" data-niv="2">8. Petit au bout, Handvoll und Prämien</div>
             <ul>
                 <li><strong>Petit au bout:</strong> die Partei, die den letzten Stich mit dem Petit (der Trumpf-1) gewinnt, erhält eine Prämie von 10 Punkten, multipliziert mit dem Vertrag. Sie gilt auch dann, wenn diese Partei das Spiel verliert.</li>
                 <li><strong>Handvoll (Poignée):</strong> wer viele Trümpfe hat, kann sie vor dem Ausspielen seiner ersten Karte zeigen. In Gotisches Tarot ist die Prämie 20 Punkte für eine einfache, 30 für eine doppelte und 40 für eine dreifache Handvoll wert. Sie wird nicht mit dem Vertrag multipliziert und geht an die Partei, die das Spiel gewinnt, auch wenn die andere Partei sie gezeigt hat. Die App zeigt die Schaltfläche „Handvoll ansagen“, sobald Ihre Hand es erlaubt.</li>
@@ -467,7 +491,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>9. Gewinntabelle</h2>
+            <div class="ex-h2" data-niv="2">9. Gewinntabelle</div>
             <p>Die folgende Tabelle zeigt den Gewinn für jeden Einsatz.</p>
             <table class="rules-table">
                 <tr><th>Einsatz</th><th>Gewinn</th></tr>
@@ -479,14 +503,14 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>Häufige Fragen zu den Tarot-Regeln</h2>
-            <h3>Wie viele Karten erhält jeder Spieler beim Tarot?</h3>
+            <h6 class="ex-h2" data-niv="2">Regeln des Tarot-Kartenspiels: Ihre Fragen</h6>
+            <div class="ex-h3" data-niv="3">Wie viele Karten erhält jeder Spieler beim Tarot?</div>
             <p>Bei 3 Spielern erhält jeder 24 Karten, 6 Karten bilden den Talon. Bei 4 Spielern 18 Karten pro Spieler und 6 im Talon. Bei 5 Spielern 15 Karten pro Spieler und 3 im Talon.</p>
-            <h3>Wie zählt man beim Tarot die Punkte?</h3>
+            <div class="ex-h3" data-niv="3">Wie zählt man beim Tarot die Punkte?</div>
             <p>Man addiert die Punkte in den Stichen des Alleinspielers und vergleicht sie mit dem Ziel, das seine Bouts vorgeben (56, 51, 41 oder 36 Punkte). Das Spiel ist dann 25 Punkte plus Abstand wert, multipliziert mit dem Vertrag: 1 für eine Petite, 2 für eine Garde, 4 für eine Garde sans und 6 für eine Garde contre.</p>
-            <h3>Was ist der Petit au bout?</h3>
+            <div class="ex-h3" data-niv="3">Was ist der Petit au bout?</div>
             <p>Damit ist gemeint, den letzten Stich mit dem Petit, der Trumpf-1, zu gewinnen. Die Partei, der das gelingt, erhält eine Prämie von 10 Punkten multipliziert mit dem Vertrag, auch wenn sie das Spiel verliert.</p>
-            <h3>Wie spielt man Tarot zu fünft?</h3>
+            <div class="ex-h3" data-niv="3">Wie spielt man Tarot zu fünft?</div>
             <p>Bei 5 Spielern erhält jeder 15 Karten, der Talon hat 3 Karten. Der Alleinspieler ruft einen König: Wer ihn hält, wird sein geheimer Partner. Der Alleinspieler gewinnt oder verliert den doppelten Spielwert, sein Partner den einfachen.</p>
             <p>Lust zu üben? Treten Sie allein gegen die <a href="ia-tarot_de.html">KI des Spiels</a> an oder entdecken Sie die <a href="divination-faucheuse_de.html">Weissagung des Sensenmanns</a>, die den Siegern vorbehalten ist.</p>
         </div>

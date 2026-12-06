@@ -176,6 +176,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -210,6 +218,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -258,6 +273,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -328,6 +350,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -346,11 +369,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>A Adivinhação da Ceifadora: a recompensa secreta do vencedor</h1>
+        <h1 class="ex-h1" data-niv="1">A Adivinhação da Ceifadora, a surpresa do jogo de tarô</h1>
         
         <nav class="main-nav">
             <a href="index_pt.html" class="">Início</a>
@@ -387,7 +411,7 @@
         </div>
 
         <div class="info-card">
-            <h2>O essencial</h2>
+            <h2 class="ex-h2" data-niv="2">A tiragem do jogo de tarô em resumo</h2>
             <ul>
                 <li><strong>Reservada ao vencedor:</strong> só o jogador que termina em <strong>primeiro</strong> no total final tem direito a ela.</li>
                 <li><strong>Apenas online:</strong> ela é conquistada numa mesa multijogador online ou num torneio, com 3 a 5 jogadores.</li>
@@ -399,7 +423,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Como desbloquear a tiragem da Ceifadora?</h2>
+            <h3 class="ex-h2" data-niv="2">Desbloquear a tiragem do jogo de tarô gótico</h3>
             <p>A condição é simples de dizer, bem menos de cumprir:</p>
             <ul>
                 <li><strong>Entre numa partida online</strong> ou num torneio, com 3, 4 ou 5 jogadores. As partidas offline contra a IA não dão acesso à adivinhação.</li>
@@ -410,31 +434,31 @@
         </div>
 
         <div class="info-card">
-            <h2>O que acontece quando você vence?</h2>
+            <h4 class="ex-h2" data-niv="2">Vencer no jogo de tarô e descobrir sua tiragem</h4>
             <p>Guardamos o segredo. Digamos apenas que a Ceifadora não se limita a parabenizá-lo: ela abre as portas do seu domínio e reserva um tempo para <strong>ler o seu destino nos arcanos do tarô</strong>.</p>
             <figure class="section-photo"><picture><source srcset="tarot-gothique.webp" type="image/webp"><img src="tarot-gothique.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Tarô gótico: três cartas viradas para baixo escolhidas na tiragem da Morte"></picture><figcaption>Tarô gótico: três cartas viradas para baixo escolhidas na tiragem da Morte</figcaption></figure>
             <p>O momento foi pensado como uma verdadeira encenação gótica, no universo sombrio do jogo. O que as cartas lhe disserem, só você saberá.</p>
         </div>
 
         <div class="info-card">
-            <h2>Previsões mais pessoais</h2>
+            <div class="ex-h2" data-niv="2">Previsões mais pessoais</div>
             <p>No seu perfil, a seção <strong>Tarô divinatório</strong> permite indicar, se quiser, algumas informações pessoais para previsões personalizadas. Elas são opcionais e <strong>ficam no seu telefone</strong>: não são enviadas pela Internet.</p>
         </div>
 
         <div class="info-card">
-            <h2>Uma surpresa para curtir com bom humor</h2>
+            <h5 class="ex-h2" data-niv="2">Um jogo de tarô para levar com bom humor</h5>
             <p>A Adivinhação da Ceifadora é um <strong>entretenimento</strong> que prolonga o clima do jogo. As suas previsões não têm nenhum valor real e não substituem nenhum conselho, seja sobre amor, dinheiro ou saúde.</p>
         </div>
 
         <div class="info-card">
-            <h2>Perguntas frequentes sobre a Adivinhação da Ceifadora</h2>
-            <h3>Dá para obter a tiragem da Ceifadora jogando sozinho contra a IA?</h3>
+            <h6 class="ex-h2" data-niv="2">A Ceifadora do jogo de tarô em perguntas</h6>
+            <div class="ex-h3" data-niv="3">Dá para obter a tiragem da Ceifadora jogando sozinho contra a IA?</div>
             <p>Não. A adivinhação é reservada ao vencedor de uma partida online ou de um torneio, com 3 a 5 jogadores. As partidas offline servem para treinar.</p>
-            <h3>É preciso ganhar todas as rodadas?</h3>
+            <div class="ex-h3" data-niv="3">É preciso ganhar todas as rodadas?</div>
             <p>Não. Só conta a classificação no total final da partida: é preciso terminar em primeiro.</p>
-            <h3>A Adivinhação da Ceifadora é paga?</h3>
+            <div class="ex-h3" data-niv="3">A Adivinhação da Ceifadora é paga?</div>
             <p>Não. Ela faz parte do Tarot Gótico 2026, disponível no <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>.</p>
-            <h3>As informações do meu perfil são compartilhadas?</h3>
+            <div class="ex-h3" data-niv="3">As informações do meu perfil são compartilhadas?</div>
             <p>Não. As informações opcionais da seção Tarô divinatório ficam guardadas no seu telefone.</p>
         </div>
 

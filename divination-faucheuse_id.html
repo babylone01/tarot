@@ -173,6 +173,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -207,6 +215,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -255,6 +270,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -325,6 +347,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -343,11 +366,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>Ramalan Malaikat Maut: hadiah rahasia sang pemenang</h1>
+<h1 class="ex-h1" data-niv="1">Ramalan Sang Maut, kejutan permainan kartu tarot</h1>
 <nav class="main-nav">
 <a class="" href="index_id.html">Beranda / Permainan</a>
 <a class="" href="regles_id.html">Aturan tarot</a>
@@ -380,7 +404,7 @@
 <p>Kami tidak akan membocorkan semuanya di sini: kejutan adalah bagian dari permainan. Berikut hal-hal yang perlu Anda ketahui agar berpeluang mengalaminya.</p>
 </div>
 <div class="info-card">
-<h2>Yang penting</h2>
+<h2 class="ex-h2" data-niv="2">Ramalan permainan kartu tarot secara singkat</h2>
 <ul>
 <li><strong>Khusus pemenang:</strong> hanya pemain yang finis di posisi <strong>pertama</strong> pada total akhir yang berhak.</li>
 <li><strong>Hanya online:</strong> didapat di meja multipemain online atau dalam turnamen, dengan 3 sampai 5 pemain.</li>
@@ -391,7 +415,7 @@
             <figure class="section-photo"><picture><source srcset="gaming.webp" type="image/webp"><img src="gaming.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Tarot gotik: ruang bawah tanah Malaikat Maut, tempat ramalan di akhir permainan"></picture><figcaption>Tarot gotik: ruang bawah tanah Malaikat Maut, tempat ramalan di akhir permainan</figcaption></figure>
 </div>
 <div class="info-card">
-<h2>Bagaimana cara membuka pembacaan Malaikat Maut?</h2>
+<h3 class="ex-h2" data-niv="2">Membuka ramalan permainan kartu tarot gotik</h3>
 <p>Syaratnya mudah diucapkan, tetapi jauh lebih sulit dipenuhi:</p>
 <ul>
 <li><strong>Bergabunglah dalam permainan online</strong> atau turnamen, dengan 3, 4, atau 5 pemain. Permainan offline melawan AI tidak memberi akses ke ramalan.</li>
@@ -401,28 +425,28 @@
 <p>Dengan kata lain, Anda harus mengalahkan lawan sungguhan. Agar peluang Anda maksimal, pelajari kembali <a href="regles_id.html">aturan tarot</a> dan berlatihlah melawan <a href="ia-tarot_id.html">AI permainan</a> sebelum bermain online.</p>
 </div>
 <div class="info-card">
-<h2>Apa yang terjadi saat Anda menang?</h2>
+<h4 class="ex-h2" data-niv="2">Menang di permainan kartu tarot dan lihat ramalan Anda</h4>
 <p>Kami merahasiakannya. Katakan saja Malaikat Maut tidak sekadar memberi selamat: ia membuka pintu wilayahnya dan meluangkan waktu untuk <strong>membaca takdir Anda dalam arkana tarot</strong>.</p>
             <figure class="section-photo"><picture><source srcset="tarot-gothique.webp" type="image/webp"><img src="tarot-gothique.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Tarot gotik: tiga kartu tertutup yang dipilih dalam pembacaan Malaikat Maut"></picture><figcaption>Tarot gotik: tiga kartu tertutup yang dipilih dalam pembacaan Malaikat Maut</figcaption></figure>
 <p>Momen ini dirancang sebagai pementasan gotik sejati, dalam dunia gelap permainan. Apa yang dikatakan kartu kepada Anda, hanya Anda yang akan tahu.</p>
 </div>
 <div class="info-card">
-<h2>Ramalan yang lebih personal</h2>
+<div class="ex-h2" data-niv="2">Ramalan yang lebih personal</div>
 <p>Di profil Anda, bagian <strong>Tarot ramalan</strong> memungkinkan Anda memasukkan beberapa data pribadi, jika mau, untuk ramalan yang dipersonalisasi. Data ini opsional dan <strong>tetap ada di ponsel Anda</strong>: tidak dikirim secara online.</p>
 </div>
 <div class="info-card">
-<h2>Kejutan untuk dinikmati sambil tersenyum</h2>
+<h5 class="ex-h2" data-niv="2">Permainan kartu tarot yang dinikmati sambil tersenyum</h5>
 <p>Ramalan Malaikat Maut adalah <strong>hiburan</strong> yang memperpanjang suasana permainan. Ramalannya tidak memiliki nilai nyata dan tidak menggantikan nasihat apa pun, baik soal cinta, uang, maupun kesehatan.</p>
 </div>
 <div class="info-card">
-<h2>Pertanyaan umum tentang Ramalan Malaikat Maut</h2>
-<h3>Bisakah saya mendapatkan pembacaan Malaikat Maut dengan bermain sendirian melawan AI?</h3>
+<h6 class="ex-h2" data-niv="2">Sang Maut dalam permainan kartu tarot: tanya jawab</h6>
+<div class="ex-h3" data-niv="3">Bisakah saya mendapatkan pembacaan Malaikat Maut dengan bermain sendirian melawan AI?</div>
 <p>Tidak. Ramalan ini khusus untuk pemenang permainan online atau turnamen, dengan 3 sampai 5 pemain. Permainan offline untuk latihan.</p>
-<h3>Apakah saya harus memenangkan setiap ronde?</h3>
+<div class="ex-h3" data-niv="3">Apakah saya harus memenangkan setiap ronde?</div>
 <p>Tidak. Hanya peringkat pada total akhir permainan yang dihitung: Anda harus finis pertama.</p>
-<h3>Apakah Ramalan Malaikat Maut berbayar?</h3>
+<div class="ex-h3" data-niv="3">Apakah Ramalan Malaikat Maut berbayar?</div>
 <p>Tidak. Ini bagian dari Tarot Gotik 2026, tersedia di <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" target="_blank">Google Play</a>.</p>
-<h3>Apakah informasi profil saya dibagikan?</h3>
+<div class="ex-h3" data-niv="3">Apakah informasi profil saya dibagikan?</div>
 <p>Tidak. Data opsional di bagian Tarot ramalan disimpan di ponsel Anda.</p>
 </div>
 <div class="info-card">

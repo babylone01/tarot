@@ -177,6 +177,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -211,6 +219,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -262,6 +277,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -338,17 +360,19 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Правила карточной игры таро на 3, 4 и 5 игроков: руководство готического таро</h1>
+        <h1 class="ex-h1" data-niv="1">Карточная игра таро: правила для 3, 4 и 5 игроков</h1>
         
         <nav class="main-nav">
             <a href="index_ru.html" class="">Главная</a>
@@ -378,12 +402,12 @@
     </header>
     <main>
         <div class="rules-card wide">
-            <h2>Освоить карточную игру таро за несколько минут</h2>
+            <h2 class="ex-h2" data-niv="2">Карточная игра таро за несколько минут</h2>
             <p>На этой странице собрано всё, что нужно для партии в Готический Таро: число карт в зависимости от количества игроков, правила готического варианта, стоимость каждой карты и очки, необходимые в зависимости от числа Bouts. Держите её под рукой во время первых партий в мобильном приложении для Android.</p>
         </div>
         
         <div class="rules-card">
-            <h2>1. Варианты по количеству игроков (3, 4, 5 игроков)</h2>
+            <div class="ex-h2" data-niv="2">1. Варианты по количеству игроков (3, 4, 5 игроков)</div>
             <ul>
                 <li><strong>На 3 игрока:</strong> по 24 карты каждому, 6 в прикупе. Каждый играет сам за себя против двоих других.</li>
                 <li><strong>На 4 игрока:</strong> 18 карт игроку, 6 в прикуп. Классическая игра соло против защиты.</li>
@@ -392,7 +416,7 @@
             <figure class="section-photo"><picture><source srcset="jeux-de-cartes.webp" type="image/webp"><img src="jeux-de-cartes.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Карточная игра: вызов короля в таро на пятерых, четыре короля в центре стола"></picture><figcaption>Карточная игра: вызов короля в таро на пятерых, четыре короля в центре стола</figcaption></figure>
         </div>
         <div class="rules-card">
-            <h2>2. Особые правила готического варианта</h2>
+            <h3 class="ex-h2" data-niv="2">Готический вариант: карточная игра таро</h3>
             <ul>
                 <li><strong>Правило вызванной масти:</strong> Масть вызванного короля не может быть сыграна в первой взятке, <em>если только ходящий сам не играет этим королем</em>.</li>
                 <li><strong>Правило Excuse на последней взятке:</strong> Если Excuse сыграна на последней взятке, она достаётся стороне, которая берёт эту взятку. Исключение: при шлеме Excuse, сыгранная на последней взятке стороной, которая делает шлем, берёт эту взятку.</li>
@@ -400,7 +424,7 @@
             </ul>
         </div>
         <div class="rules-card">
-            <h2>3. Стоимость карт таро (подсчёт взяток)</h2>
+            <div class="ex-h2" data-niv="2">3. Стоимость карт таро (подсчёт взяток)</div>
             <p>В конце раунда карты объединяются в пары (старшая + младшая) для подсчета:</p>
             <table class="rules-table">
                 <tr><th>Тип карты</th><th>Стоимость в очках</th></tr>
@@ -413,7 +437,7 @@
             </table>
         </div>
         <div class="rules-card">
-            <h2>4. Контракты и необходимые Bouts</h2>
+            <div class="ex-h2" data-niv="2">4. Контракты и необходимые Bouts</div>
             <p>Берущий должен набрать точный порог очков в зависимости от захваченных Bouts (1, 21, Excuse):</p>
             <ul>
                 <li><strong>С 3 Bouts:</strong> требуется минимум 36 очков.</li>
@@ -423,7 +447,7 @@
             </ul>
         </div>
         <div class="rules-card wide">
-            <h2>5. Контракты: Petite, Garde, Garde sans, Garde contre</h2>
+            <h4 class="ex-h2" data-niv="2">Карточная игра таро: готические контракты</h4>
             <p>Во время торговли каждый игрок пасует или объявляет контракт выше предыдущего. Чем выше контракт, тем больше очков приносит (или стоит) раздача:</p>
             <table class="rules-table">
                 <tr><th>Контракт</th><th>Прикуп</th><th>Множитель</th></tr>
@@ -434,7 +458,7 @@
             </table>
         </div>
         <div class="rules-card wide">
-            <h2>6. Ход раздачи</h2>
+            <div class="ex-h2" data-niv="2">6. Ход раздачи</div>
             <ol>
                 <li><strong>Раздача:</strong> карты раздаются, а несколько откладываются в прикуп.</li>
                 <li><strong>Торговля:</strong> каждый игрок объявляет, хочет ли он играть; самая высокая заявка определяет взявшего контракт.</li>
@@ -446,7 +470,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>7. Как считать очки в таро</h2>
+            <h5 class="ex-h2" data-niv="2">Карточная игра таро: подсчёт очков</h5>
             <p>В конце раздачи складывают очки во взятках берущего (и его партнёра при 5 игроках) вместе со снесёнными картами. Сумму сравнивают с порогом, который зависит от числа взятых Bouts: разница называется перебором или недобором.</p>
             <figure class="section-photo portrait"><picture><source srcset="applications.webp" type="image/webp"><img src="applications.jpg" width="720" height="1600" loading="lazy" decoding="async" alt="Полная таблица очков раздачи в приложении таро Tarot Gothique 2026"></picture><figcaption>Полная таблица очков раздачи в приложении таро Tarot Gothique 2026</figcaption></figure>
             <ul>
@@ -459,7 +483,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>8. Petit au bout, пригоршни и премии</h2>
+            <div class="ex-h2" data-niv="2">8. Petit au bout, пригоршни и премии</div>
             <ul>
                 <li><strong>Petit au bout:</strong> сторона, которая берёт последнюю взятку Малым (единицей козырей), получает премию 10 очков, умноженную на контракт. Она начисляется, даже если эта сторона проиграла раздачу.</li>
                 <li><strong>Пригоршня (poignée):</strong> игрок с большим числом козырей может показать их перед первым ходом. В Готическом Таро премия составляет 20 очков за простую пригоршню, 30 за двойную и 40 за тройную. Она не умножается на контракт и достаётся стороне, выигравшей раздачу, даже если пригоршню показала другая сторона. Приложение показывает кнопку «Объявить пригоршню», как только ваша рука это позволяет.</li>
@@ -467,7 +491,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>9. Таблица выигрышей</h2>
+            <div class="ex-h2" data-niv="2">9. Таблица выигрышей</div>
             <p>В таблице ниже указан выигрыш для каждой ставки.</p>
             <table class="rules-table">
                 <tr><th>Ставка</th><th>Выигрыш</th></tr>
@@ -479,14 +503,14 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>Частые вопросы о правилах таро</h2>
-            <h3>Сколько карт получает каждый игрок в таро?</h3>
+            <h6 class="ex-h2" data-niv="2">Карточная игра таро: вопросы о правилах</h6>
+            <div class="ex-h3" data-niv="3">Сколько карт получает каждый игрок в таро?</div>
             <p>При 3 игроках каждый получает 24 карты, 6 карт уходят в прикуп. При 4 игроках по 18 карт и 6 в прикупе. При 5 игроках по 15 карт и 3 в прикупе.</p>
-            <h3>Как считать очки в таро?</h3>
+            <div class="ex-h3" data-niv="3">Как считать очки в таро?</div>
             <p>Складывают очки во взятках берущего и сравнивают с порогом, который задают его Bouts (56, 51, 41 или 36 очков). Раздача стоит 25 очков плюс разница, умноженные на контракт: 1 за Petite, 2 за Garde, 4 за Garde sans и 6 за Garde contre.</p>
-            <h3>Что такое petit au bout?</h3>
+            <div class="ex-h3" data-niv="3">Что такое petit au bout?</div>
             <p>Это взятие последней взятки Малым, единицей козырей. Сторона, которой это удалось, получает премию 10 очков, умноженную на контракт, даже если проиграла раздачу.</p>
-            <h3>Как играть в таро впятером?</h3>
+            <div class="ex-h3" data-niv="3">Как играть в таро впятером?</div>
             <p>При 5 игроках каждый получает 15 карт, в прикупе 3 карты. Берущий вызывает короля: игрок, у которого он на руках, становится его тайным партнёром. Берущий выигрывает или проигрывает двойную стоимость раздачи, партнёр — одинарную.</p>
             <p>Хотите потренироваться? Сыграйте один против <a href="ia-tarot_ru.html">ИИ игры</a> или откройте для себя <a href="divination-faucheuse_ru.html">гадание Жнеца</a> для победителей.</p>
         </div>

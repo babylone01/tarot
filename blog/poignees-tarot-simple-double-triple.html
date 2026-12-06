@@ -79,6 +79,14 @@
 }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -113,6 +121,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -161,6 +176,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -231,6 +253,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -248,6 +271,7 @@
                          overflow-x: auto; white-space: pre; font-size: 0.9rem; }
         .info-card code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; }
         .info-card h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
+.info-card .ex-h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
         pre, pre code { white-space: pre-wrap; word-break: break-all; overflow-x: auto; max-width: 100%; }
     
         .article-meta { color: var(--text-muted); font-size: 0.9rem; margin: 0 0 0.8rem; opacity: 0.85; }
@@ -273,7 +297,7 @@
 <body>
 
     <header>
-        <h1>Blog Tarot Gothique 2026</h1>
+        <h1 class="ex-h1" data-niv="1">La poignée au jeu de tarot : simple, double ou triple</h1>
         <nav class="main-nav">
             <a href="../">Jeu de tarot</a>
             <a href="../regles.html">Règles du Tarot</a>
@@ -286,11 +310,10 @@
     <main>
 
         <article class="info-card">
-            <h2>La poignée au tarot : simple, double ou triple, quand l&#x27;annoncer ?</h2>
             <p class="article-meta">Publié le <time datetime="2026-11-30T06:00:00+00:00">30 novembre 2026</time> par Cyril Darbost</p>
             <div class="article-corps">
 <p>La poignée est l'une des primes les plus méconnues du tarot. Elle consiste à montrer ses atouts aux autres joueurs pour gagner des points supplémentaires. Bien utilisée, elle fait basculer une donne ; mal utilisée, elle donne des informations précieuses à l'adversaire.</p>
-<h2>Combien d'atouts faut-il ?</h2>
+<h2 class="ex-h2" data-niv="2">Combien d'atouts pour une poignée au jeu de tarot</h2>
 <p>Le nombre d'atouts dépend du nombre de joueurs, puisque les mains n'ont pas la même taille. L'Excuse compte comme un atout.</p>
 <table>
 <thead>
@@ -323,9 +346,9 @@
 </tbody>
 </table>
 <p>On peut toujours annoncer moins que ce que l'on a : avec 14 atouts à 4 joueurs, vous pouvez montrer une double poignée de 13 et garder un atout caché.</p>
-<h2>Quand et comment l'annoncer</h2>
+<h3 class="ex-h2" data-niv="2">Annoncer une poignée au jeu de tarot</h3>
 <p>La poignée se montre avant de jouer sa première carte. Vous étalez le nombre d'atouts correspondant, ce qui révèle une bonne partie de votre jeu aux autres joueurs. Dans Tarot Gothique 2026, le bouton « Annoncer poignée » apparaît dès que votre main le permet, et vous choisissez les atouts à montrer.</p>
-<h2>Combien rapporte une poignée ?</h2>
+<h4 class="ex-h2" data-niv="2">Ce que rapporte une poignée au jeu de tarot</h4>
 <p>Dans Tarot Gothique, la prime vaut :</p>
 <ul>
 <li><strong>20 points</strong> pour une poignée simple ;</li>
@@ -333,14 +356,14 @@
 <li><strong>40 points</strong> pour une triple.</li>
 </ul>
 <p>Cette prime n'est pas multipliée par le contrat. Surtout, elle revient <strong>au camp qui gagne la donne</strong>, quel que soit celui qui l'a montrée. Si vous êtes en défense et que vous annoncez une poignée, mais que le preneur réussit son contrat, c'est lui qui encaisse la prime.</p>
-<h2>Faut-il toujours l'annoncer ?</h2>
+<h5 class="ex-h2" data-niv="2">Faut-il annoncer sa poignée au jeu de tarot ?</h5>
 <p>Non, et c'est tout l'intérêt de la poignée. Avant d'annoncer, posez-vous deux questions :</p>
 <ol>
 <li><strong>Mon camp va-t-il gagner ?</strong> Si vous êtes le preneur avec une très belle main, la prime s'ajoutera presque sûrement à votre gain. En défense, c'est beaucoup moins sûr.</li>
 <li><strong>Qu'est-ce que je révèle ?</strong> Montrer dix atouts, c'est dire aux autres combien il en reste dans la nature et où ils se trouvent. Un adversaire attentif adaptera son jeu.</li>
 </ol>
 <p>En pratique, le preneur annonce souvent sa poignée, tandis qu'un défenseur hésite davantage : il offre une prime au preneur s'il réussit, et dévoile son jeu à tout le monde.</p>
-<h2>Un exemple</h2>
+<h6 class="ex-h2" data-niv="2">Une poignée de jeu de tarot en exemple</h6>
 <p>À 4 joueurs, le preneur fait une Garde avec 11 atouts, dont le 21 et l'Excuse. Il annonce une poignée simple de 10 atouts. Il termine avec 2 Bouts et 46 points, soit un écart de 5. Chaque défenseur paie (25 + 5) × 2 = 60 points, plus 20 points de poignée : 80 points. Le preneur gagne 240 points.</p>
 <p>S'il avait chuté, les mêmes 20 points seraient allés à la défense : la poignée renforce le résultat, dans un sens comme dans l'autre.</p>
 <p>Pour retrouver toutes les primes (petit au bout, chelem, poignées), consultez les <a href="../regles.html">règles du jeu de tarot</a>. Et pour vous entraîner à repérer le bon moment, jouez une partie contre l'IA de <a href="../index.html">Tarot Gothique 2026</a>.</p>
@@ -349,7 +372,7 @@
         </article>
 
         <section class="info-card" id="commentaires">
-            <h2>Commentaires</h2>
+            <div class="ex-h2" data-niv="2">Commentaires</div>
             <div id="liste-commentaires">Chargement des commentaires…</div>
             <form id="form-commentaire" class="form-commentaire">
                 <label for="pseudo">Pseudo</label>

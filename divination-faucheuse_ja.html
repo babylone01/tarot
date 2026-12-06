@@ -176,6 +176,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -210,6 +218,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -258,6 +273,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -328,6 +350,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -346,11 +369,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>死神の占い：勝者だけに贈られる秘密のご褒美</h1>
+        <h1 class="ex-h1" data-niv="1">死神の占い、タロットカードゲームのサプライズ</h1>
         
         <nav class="main-nav">
             <a href="index_ja.html" class="">ホーム</a>
@@ -387,7 +411,7 @@
         </div>
 
         <div class="info-card">
-            <h2>ポイントまとめ</h2>
+            <h2 class="ex-h2" data-niv="2">タロットカードゲームの占いの概要</h2>
             <ul>
                 <li><strong>勝者だけの特典：</strong> 最終合計で<strong>1位</strong>になったプレイヤーだけが体験できます。</li>
                 <li><strong>オンライン限定：</strong> 3〜5人のオンライン対戦テーブル、またはトーナメントで獲得できます。</li>
@@ -399,7 +423,7 @@
         </div>
 
         <div class="info-card">
-            <h2>死神の占いを解放するには？</h2>
+            <h3 class="ex-h2" data-niv="2">ゴシック・タロットカードゲームの占いを解放</h3>
             <p>条件を言うのは簡単ですが、満たすのはずっと難しいものです：</p>
             <ul>
                 <li><strong>オンライン対戦に参加する</strong> またはトーナメントに、3人・4人・5人で参加します。AIとのオフライン対戦では占いは出ません。</li>
@@ -410,31 +434,31 @@
         </div>
 
         <div class="info-card">
-            <h2>勝つと何が起こるの？</h2>
+            <h4 class="ex-h2" data-niv="2">タロットカードゲームで勝って占いを見る</h4>
             <p>それは秘密です。ただ、死神はあなたを祝福するだけではありません。自らの領域の扉を開き、時間をかけて<strong>タロットのアルカナからあなたの運命を読み解きます</strong>。</p>
             <figure class="section-photo"><picture><source srcset="tarot-gothique.webp" type="image/webp"><img src="tarot-gothique.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="ゴシックタロット：死神の占いで選ばれた裏向きの3枚のカード"></picture><figcaption>ゴシックタロット：死神の占いで選ばれた裏向きの3枚のカード</figcaption></figure>
             <p>その瞬間は、ゲームの暗い世界観の中で本格的なゴシック演出として作られています。カードが何を告げるのかを知るのは、あなただけです。</p>
         </div>
 
         <div class="info-card">
-            <h2>よりパーソナルな占い</h2>
+            <div class="ex-h2" data-niv="2">よりパーソナルな占い</div>
             <p>プロフィールの<strong>タロット占い</strong>の項目では、希望すれば、よりパーソナルな占いのためにいくつかの個人情報を入力できます。入力は任意で、情報は<strong>スマートフォン内に保存され</strong>、インターネットには送信されません。</p>
         </div>
 
         <div class="info-card">
-            <h2>笑顔で楽しむサプライズ</h2>
+            <h5 class="ex-h2" data-niv="2">笑って楽しむタロットカードゲーム</h5>
             <p>死神の占いは、ゲームの雰囲気を広げる<strong>エンターテインメント</strong>です。その予言に実際の根拠はなく、恋愛・お金・健康に関するいかなる助言の代わりにもなりません。</p>
         </div>
 
         <div class="info-card">
-            <h2>死神の占いに関するよくある質問</h2>
-            <h3>AIとひとりで遊んでも死神の占いは出ますか？</h3>
+            <h6 class="ex-h2" data-niv="2">タロットカードゲームの死神Q&amp;A</h6>
+            <div class="ex-h3" data-niv="3">AIとひとりで遊んでも死神の占いは出ますか？</div>
             <p>いいえ。占いは、3〜5人のオンライン対戦またはトーナメントの勝者だけのものです。オフライン対戦は練習用です。</p>
-            <h3>すべてのラウンドで勝つ必要がありますか？</h3>
+            <div class="ex-h3" data-niv="3">すべてのラウンドで勝つ必要がありますか？</div>
             <p>いいえ。大切なのは対局の最終合計での順位だけです。1位で終える必要があります。</p>
-            <h3>死神の占いは有料ですか？</h3>
+            <div class="ex-h3" data-niv="3">死神の占いは有料ですか？</div>
             <p>いいえ。<a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>で配信中のゴシック・タロット2026に含まれています。</p>
-            <h3>プロフィールの情報は共有されますか？</h3>
+            <div class="ex-h3" data-niv="3">プロフィールの情報は共有されますか？</div>
             <p>いいえ。タロット占いの項目に入力した任意の情報は、スマートフォン内に保存されます。</p>
         </div>
 

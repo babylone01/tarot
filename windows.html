@@ -39,6 +39,14 @@
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://tarot-gothique-2026.com/windows.html#page", "url": "https://tarot-gothique-2026.com/windows.html", "name": "Tarot Gothique 2026 pour Windows – Jeu de tarot PC à 9,90 €", "description": "Tarot Gothique 2026 sur PC Windows : 9,90 € en paiement unique, 100 000 jetons, pack de bienvenue, sans publicité avec le compte de l’achat, mises à jour à vie et 6 mois de tournois.", "inLanguage": "fr", "isPartOf": {"@id": "https://tarot-gothique-2026.com/#site"}}, {"@type": "SoftwareApplication", "name": "Tarot Gothique 2026 pour Windows", "applicationCategory": "GameApplication", "operatingSystem": "Windows 10, Windows 11", "offers": {"@type": "Offer", "price": "9.90", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://tarot-gothique-2026.com/windows.html#commander", "seller": {"@type": "Person", "name": "Cyril Darbost"}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "FR", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}, "author": {"@id": "https://tarot-gothique-2026.com/#auteur"}, "url": "https://tarot-gothique-2026.com/windows.html", "@id": "https://tarot-gothique-2026.com/windows.html#jeu-windows", "alternateName": "Tarot Gothique 2026", "description": "Jeu de tarot français pour PC Windows 10 et 11 : en solo contre l'IA, en ligne de 3 à 5 joueurs et en tournoi. Achat unique avec 100 000 jetons, un pack de bienvenue et 6 mois de tournois offerts.", "applicationSubCategory": "Jeu de cartes", "softwareVersion": "1.0.11", "image": "https://tarot-gothique-2026.com/jeux-de-tarot.jpg", "inLanguage": "fr"}]}</script>
 
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -73,6 +81,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -121,6 +136,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -191,6 +213,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -206,17 +229,20 @@
 
         .offre { text-align: center; }
         .offre h2 { display: inline-block; }
+.offre .ex-h2 { display: inline-block; }
         .info-card .prix-pc { font-size: 2.8rem; line-height: 1.1; font-weight: 800; color: var(--primary-gold); margin: 0.3rem 0; }
         .info-card .prix-pc span { font-size: 1rem; font-weight: 600; opacity: 0.8; }
         .avantages { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
         .avantage { border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 10px; padding: 0.8rem; background: rgba(0, 0, 0, 0.25); }
         .avantage h3 { color: var(--primary-gold) !important; margin-top: 0 !important; }
+.avantage .ex-h3 { color: var(--primary-gold) !important; margin-top: 0 !important; }
         .a-venir-note { color: #ffb74d; }
         .cta-linux { text-align: center; margin: 1.2rem 0; }
         .info-card pre { background: #07070b; border: 1px solid rgba(212, 175, 55, 0.3); border-radius: 8px; padding: 0.8rem 1rem;
                          overflow-x: auto; white-space: pre; font-size: 0.9rem; }
         .info-card code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; }
         .info-card h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
+.info-card .ex-h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
         #achat .identite { display: flex; gap: 12px; flex-wrap: wrap; }
     #achat .identite label { flex: 1 1 180px; }
 </style>
@@ -229,12 +255,13 @@
         #achat .boutons button { width: 100%; cursor: pointer; border: 0; }
         #achat .erreur { color: #ff8a80; min-height: 1.2em; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 
     <header>
-        <h1>Tarot Gothique 2026 pour Windows : le jeu de tarot sur PC</h1>
+        <h1 class="ex-h1" data-niv="1">Jeu de tarot pour Windows sur PC</h1>
         <nav class="main-nav">
             <a href="./">Jeu de tarot</a>
             <a href="regles.html">Règles du Tarot</a>
@@ -265,55 +292,55 @@
     <main>
 
         <div class="info-card offre">
-            <h2>Le jeu de tarot complet sur PC, pour un paiement unique</h2>
+            <h2 class="ex-h2" data-niv="2">Le jeu de tarot complet sur PC</h2>
             <p class="prix-pc">9,90 € <span>prix net</span></p>
             <p><strong>Tarot Gothique 2026</strong> en version conçue spécifiquement pour Windows : le même <strong>jeu de tarot</strong> que sur Android, sur grand écran, en solo contre l’IA, en ligne et en tournoi. Achat unique (<em>buy-to-play</em>) : vous payez une seule fois, sans abonnement ni frais cachés.</p>
             <p class="cta-linux"><a class="cta-button" href="#commander">Commander Tarot Gothique 2026 pour Windows – 9,90 €</a></p>
         </div>
 
         <div class="info-card">
-            <h2>Cadeau de Noël : code NOEL 2026</h2>
+            <div class="ex-h2" data-niv="2">Cadeau de Noël : code NOEL 2026</div>
             <p>Jusqu’au 31 décembre 2026 : <strong>7,92 € au lieu de 9,90 €</strong>, 200 000 jetons, pack de bienvenue doublé et 1 an de Pass Tournoi. <a href="noel-2026.html">Voir l’offre de Noël</a></p>
         </div>
 
         <div class="info-card">
-            <h2>Ce que comprend l’offre Windows</h2>
+            <h3 class="ex-h2" data-niv="2">L'offre Windows du jeu de tarot</h3>
             <div class="avantages">
                 <div class="avantage">
-                    <h3>100 000 jetons de départ</h3>
+                    <div class="ex-h3" data-niv="3">100 000 jetons de départ</div>
                     <p>Crédités sur votre compte de joueur dès l’achat, pour rejoindre tout de suite les tables en ligne, de la salle à 200 jetons jusqu’à celle à 2 000 jetons.</p>
                 </div>
                 <div class="avantage">
-                    <h3>Pack de bienvenue offert</h3>
+                    <div class="ex-h3" data-niv="3">Pack de bienvenue offert</div>
                     <p>Deux dos de cartes au choix et une table supplémentaire (tapis) de la boutique, offerts avec le jeu.</p>
                 </div>
                 <div class="avantage">
-                    <h3>Zéro publicité à vie pour les acheteurs</h3>
+                    <div class="ex-h3" data-niv="3">Zéro publicité à vie pour les acheteurs</div>
                     <p>Aucune publicité sous Windows avec le compte de joueur lié à votre achat : connectez-vous une première fois avec ce compte sur votre PC. Sans achat reconnu, une bannière peut s’afficher après une partie, jamais pendant. La boutique du jeu (jetons, dos de cartes, tapis) reste entièrement facultative.</p>
                 </div>
                 <div class="avantage">
-                    <h3>Mises à jour à vie</h3>
+                    <div class="ex-h3" data-niv="3">Mises à jour à vie</div>
                     <p>Toutes les futures versions de Tarot Gothique 2026 pour Windows sont incluses, sans limite de durée et sans frais supplémentaires.</p>
                 </div>
                 <div class="avantage">
-                    <h3>6 mois de tournois offerts</h3>
+                    <div class="ex-h3" data-niv="3">6 mois de tournois offerts</div>
                     <p>Le Pass Tournoi est offert pendant six mois : accès gratuit aux tournois du week-end, avec classements et lots en jetons.</p>
                 </div>
             </div>
         </div>
 
         <div class="info-card">
-            <h2>Pourquoi choisir la version Windows</h2>
-            <h3>Édition développeur indépendant : achat direct au créateur</h3>
+            <h4 class="ex-h2" data-niv="2">Pourquoi le jeu de tarot sur Windows</h4>
+            <div class="ex-h3" data-niv="3">Édition développeur indépendant : achat direct au créateur</div>
             <p>Tarot Gothique 2026 est conçu, développé et édité par un développeur indépendant, Cyril Darbost. Vous l’achetez directement auprès de lui, sans magasin d’applications intermédiaire.</p>
-            <h3>Un seul compte sur PC, Android et navigateur</h3>
+            <div class="ex-h3" data-niv="3">Un seul compte sur PC, Android et navigateur</div>
             <p>Connectez-vous avec votre compte de joueur habituel : vos jetons, vos amis et votre progression vous suivent du PC à <a href="./#telecharger">Android</a> et au <a href="jouer/">jeu dans le navigateur</a>.</p>
-            <h3>Double sauvegarde sécurisée</h3>
+            <div class="ex-h3" data-niv="3">Double sauvegarde sécurisée</div>
             <p>Votre compte, vos jetons et votre progression sont sauvegardés dans le cloud, sur nos serveurs sécurisés ; vos réglages restent aussi enregistrés en local sur votre PC.</p>
         </div>
 
         <div class="info-card">
-            <h2>Configuration minimale requise</h2>
+            <div class="ex-h2" data-niv="2">Configuration minimale requise</div>
             <ul>
                 <li><strong>Système d’exploitation :</strong> Windows 10 ou Windows 11, 64 bits</li>
                 <li><strong>Processeur :</strong> double cœur à 2,0 GHz (type Intel Core i3 ou AMD Ryzen 3)</li>
@@ -325,7 +352,7 @@
         </div>
 
         <div class="info-card" id="commander">
-            <h2>Commander</h2>
+            <h5 class="ex-h2" data-niv="2">Commander le jeu de tarot Windows</h5>
             <p>Paiement unique de <strong>9,90 €</strong> (prix net, vendeur non assujetti à la TVA), par carte bancaire via Stripe. Le lien de téléchargement et votre justificatif d’achat (PDF) sont envoyés par e-mail après l’encaissement du paiement ; il reste valable 7 jours, pour 5 téléchargements.</p>
             <p class="avertissement-email"><strong>Important :</strong> veuillez utiliser la même adresse e-mail que celle de votre compte de jeu. C’est elle qui relie votre achat à vos 100 000 jetons, à votre pack de bienvenue et à votre Pass Tournoi.</p>
             <form id="achat" novalidate>
@@ -345,12 +372,12 @@
         </div>
 
         <div class="info-card">
-            <h2>Questions fréquentes sur la version Windows</h2>
-            <h3>Faut-il un compte pour jouer ?</h3>
+            <h6 class="ex-h2" data-niv="2">Le jeu de tarot Windows en questions</h6>
+            <div class="ex-h3" data-niv="3">Faut-il un compte pour jouer ?</div>
             <p>Oui : les jetons, le pack de bienvenue et le Pass Tournoi sont rattachés à votre compte de joueur, le même que sur Android et dans le navigateur. Pour les recevoir, achetez avec l’adresse e-mail de ce compte (adresse confirmée).</p>
-            <h3>Y a-t-il un abonnement ?</h3>
+            <div class="ex-h3" data-niv="3">Y a-t-il un abonnement ?</div>
             <p>Non. Vous payez 9,90 € une seule fois ; les mises à jour de la version Windows sont incluses.</p>
-            <h3>Que se passe-t-il après les 6 mois de tournois ?</h3>
+            <div class="ex-h3" data-niv="3">Que se passe-t-il après les 6 mois de tournois ?</div>
             <p>Vous gardez le jeu, vos jetons et tout le reste. Seul l’accès gratuit aux tournois s’arrête : l’inscription redevient payante en jetons, comme pour tous les joueurs.</p>
         </div>
 

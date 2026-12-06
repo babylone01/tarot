@@ -79,6 +79,14 @@
 }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -113,6 +121,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -161,6 +176,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -231,6 +253,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -248,6 +271,7 @@
                          overflow-x: auto; white-space: pre; font-size: 0.9rem; }
         .info-card code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; }
         .info-card h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
+.info-card .ex-h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
         pre, pre code { white-space: pre-wrap; word-break: break-all; overflow-x: auto; max-width: 100%; }
     
         .article-meta { color: var(--text-muted); font-size: 0.9rem; margin: 0 0 0.8rem; opacity: 0.85; }
@@ -273,7 +297,7 @@
 <body>
 
     <header>
-        <h1>Blog Tarot Gothique 2026</h1>
+        <h1 class="ex-h1" data-niv="1">Choisir son application de jeu de tarot : 7 critères</h1>
         <nav class="main-nav">
             <a href="../">Jeu de tarot</a>
             <a href="../regles.html">Règles du Tarot</a>
@@ -286,25 +310,24 @@
     <main>
 
         <article class="info-card">
-            <h2>Application de tarot : 7 critères pour bien choisir son jeu de tarot</h2>
             <p class="article-meta">Publié le <time datetime="2026-12-04T06:00:00+00:00">4 décembre 2026</time> par Cyril Darbost</p>
             <div class="article-corps">
 <p>Taper « application tarot » sur un store mélange deux mondes : les jeux de cartes et les applications de voyance. Si vous cherchez le jeu de tarot à 78 cartes, celui qu'on joue à 3, 4 ou 5 en famille, voici les critères qui font vraiment la différence entre deux applications.</p>
-<h2>1. Le bon jeu : tarot français, pas tirage de cartes</h2>
+<h2 class="ex-h2" data-niv="2">Un jeu de tarot français, pas un tirage de cartes</h2>
 <p>Vérifiez dans la description que l'application parle de <strong>preneur, chien, Bouts, Garde</strong>. Les applications de « tarot divinatoire » ne proposent pas de parties : elles tirent des cartes pour interpréter l'avenir. Ce n'est pas le même usage.</p>
-<h2>2. Des règles complètes et lisibles</h2>
+<div class="ex-h2" data-niv="2">2. Des règles complètes et lisibles</div>
 <p>Une bonne application gère les trois formats (3, 4 et 5 joueurs), les quatre contrats, l'appel du roi à 5, les poignées, le petit au bout et le chelem. Elle doit aussi afficher le <strong>détail du score</strong> en fin de donne : sans cela, impossible de comprendre pourquoi on a perdu 150 points.</p>
-<h2>3. Une intelligence artificielle crédible</h2>
+<h3 class="ex-h2" data-niv="2">L'IA d'une application de jeu de tarot</h3>
 <p>Pour jouer seul, la qualité des adversaires virtuels compte plus que les graphismes. Une IA qui ne protège jamais son Petit ou qui ne charge jamais son partenaire devient vite ennuyeuse. Les meilleures adaptent leur jeu à votre façon de jouer.</p>
-<h2>4. Un vrai mode multijoueur</h2>
+<h4 class="ex-h2" data-niv="2">Un vrai jeu de tarot multijoueur</h4>
 <p>Si vous voulez affronter des humains, regardez s'il existe des tables publiques, des salons privés pour jouer entre amis et un chat. Un classement ou des tournois réguliers donnent une raison de revenir.</p>
-<h2>5. Une publicité supportable</h2>
+<div class="ex-h2" data-niv="2">5. Une publicité supportable</div>
 <p>La plupart des jeux de tarot gratuits vivent de la publicité. Elle est acceptable entre deux parties, beaucoup moins au milieu d'une donne. Lisez les avis récents sur ce point.</p>
-<h2>6. Des achats facultatifs</h2>
+<h5 class="ex-h2" data-niv="2">Des achats facultatifs dans le jeu de tarot</h5>
 <p>Beaucoup d'applications utilisent des jetons pour miser sur les parties en ligne. Vérifiez qu'on peut jouer sans payer, que les achats restent facultatifs et que les prix sont affichés clairement.</p>
-<h2>7. Les plateformes disponibles</h2>
+<div class="ex-h2" data-niv="2">7. Les plateformes disponibles</div>
 <p>Certaines applications n'existent que sur iPhone, d'autres seulement sur Android ou PC. Si vous jouez sur plusieurs appareils, une version navigateur est pratique : aucune installation, et on reprend sa partie partout.</p>
-<h2>Et Tarot Gothique 2026 dans tout ça ?</h2>
+<h6 class="ex-h2" data-niv="2">Tarot Gothique 2026, un jeu de tarot à essayer</h6>
 <p>Nous développons <a href="../index.html">Tarot Gothique 2026</a>, donc nous ne sommes pas neutres. Voici simplement ce qu'il propose, au regard de ces critères :</p>
 <ul>
 <li>le jeu de tarot français à 3, 4 et 5 joueurs, avec appel du roi, poignées, petit au bout et chelem, et le détail du score à chaque donne ;</li>
@@ -319,7 +342,7 @@
         </article>
 
         <section class="info-card" id="commentaires">
-            <h2>Commentaires</h2>
+            <div class="ex-h2" data-niv="2">Commentaires</div>
             <div id="liste-commentaires">Chargement des commentaires…</div>
             <form id="form-commentaire" class="form-commentaire">
                 <label for="pseudo">Pseudo</label>

@@ -65,6 +65,14 @@
     <!-- Données structurées Schema.org -->
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://tarot-gothique-2026.com/ecole-du-tarot_de.html#page", "url": "https://tarot-gothique-2026.com/ecole-du-tarot_de.html", "name": "Tarot-Schule: Tarot spielen lernen, kostenlos", "description": "Tarot-Schule: französisches Tarot Schritt für Schritt lernen. Tarot-Regeln, Verträge, Punkte, Lektionen und geführte Partien, um Tarot zu spielen.", "inLanguage": "de", "isPartOf": {"@id": "https://tarot-gothique-2026.com/#site"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tarot Gothique 2026", "item": "https://tarot-gothique-2026.com/index_de.html"}, {"@type": "ListItem", "position": 2, "name": "Tarot-Schule: Tarot spielen lernen, Schritt für Schritt", "item": "https://tarot-gothique-2026.com/ecole-du-tarot_de.html"}]}, {"@type": "Article", "headline": "Tarot-Schule: Tarot spielen lernen, kostenlos", "description": "Tarot-Schule: französisches Tarot Schritt für Schritt lernen. Tarot-Regeln, Verträge, Punkte, Lektionen und geführte Partien, um Tarot zu spielen.", "inLanguage": "de", "datePublished": "2026-11-25", "dateModified": "2026-11-25", "image": "https://tarot-gothique-2026.com/jeux-de-tarot.jpg", "author": {"@type": "Person", "name": "Cyril Darbost"}, "mainEntityOfPage": "https://tarot-gothique-2026.com/ecole-du-tarot_de.html"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist die Tarot-Schule kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Lektionen und geführte Partien kosten keine Jetons und zählen nicht in der Statistik."}}, {"@type": "Question", "name": "Wie lange dauert es, Tarot spielen zu lernen?", "acceptedAnswer": {"@type": "Answer", "text": "Die Grundregeln versteht man nach wenigen Runden. Zu wissen, wann man bietet und wie man gut verteidigt, braucht mehr Übung."}}, {"@type": "Question", "name": "Muss ich eine App installieren?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Schule öffnet sich im Browser, am Computer, Tablet oder Handy. Eine Internetverbindung ist nötig."}}, {"@type": "Question", "name": "Behält man die Excuse immer?", "acceptedAnswer": {"@type": "Answer", "text": "Nein: Im letzten Stich gespielt, geht sie an die Partei, die ihn gewinnt, außer bei einem Schlemm."}}]}]}</script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -99,6 +107,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -150,6 +165,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -226,6 +248,7 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -236,19 +259,22 @@
         .page-longue .rules-card{display:block;margin:0 0 .9rem;padding:1rem 1.2rem}
         .page-longue .rules-card p,.page-longue .rules-card li{font-size:1rem;line-height:1.6}
         .page-longue h3{color:var(--primary-gold);font-size:1.02rem;margin:.8rem 0 .2rem}
+.page-longue .ex-h3 {color:var(--primary-gold);font-size:1.02rem;margin:.8rem 0 .2rem}
         .page-longue ol{color:var(--text-muted);padding-inline-start:1.3rem;line-height:1.6}
         .page-longue .rules-card a{color:var(--primary-gold)}
         .page-longue .rules-card a.cta-ecole{display:inline-block;margin:.5rem 0;padding:.8rem 1.3rem;border-radius:8px;background:#d4af37;color:#14100a;font-weight:bold;text-decoration:none}
         .code-promo{display:inline-block;font-size:1.7rem;font-weight:bold;letter-spacing:.12em;color:#f3d060;border:2px dashed #d4af37;border-radius:8px;padding:.4rem 1rem;margin:.3rem 0;user-select:all}
         .prix-noel{font-size:1.8rem;color:#f3d060;font-weight:bold}.prix-noel s{color:#cbd5e1;font-size:1.2rem;font-weight:normal;margin-inline-end:.6rem}
         [dir=rtl] .rules-card h2{border-left:0;padding-left:0;border-right:4px solid var(--primary-gold);padding-right:.5rem}
+[dir=rtl] .rules-card .ex-h2 {border-left:0;padding-left:0;border-right:4px solid var(--primary-gold);padding-right:.5rem}
         .table-defile{overflow-x:auto}
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body class="page-longue">
     <header>
-        <h1>Tarot-Schule: Tarot spielen lernen, Schritt für Schritt</h1>
+        <h1 class="ex-h1" data-niv="1">Schule des Tarot-Kartenspiels: Schritt für Schritt lernen</h1>
         
         <nav class="main-nav">
             <a href="index_de.html" class="">Startseite</a>
@@ -277,63 +303,63 @@
     
     </header>
     <main>
-<section class="rules-card"><h2>Tarot spielen lernen mit einer Schule im Spiel</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Tarot spielen lernen mit einer Schule im Spiel</div>
 <p>Du möchtest <strong>Tarot spielen lernen</strong>, ohne ein Regelwerk zu entziffern oder eine eingespielte Runde aufzuhalten? Genau dafür gibt es die <strong>Tarot-Schule</strong> in Tarot Gothique 2026. Sie steckt im Spiel selbst: Du liest eine Regel, siehst sie auf dem Tisch und wendest sie dann in einer echten Partie an. Das ist kostenlos, ohne Einsatz und ohne Jetons, und nichts fließt in deine Statistik ein.</p>
 <p>Diese Seite vereint beide Hälften des <strong>Tarot-Lernens</strong>: wie die Schule funktioniert und die wichtigsten <strong>Tarot-Regeln</strong> des französischen Spiels für 3, 4 und 5 Spieler.</p>
 <p><a class="cta-ecole" href="jouer/">Tarot-Schule im Spiel öffnen</a></p>
 </section>
-<section class="rules-card"><h2>So funktioniert die Tarot-Schule</h2>
+<section class="rules-card"><h2 class="ex-h2" data-niv="2">So funktioniert die Schule des Tarot-Kartenspiels</h2>
 <p>Tippe auf dem Startbildschirm des Spiels auf das Feld „École“. Drei Angebote warten auf dich:</p>
 <ul><li><strong>Der Wert der Karten</strong>: eine animierte Lektion auf dem Tisch. Das Geben, die Bouts, die Bildkarten, die niedrigen Karten und die Summe von 91 Punkten.</li><li><strong>Geführte Partien</strong>: elf Szenarien über eine Runde mit vorbereiteten Karten und Geboten. Fünf im Angriff, drei in der Verteidigung, drei mit schwachem oder ausgeglichenem Blatt.</li><li><strong>Übungskarten</strong>: echte Blätter, eine Frage und die erklärte Antwort, wenn du sie sehen willst.</li></ul>
 <p>Die Lektionen und Sprechblasen der Schule sind derzeit auf Französisch verfasst. Diese Seite gibt dir dieselben Grundlagen auf Deutsch, damit du ihnen mit den Karten vor Augen folgen kannst.</p>
 </section>
-<section class="rules-card"><h2>Eine lehrende KI, die jeden Stich erklärt</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Eine lehrende KI, die jeden Stich erklärt</div>
 <p>In einer geführten Partie blinkt die empfohlene Karte in deiner Hand, mit einer Begründung in einem Satz. Du bleibst frei: Spielst du etwas anderes, erklärt eine Sprechblase, was diese Wahl bei genau dieser Karte ändert, etwa verschenkte Punkte oder ein gefährdeter Petit.</p>
 <p>Nach jedem Stich stammt die Abrechnung direkt aus der Spiel-Engine. Weicht deine Wahl vom Rat ab, kann die Schule auch zeigen, was die empfohlene Karte gebracht hätte, bei sonst gleichen Karten im Stich. Diese KI beruht auf klaren Spielregeln: Sie ersetzt keinen Lehrer, ist aber geduldig und immer verfügbar.</p>
 </section>
-<section class="rules-card"><h2>Die Karten des französischen Tarot</h2>
+<section class="rules-card"><h3 class="ex-h2" data-niv="2">Die Karten des französischen Tarot-Kartenspiels</h3>
 <p><strong>Französisches Tarot</strong> wird mit 78 Karten gespielt: vier Farben zu je 14 Karten (1 bis 10, dann Bube, Reiter, Dame, König), 21 nummerierte Trümpfe und die Excuse. Drei Karten beherrschen das Spiel: der Petit (Trumpf 1), der Trumpf 21 und die Excuse. Das sind die <strong>Bouts</strong>, und ihre Zahl bestimmt die nötigen Punkte.</p>
 <div class="table-defile"><table class="rules-table"><tr><th>Karte</th><th>Wert</th></tr><tr><td>Bout oder König</td><td>4,5 Punkte</td></tr><tr><td>Dame</td><td>3,5 Punkte</td></tr><tr><td>Reiter</td><td>2,5 Punkte</td></tr><tr><td>Bube</td><td>1,5 Punkte</td></tr><tr><td>Jede andere Karte</td><td>0,5 Punkte</td></tr></table></div>
 </section>
-<section class="rules-card"><h2>Das Geben und der Talon</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Das Geben und der Talon</div>
 <p>Ein Teil der Karten wird verdeckt beiseitegelegt: der Talon (<em>chien</em>). Die Kartenzahl hängt von der Zahl der Spieler ab.</p>
 <div class="table-defile"><table class="rules-table"><tr><th>Spieler</th><th>Karten pro Spieler</th><th>Talon</th></tr><tr><td>3</td><td>24</td><td>6</td></tr><tr><td>4</td><td>18</td><td>6</td></tr><tr><td>5</td><td>15</td><td>3</td></tr></table></div>
 </section>
-<section class="rules-card"><h2>Gebote und Verträge</h2>
+<section class="rules-card"><h4 class="ex-h2" data-niv="2">Gebote und Kontrakte im Tarot-Kartenspiel</h4>
 <p>Jeder Spieler passt oder sagt einen höheren Vertrag an als der vorige. Wer am höchsten bietet, wird Alleinspieler und spielt gegen die Verteidigung.</p>
 <div class="table-defile"><table class="rules-table"><tr><th>Vertrag</th><th>Talon</th><th>Multiplikator</th></tr><tr><td>Petite</td><td>Aufgedeckt, geht an den Alleinspieler</td><td>× 1</td></tr><tr><td>Garde</td><td>Aufgedeckt, geht an den Alleinspieler</td><td>× 2</td></tr><tr><td>Garde sans</td><td>Verdeckt, zählt für den Alleinspieler</td><td>× 4</td></tr><tr><td>Garde contre</td><td>Verdeckt, zählt für die Verteidigung</td><td>× 6</td></tr></table></div>
 <p>Bei Petite und Garde nimmt der Alleinspieler den Talon auf und legt ebenso viele Karten ab: weder König noch Bout, und einen Trumpf nur, wenn es nicht anders geht. Die abgelegten Karten zählen zu seinen Punkten.</p>
 </section>
-<section class="rules-card"><h2>Die Stiche: bedienen, trumpfen, übertrumpfen</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Die Stiche: bedienen, trumpfen, übertrumpfen</div>
 <ul><li>Die gespielte Farbe <strong>bedienen</strong>, wenn man sie hat.</li><li>Sonst mit einem Trumpf <strong>stechen</strong>.</li><li>Beim Trumpf den höchsten liegenden nach Möglichkeit <strong>übertrumpfen</strong>.</li><li>Ohne die Farbe und ohne Trumpf eine beliebige Karte spielen.</li></ul>
 <p>Das Spiel nimmt nur erlaubte Karten an: ein gutes Sicherheitsnetz für den Anfang.</p>
 </section>
-<section class="rules-card"><h2>Die Excuse, bis zum letzten Stich</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Die Excuse, bis zum letzten Stich</div>
 <p>Die Excuse darf man fast jederzeit spielen, selbst wenn man die geforderte Farbe hat. Sie gewinnt den Stich nicht, bleibt aber bei der Partei, die sie gespielt hat, in Tarot Gothique ohne Tauschkarte.</p>
 <p><strong>Vorsicht beim letzten Stich:</strong> Dort gespielt, geht die Excuse an die Partei, die den Stich gewinnt. Sie zu lange zu behalten, kann also einen Bout und 4,5 Punkte kosten. Einzige Ausnahme: Eine Partei, die alle anderen Stiche gewonnen hat, gewinnt mit der Excuse auch diesen und schafft ihren Schlemm.</p>
 </section>
-<section class="rules-card"><h2>Die Punkte zählen</h2>
+<section class="rules-card"><h5 class="ex-h2" data-niv="2">Punkte im Tarot-Kartenspiel in der Schule zählen</h5>
 <p>Der Alleinspieler addiert die Punkte seiner Stiche und seiner abgelegten Karten und vergleicht die Summe mit seiner Schwelle.</p>
 <div class="table-defile"><table class="rules-table"><tr><th>Gewonnene Bouts</th><th>Nötige Punkte</th></tr><tr><td>3</td><td>36</td></tr><tr><td>2</td><td>41</td></tr><tr><td>1</td><td>51</td></tr><tr><td>0</td><td>56</td></tr></table></div>
 <p>Die Runde ist (25 + Abstand zur Schwelle) × Multiplikator wert. Beispiel zu viert: eine Garde, 2 Bouts und 47 Punkte. Nötig waren 41, der Abstand beträgt 6, also (25 + 6) × 2 = 62. Jeder Verteidiger verliert 62 Punkte, der Alleinspieler gewinnt 186.</p>
 </section>
-<section class="rules-card"><h2>Poignées, Petit au bout und Schlemm</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Poignées, Petit au bout und Schlemm</div>
 <ul><li><strong>Petit au bout</strong>: Den letzten Stich mit dem Petit zu gewinnen bringt 10 Punkte, multipliziert mit dem Vertrag.</li><li><strong>Poignée</strong>: viele Trümpfe vor dem Ausspielen zeigen. Einfach 20 Punkte, doppelt 30, dreifach 40. Zu viert braucht man 10, 13 oder 15 Trümpfe; zu dritt 13, 15 oder 18; zu fünft 8, 10 oder 13. Die Prämie wird nicht multipliziert und geht an die Partei, die die Runde gewinnt.</li><li><strong>Schlemm</strong> (<em>chelem</em>): alle Stiche gewinnen. 400 Punkte mit Ansage, 200 ohne, und −200, wenn die Ansage scheitert.</li></ul>
 </section>
-<section class="rules-card"><h2>Tarot zu dritt, zu viert oder zu fünft?</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Tarot zu dritt, zu viert oder zu fünft?</div>
 <p><strong>Zu viert</strong>, in der klassischsten Form, tritt der Alleinspieler gegen drei Verteidiger an: ideal für den Einstieg. <strong>Zu dritt</strong> sind die Blätter mit 24 Karten lang und trumpfreich, und hohe Verträge sind häufiger.</p>
 <p><strong>Zu fünft</strong> ruft der Alleinspieler einen König; wer ihn hält, ist sein geheimer Partner. Der Alleinspieler zählt zwei Anteile, der Partner einen. Ruft er einen eigenen König, spielt er allein gegen vier. In unserem Spiel ist die Farbe des gerufenen Königs im ersten Stich verboten, außer man spielt genau diesen König aus.</p>
 </section>
-<section class="rules-card"><h2>Fünf häufige Anfängerfehler</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Fünf häufige Anfängerfehler</div>
 <ul><li><strong>Nur wegen der Könige bieten.</strong> Ohne Trümpfe werden sie gestochen: Achte zuerst auf Bouts und Trumpflänge.</li><li><strong>Die Trümpfe nicht mitzählen.</strong> Es sind 21: Wer mitzählt, weiß, wann der Petit in Gefahr ist.</li><li><strong>Den Petit zu früh spielen.</strong> Jeder höhere Trumpf fängt ihn, und ein Bout wechselt die Seite.</li><li><strong>Einen unsicheren Stich schmieren.</strong> Gib in der Verteidigung Damen und Könige, wenn deine Seite sicher gewinnt.</li><li><strong>Die Excuse aus Gewohnheit behalten.</strong> Überlege vor den letzten Stichen, wann du sie spielst.</li></ul>
 </section>
-<section class="rules-card"><h2>Womit du beim Tarot-Lernen anfängst</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Womit du beim Tarot-Lernen anfängst</div>
 <ol><li>Sieh dir die Lektion über den Wert der Karten an.</li><li>Spiele eine geführte Partie im Angriff, dann eine in der Verteidigung.</li><li>Probiere eine Runde zu viert gegen die KI im Solomodus.</li><li>Lies deine Abrechnungen nach: So machst du am schnellsten Fortschritte.</li></ol>
 <p>Um sofort <strong>Tarot zu spielen</strong>, öffne das Spiel ohne Installation im Browser. Du kannst auch unsere vollständigen <a href="regles_de.html">Tarot-Regeln</a> bereithalten oder <a href="ia-tarot_de.html">die KI des Spiels</a> entdecken.</p>
 <p><a class="cta-ecole" href="jouer/">Tarot-Schule im Spiel öffnen</a></p>
 </section>
-<section class="rules-card"><h2>Häufige Fragen zur Tarot-Schule</h2>
-<h3>Ist die Tarot-Schule kostenlos?</h3><p>Ja. Lektionen und geführte Partien kosten keine Jetons und zählen nicht in der Statistik.</p><h3>Wie lange dauert es, Tarot spielen zu lernen?</h3><p>Die Grundregeln versteht man nach wenigen Runden. Zu wissen, wann man bietet und wie man gut verteidigt, braucht mehr Übung.</p><h3>Muss ich eine App installieren?</h3><p>Nein. Die Schule öffnet sich im Browser, am Computer, Tablet oder Handy. Eine Internetverbindung ist nötig.</p><h3>Behält man die Excuse immer?</h3><p>Nein: Im letzten Stich gespielt, geht sie an die Partei, die ihn gewinnt, außer bei einem Schlemm.</p>
+<section class="rules-card"><h6 class="ex-h2" data-niv="2">Die Schule des Tarot-Kartenspiels: Ihre Fragen</h6>
+<div class="ex-h3" data-niv="3">Ist die Tarot-Schule kostenlos?</div><p>Ja. Lektionen und geführte Partien kosten keine Jetons und zählen nicht in der Statistik.</p><div class="ex-h3" data-niv="3">Wie lange dauert es, Tarot spielen zu lernen?</div><p>Die Grundregeln versteht man nach wenigen Runden. Zu wissen, wann man bietet und wie man gut verteidigt, braucht mehr Übung.</p><div class="ex-h3" data-niv="3">Muss ich eine App installieren?</div><p>Nein. Die Schule öffnet sich im Browser, am Computer, Tablet oder Handy. Eine Internetverbindung ist nötig.</p><div class="ex-h3" data-niv="3">Behält man die Excuse immer?</div><p>Nein: Im letzten Stich gespielt, geht sie an die Partei, die ihn gewinnt, außer bei einem Schlemm.</p>
 </section>
 </main>
     <footer>

@@ -174,6 +174,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -208,6 +216,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -259,6 +274,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -335,17 +357,19 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>قواعد لعبة ورق التاروت لـ3 و4 و5 لاعبين: دليل التاروت القوطي</h1>
+<h1 class="ex-h1" data-niv="1">قواعد لعبة ورق التاروت لـ3 و4 و5 لاعبين</h1>
 <nav class="main-nav">
 <a class="" href="index_ar.html">الرئيسية / اللعبة</a>
 <a class="active" href="regles_ar.html">قواعد التاروت</a>
@@ -373,11 +397,11 @@
 </header>
 <main>
 <div class="rules-card wide">
-<h2>تعلّم لعبة ورق التاروت في دقائق</h2>
+<h2 class="ex-h2" data-niv="2">تعلّم لعبة ورق التاروت في دقائق</h2>
 <p>تجمع هذه الصفحة كل ما تحتاجه للعب مباراة في التاروت القوطي: عدد الأوراق حسب عدد اللاعبين، والقواعد الخاصة بالنسخة القوطية، وقيمة كل ورقة، والنقاط المطلوبة حسب الـBouts. أبقِها في متناولك خلال مبارياتك الأولى على تطبيق Android.</p>
 </div>
 <div class="rules-card">
-<h2>1. الاختلافات حسب عدد اللاعبين (3، 4، 5 لاعبين)</h2>
+<div class="ex-h2" data-niv="2">1. الاختلافات حسب عدد اللاعبين (3، 4، 5 لاعبين)</div>
 <ul>
 <li><strong>3 لاعبين:</strong> 24 ورقة لكل لاعب، و6 في الكلب. يلعب كل واحد لنفسه ضد الاثنين الآخرين.</li>
 <li><strong>4 لاعبين:</strong> توزَّع 18 ورقة لكل لاعب، و6 في الكلب. لعب فردي كلاسيكي ضد الدفاع.</li>
@@ -386,7 +410,7 @@
             <figure class="section-photo"><picture><source srcset="jeux-de-cartes.webp" type="image/webp"><img src="jeux-de-cartes.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="لعبة ورق: نداء الملك في التاروت لخمسة لاعبين، الملوك الأربعة في وسط الطاولة"></picture><figcaption>لعبة ورق: نداء الملك في التاروت لخمسة لاعبين، الملوك الأربعة في وسط الطاولة</figcaption></figure>
 </div>
 <div class="rules-card">
-<h2>2. القواعد الخاصة بالنسخة القوطية</h2>
+<h3 class="ex-h2" data-niv="2">النسخة القوطية من لعبة ورق التاروت</h3>
 <ul>
 <li><strong>قاعدة اللون المستدعى:</strong> لا يجوز لعب لون الملك المستدعى في اللمّة الأولى، <em>إلا إذا كان اللاعب المفتتح يملك ذلك الملك ويلعبه مباشرة</em>.</li>
 <li><strong>الـExcuse في اللمّة الأخيرة:</strong> إذا لُعبت الـExcuse في اللمّة الأخيرة فإنها تذهب إلى الفريق الذي يفوز بتلك اللمّة. استثناء: أثناء الشلم (chelem)، تفوز الـExcuse التي يلعبها فريق الشلم في اللمّة الأخيرة بتلك اللمّة.</li>
@@ -394,7 +418,7 @@
 </ul>
 </div>
 <div class="rules-card">
-<h2>3. قيمة أوراق التاروت (حساب الأكلات)</h2>
+<div class="ex-h2" data-niv="2">3. قيمة أوراق التاروت (حساب الأكلات)</div>
 <p>في نهاية الجولة تُحسب الأوراق أزواجًا (ورقة عالية + ورقة منخفضة):</p>
 <table class="rules-table">
 <tr><th>نوع الورقة</th><th>قيمة النقاط</th></tr>
@@ -407,7 +431,7 @@
 </table>
 </div>
 <div class="rules-card">
-<h2>4. العقود والـBouts المطلوبة</h2>
+<div class="ex-h2" data-niv="2">4. العقود والـBouts المطلوبة</div>
 <p>يجب أن يبلغ الآخذ حدًّا معينًا من النقاط حسب الـBouts (1، 21، Excuse) التي يفوز بها:</p>
 <ul>
 <li><strong>مع 3 Bouts:</strong> 36 نقطة على الأقل.</li>
@@ -417,7 +441,7 @@
 </ul>
 </div>
 <div class="rules-card wide">
-<h2>5. العقود: Petite وGarde وGarde sans وGarde contre</h2>
+<h4 class="ex-h2" data-niv="2">عقود لعبة ورق التاروت القوطية</h4>
 <p>أثناء المزايدة يمرّر كل لاعب أو يعلن عقدًا أعلى من السابق. كلما ارتفع العقد ارتفعت قيمة الجولة (أو كلفتها):</p>
 <table class="rules-table">
 <tr><th>العقد</th><th>الكلب</th><th>المضاعِف</th></tr>
@@ -428,7 +452,7 @@
 </table>
 </div>
 <div class="rules-card wide">
-<h2>6. سير الجولة</h2>
+<div class="ex-h2" data-niv="2">6. سير الجولة</div>
 <ol>
 <li><strong>التوزيع:</strong> توزَّع الأوراق ويُترك بعضها جانبًا لتشكيل الكلب.</li>
 <li><strong>المزايدة:</strong> يقول كل لاعب إن كان يريد الأخذ؛ وأعلى عرض يحدد الآخذ.</li>
@@ -439,7 +463,7 @@
             <figure class="section-photo"><picture><source srcset="divertissement.webp" type="image/webp"><img src="divertissement.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="توزيع الأوراق في مباراة تاروت لخمسة لاعبين"></picture><figcaption>توزيع الأوراق في مباراة تاروت لخمسة لاعبين</figcaption></figure>
 </div>
 <div class="rules-card wide">
-<h2>7. كيف تُحسب النقاط في التاروت</h2>
+<h5 class="ex-h2" data-niv="2">حساب النقاط في لعبة ورق التاروت</h5>
 <p>في نهاية الجولة اجمع نقاط لمّات الآخذ (ولمّات شريكه في مباريات الخمسة) بما فيها الأوراق المرمية. ثم قارن المجموع بالهدف الذي يحدده عدد الـBouts المكسوبة: الفرق يُسمّى الهامش.</p>
             <figure class="section-photo portrait"><picture><source srcset="applications.webp" type="image/webp"><img src="applications.jpg" width="720" height="1600" loading="lazy" decoding="async" alt="جدول النقاط الكامل لجولة في تطبيق التاروت Tarot Gothique 2026"></picture><figcaption>جدول النقاط الكامل لجولة في تطبيق التاروت Tarot Gothique 2026</figcaption></figure>
 <ul>
@@ -451,14 +475,14 @@
 <p>في التاروت القوطي يجري التطبيق هذا الحساب نيابةً عنك ويعرضه في ورقة النتائج في نهاية كل جولة.</p>
 </div>
 <div class="rules-card wide">
-<h2>8. الـPetit au bout والـpoignées والمكافآت</h2>
+<div class="ex-h2" data-niv="2">8. الـPetit au bout والـpoignées والمكافآت</div>
 <ul>
 <li><strong>Petit au bout:</strong> الفريق الذي يفوز باللمّة الأخيرة بالـPetit (1 الأتو) يحصل على مكافأة 10 نقاط مضروبة في العقد. وتُطبّق حتى لو خسر ذلك الفريق الجولة.</li>
 <li><strong>الـpoignée (حفنة الأتو):</strong> يجوز للاعب الذي يملك كثيرًا من الأتو أن يعرضها قبل لعب ورقته الأولى. في التاروت القوطي تبلغ المكافأة 20 نقطة للـpoignée المفردة، و30 للمزدوجة، و40 للثلاثية. ولا تُضرب في العقد، وتذهب إلى الفريق الفائز بالجولة حتى لو عرضها الفريق الآخر. يعرض التطبيق زر “أعلن الـpoignée” بمجرد أن تستوفي يدك الشروط.</li>
 </ul>
 </div>
 <div class="rules-card wide">
-<h2>9. جدول الأرباح</h2>
+<div class="ex-h2" data-niv="2">9. جدول الأرباح</div>
 <p>يبيّن الجدول أدناه الأرباح لكل رهان.</p>
 <table class="rules-table">
 <tr><th>الرهان</th><th>الأرباح</th></tr>
@@ -469,14 +493,14 @@
 </table>
 </div>
 <div class="rules-card wide">
-<h2>أسئلة شائعة عن قواعد التاروت</h2>
-<h3>كم ورقة يحصل عليها كل لاعب في التاروت؟</h3>
+<h6 class="ex-h2" data-niv="2">قواعد لعبة ورق التاروت في أسئلة</h6>
+<div class="ex-h3" data-niv="3">كم ورقة يحصل عليها كل لاعب في التاروت؟</div>
 <p>مع 3 لاعبين يحصل كل واحد على 24 ورقة وتشكّل 6 أوراق الكلب. مع 4 لاعبين، 18 ورقة لكل واحد و6 في الكلب. مع 5 لاعبين، 15 ورقة لكل واحد و3 في الكلب.</p>
-<h3>كيف تُحسب النقاط في التاروت؟</h3>
+<div class="ex-h3" data-niv="3">كيف تُحسب النقاط في التاروت؟</div>
 <p>اجمع نقاط لمّات الآخذ وقارنها بالهدف الذي تحدده الـBouts لديه (56 أو 51 أو 41 أو 36 نقطة). عندئذ تساوي الجولة 25 نقطة مضافًا إليها الهامش، مضروبة في العقد: 1 للـPetite، و2 للـGarde، و4 للـGarde sans، و6 للـGarde contre.</p>
-<h3>ما هو الـpetit au bout؟</h3>
+<div class="ex-h3" data-niv="3">ما هو الـpetit au bout؟</div>
 <p>يعني الفوز باللمّة الأخيرة بالـPetit، أي 1 الأتو. الفريق الذي يحققه يحصل على مكافأة 10 نقاط مضروبة في العقد، حتى لو خسر الجولة.</p>
-<h3>كيف يُلعب التاروت بخمسة لاعبين؟</h3>
+<div class="ex-h3" data-niv="3">كيف يُلعب التاروت بخمسة لاعبين؟</div>
 <p>مع 5 لاعبين يحصل كل واحد على 15 ورقة ويضم الكلب 3 أوراق. يستدعي الآخذ ملكًا: من يملكه يصبح شريكه السري. يربح الآخذ أو يخسر ضعف قيمة الجولة، وشريكه مرة واحدة.</p>
 <p>تريد التدرّب؟ تحدَّ <a href="ia-tarot_ar.html">الذكاء الاصطناعي في اللعبة</a> وحدك أو اكتشف <a href="divination-faucheuse_ar.html">عرافة ملاك الموت</a> المخصصة للفائزين.</p>
 </div>

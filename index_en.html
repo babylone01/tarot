@@ -208,6 +208,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.78);
@@ -244,6 +252,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.6rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.6rem;
@@ -299,6 +314,12 @@
             margin: 0 0 0.3rem 0;
             text-shadow: 0 1px 3px rgba(0,0,0,0.8);
         }
+.top-description .ex-h2 {
+            color: #ffffff;
+            font-size: 1.25rem;
+            margin: 0 0 0.3rem 0;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+        }
         .top-description p {
             color: var(--text-muted);
             font-size: 0.92rem;
@@ -346,6 +367,11 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .feature-card h3 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.02rem;
+        }
+.feature-card .ex-h3 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.02rem;
@@ -410,7 +436,17 @@
             font-size: 1.12rem;
             margin: 0 0 0.45rem 0;
         }
+.content-card .ex-h2 {
+            color: var(--primary-gold);
+            font-size: 1.12rem;
+            margin: 0 0 0.45rem 0;
+        }
         .content-card h3 {
+            color: #ffffff;
+            font-size: 0.98rem;
+            margin: 0.7rem 0 0.25rem 0;
+        }
+.content-card .ex-h3 {
             color: #ffffff;
             font-size: 0.98rem;
             margin: 0.7rem 0 0.25rem 0;
@@ -464,6 +500,7 @@
         .video-facade:focus-visible { outline: 3px solid var(--primary-gold); outline-offset: 2px; }
         .teaser-faucheuse { border: 1px solid var(--primary-gold); box-shadow: 0 0 18px rgba(243, 208, 96, 0.25); }
         .teaser-faucheuse h2 { color: var(--primary-gold); }
+.teaser-faucheuse .ex-h2 { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -473,6 +510,7 @@
         /* Section « Télécharger » : une carte par plateforme. */
         .telechargement { width: 100%; max-width: 1170px; box-sizing: border-box; margin: 2rem auto; padding: 0 16px; text-align: center; }
         .telechargement > h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
+.telechargement > .ex-h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
         .telechargement > p { opacity: 0.85; margin-top: 0; }
         .plateformes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 1.2rem 0; }
         @media (max-width: 900px) { .plateformes { grid-template-columns: repeat(2, 1fr); } }
@@ -481,6 +519,7 @@
                       border: 1px solid rgba(212, 175, 55, 0.35); background: rgba(20, 16, 28, 0.85); color: inherit; }
         .plateforme svg { color: var(--primary-gold); }
         .plateforme h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
+.plateforme .ex-h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
         .plateforme p { margin: 0; font-size: 0.92rem; opacity: 0.85; flex-grow: 1; }
         .plateforme .bouton-plateforme { display: inline-block; margin-top: 0.4rem; padding: 0.6rem 1.2rem; border-radius: 30px; font-weight: 700;
                       text-decoration: none; background: var(--primary-gold); color: #14101c; }
@@ -490,11 +529,12 @@
         .plateforme .badge { margin-top: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 30px; border: 1px solid var(--primary-gold);
                       color: var(--primary-gold); font-size: 0.85rem; font-weight: 700; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Play tarot for free online, with 3, 4 or 5 players</h1>
+        <h1 class="ex-h1" data-niv="1">Gothic tarot card game</h1>
         
         <nav class="main-nav">
             <a href="index_en.html" class="active">Home / Game</a>
@@ -525,12 +565,12 @@
     <main>
         
         <div class="top-description">
-            <h2>The online tarot game in your browser, on Linux and on Android</h2>
+            <h2 class="ex-h2" data-niv="2">The special gothic tarot card game</h2>
             <p>Welcome to the official website of Gothic Tarot 2026, a social tarot game for Android. Play against others online or practise solo against the AI, in a gothic world with gold finishes, using the rules of French tarot for 3, 4 and 5 players.</p>
             <p>Play on Android, right in your web browser or on Linux: join real-time multiplayer tables or start a solo game, even when no other players are available.</p>
             <div class="cta-container"><a class="cta-button" href="jouer/">Play now</a></div>
         </div>
-        <!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">Christmas gift – code NOEL 2026</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Windows version at €7.92 instead of €9.90, doubled tokens and pack, 1 year of tournaments. Until 31 December 2026.</p><a class="cta-button" href="noel-2026_en.html">See the Christmas offer</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">Tarot School</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Learn to play tarot step by step: animated lesson, guided games and rules explained. Free.</p><a class="cta-button" href="ecole-du-tarot_en.html">Discover the Tarot School</a></div></section><!-- ECOLE-NOEL:FIN -->
+        <!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><div class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">Christmas gift – code NOEL 2026</div><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Windows version at €7.92 instead of €9.90, doubled tokens and pack, 1 year of tournaments. Until 31 December 2026.</p><a class="cta-button" href="noel-2026_en.html">See the Christmas offer</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h3 class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">The tarot card game solo at School: learn to play</h3><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Learn to play tarot step by step: animated lesson, guided games and rules explained. Free.</p><a class="cta-button" href="ecole-du-tarot_en.html">Discover the Tarot School</a></div></section><!-- ECOLE-NOEL:FIN -->
 <!-- LIENS-AXES:DEBUT --><nav class="liens-axes" style="text-align:center;line-height:2;margin:1rem 0"><a href="code-promo-jeu-de-tarot_en.html" style="color:#f1dc8c">Tarot game promo code</a> &nbsp;·&nbsp; <a href="jeu-de-tarot-multijoueur-sans-pub_en.html" style="color:#f1dc8c">Multiplayer tarot game without ads</a> &nbsp;·&nbsp; <a href="offre-speciale-noel-jeu-de-tarot_en.html" style="color:#f1dc8c">Christmas special offer tarot game</a></nav><!-- LIENS-AXES:FIN -->
         <div class="media-row">
             <div class="media-item">
@@ -544,44 +584,44 @@
         </div>
         <div class="features-grid">
             <div class="feature-card">
-                <h3>Online games and solo</h3>
+                <div class="ex-h3" data-niv="3">Online games and solo</div>
                 <p>Take on other tarot fans online or practise solo against the artificial intelligence.</p>
             </div>
             <div class="feature-card">
-                <h3>Gothic tarot</h3>
+                <div class="ex-h3" data-niv="3">Gothic tarot</div>
                 <p>Immerse yourself in a stunning dark gothic aesthetic featuring refined golden details.</p>
             </div>
             <div class="feature-card">
-                <h3>Card game rules</h3>
+                <div class="ex-h3" data-niv="3">Card game rules</div>
                 <p>Master the rules of French tarot, contract strategies, and scoring for 3, 4, and 5 players.</p>
             </div>
         </div>
         <section class="telechargement" id="telecharger">
-            <h2>Download Tarot Gothique 2026: Android, Web, Linux and Windows</h2>
+            <div class="ex-h2" data-niv="2">Download Tarot Gothique 2026: Android, Web, Linux and Windows</div>
             <p>Pick your platform: the same tarot card game, solo against the AI or online against other players.</p>
             <div class="plateformes">
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M10 22a14 14 0 0 1 28 0z" fill="#3DDC84"/><line x1="15" y1="9" x2="18" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><line x1="33" y1="9" x2="30" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><circle cx="18.5" cy="17" r="1.8" fill="#ffffff"/><circle cx="29.5" cy="17" r="1.8" fill="#ffffff"/><rect x="10" y="24" width="28" height="15" rx="3" fill="#3DDC84"/><rect x="4" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="39.5" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="16" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/><rect x="27.5" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/></svg>
-                    <h3>Android</h3>
+                    <div class="ex-h3" data-niv="3">Android</div>
                     <p>App for smartphones and tablets, available on Google Play.</p>
                     <a class="bouton-plateforme" href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="8" ry="18"/><line x1="6" y1="24" x2="42" y2="24"/><path d="M9 15h30M9 33h30"/></svg>
-                    <h3>Browser</h3>
+                    <div class="ex-h3" data-niv="3">Browser</div>
                     <p>Play online right away, nothing to install.</p>
                     <a class="bouton-plateforme" href="jouer/">Play now</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><ellipse cx="24" cy="27" rx="12" ry="16" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="24" cy="30" rx="7.5" ry="11" fill="#ffffff"/><circle cx="24" cy="13" r="8" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="21" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><ellipse cx="27" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><circle cx="21.4" cy="12.5" r="0.9" fill="#1b1b1b"/><circle cx="26.6" cy="12.5" r="0.9" fill="#1b1b1b"/><path d="M20 16.2 24 19.6l4-3.4z" fill="#F9B21B"/><ellipse cx="16" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/><ellipse cx="32" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/></svg>
-                    <h3>Linux</h3>
+                    <div class="ex-h3" data-niv="3">Linux</div>
                     <p>.tar.gz archive for 64-bit Linux PCs (Ubuntu, Debian, Fedora…).</p>
                     <a class="bouton-plateforme" href="https://github.com/babylone01/tarot/releases/download/v1.0.17-linux/tarot-gothique-1.0.17-linux-x64.tar.gz" rel="noopener">Download for Linux</a>
                     <a class="lien-guide" href="linux_en.html">Installation guide</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M4 11.5C9.5 8 15 8 22 11V23.5C15 20.5 9.5 20.5 4 24Z" fill="#F25022"/><path d="M24 11.8C30.5 14.8 37 14.6 44 10.6V23C37 27 30.5 27.2 24 24.3Z" fill="#7FBA00"/><path d="M4 26.5C9.5 23 15 23 22 26V38.5C15 35.5 9.5 35.5 4 39Z" fill="#00A4EF"/><path d="M24 26.8C30.5 29.8 37 29.6 44 25.6V38C37 42 30.5 42.2 24 39.3Z" fill="#FFB900"/></svg>
-                    <h3>Windows</h3>
+                    <div class="ex-h3" data-niv="3">Windows</div>
                     <p>PC version for Windows 10 and 11.</p>
                     <a class="bouton-plateforme" href="windows.html">Buy – €9.90</a>
                 </div>
@@ -589,26 +629,26 @@
         </section>
         <div class="seo-content">
             <section class="content-card">
-                <h2>How to play the gothic tarot card game</h2>
+                <div class="ex-h2" data-niv="2">How to play the gothic tarot card game</div>
                 <p>Gothic Tarot follows <strong>traditional French tarot</strong>: 78 cards, bidding at the start of each round, then a taker who takes on the defence trick after trick. The idea takes minutes to grasp and many games to master: make your contract by winning the right cards at the right time.</p>
                 <p>The game counts the points for you and shows the score table at the end of every round, so you can focus on strategy rather than arithmetic.</p>
                 <p>Card values, Bouts and the points needed for each contract are all detailed on the <a href="regles_en.html">French tarot rules</a> page.</p>
             </section>
 
             <section class="content-card">
-                <h2>The tarot card game for 3, 4 and 5 players</h2>
+                <div class="ex-h2" data-niv="2">The tarot card game for 3, 4 and 5 players</div>
                 <ul>
                     <li><strong>3 players:</strong> a fast-paced game where everyone plays for themselves. Each player receives 24 cards and 6 cards form the dog.</li>
                     <li><strong>4 players:</strong> the reference format: 18 cards per player, 6 in the dog, and a lone taker against three defenders.</li>
                     <li><strong>5 players:</strong> each player gets 15 cards and 3 cards form the dog (kitty). The taker calls a king. The player holding it becomes their secret partner for the round, and the others must unmask them before the called king is played.</li>
                 </ul>
                 <p>Whatever the number of players, the taker must reach a score that depends on the Bouts (the Petit, the 21 of trumps and the Excuse) they win: 56 points with no Bout, 51 with one, 41 with two and 36 with all three. Empty seats at a table are filled by the AI, so you can play with 3, 4 or 5 even on your own.</p>
-                <h3>The gothic tarot variant</h3>
+                <div class="ex-h3" data-niv="3">The gothic tarot variant</div>
                 <p>Gothic Tarot applies a specific rule for the called king: on the first trick, its suit can only be led with the king itself. It is explained in full with the game rules.</p>
             </section>
 
             <section class="content-card">
-                <h2>Mobile games: a free Android app, solo or multiplayer</h2>
+                <h4 class="ex-h2" data-niv="2">Android app: the tarot card game</h4>
                 <p>Practise solo against an artificial intelligence to learn the rules at your own pace, then join real-time multiplayer tables to challenge other tarot fans.</p>
                 <p><strong>The game is free to download and to play</strong>: offline games against the AI cost nothing, and online tables use chips you earn by playing. Chips and cosmetic items (card backs, table mats) are also offered as optional in-app purchases. Ads stay discreet and never interrupt a game in progress. The app and this website are available in fifteen languages.</p>
             
@@ -616,18 +656,18 @@
             </section>
 
             <section class="content-card">
-                <h2>Gothic tarot: a unique video game world</h2>
+                <div class="ex-h2" data-niv="2">Gothic tarot: a unique video game world</div>
                 <p>Immersive game tables, gold-trimmed cards and cathedral settings: Gothic Tarot 2026 was designed and developed by Cyril Darbost to offer a tarot game faithful to the real rules of game nights with friends, with a strong visual identity.</p>
                 <p>Discover the game boards and interface in the <a href="galerie_en.html">gallery of game screenshots</a>, or read the story of the project on the <a href="apropos_en.html">about and frequently asked questions</a> page.</p>
             </section>
 
             <section class="content-card wide teaser-faucheuse">
-                <h2>Surprise: the Reaper&#x27;s Divination</h2>
+                <h5 class="ex-h2" data-niv="2">The divination tarot card game</h5>
                 <p>Reach <strong>first place</strong> in an online game to discover the Reaper&#x27;s reading. This secret is reserved for the winner: <a href="divination-faucheuse_en.html">learn more without spoiling it</a>.</p>
             </section>
 
             <section class="content-card wide">
-                <h2>A card game AI that remembers how you play</h2>
+                <h6 class="ex-h2" data-niv="2">The tarot card game AI plays perfectly</h6>
                 <p>In Gothic Tarot, the artificial intelligence fills the empty seats at a table: it bids, calls a king with 5 players, plays its cards and counts points like a human player. It never makes an illegal move.</p>
                 <ul>
                     <li><strong>Memory of the deal:</strong> it remembers every card played, notes which suits each player is missing and knows who has run out of trumps.</li>
@@ -640,14 +680,14 @@
             </section>
 
             <section class="content-card wide">
-                <h2>Frequently asked questions about the tarot game</h2>
-                <h3>Is Gothic Tarot free?</h3>
+                <div class="ex-h2" data-niv="2">Frequently asked questions about the tarot game</div>
+                <div class="ex-h3" data-niv="3">Is Gothic Tarot free?</div>
                 <p>Yes, it is free to download and to play. Offline games against the AI are free; online tables use chips you earn by playing. Chips and cosmetic items are also available as optional in-app purchases. Ads are discreet and never interrupt a game in progress.</p>
-                <h3>Can I play tarot alone against the AI?</h3>
+                <div class="ex-h3" data-niv="3">Can I play tarot alone against the AI?</div>
                 <p>Yes. Solo mode pits you against an artificial intelligence, ideal for learning the rules or practising between games with friends.</p>
-                <h3>How many players is tarot played with?</h3>
+                <div class="ex-h3" data-niv="3">How many players is tarot played with?</div>
                 <p>The game offers the three classic formats, with 3, 4 or 5 players. With 5, the taker calls a king to pick a secret partner.</p>
-                <h3>Which devices can I play this mobile game on?</h3>
+                <div class="ex-h3" data-niv="3">Which devices can I play this mobile game on?</div>
                 <p>Tarot Gothique 2026 runs on <strong>Android</strong> (smartphones and tablets, via <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>), directly <a href="jouer/">in your web browser</a> and on <a href="linux_en.html">Linux</a>; a version designed specifically for Windows is now available. The game and this website are available in 15 languages.</p>
             </section>
         </div>

@@ -176,6 +176,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -210,6 +218,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -258,6 +273,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -328,6 +350,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -346,11 +369,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>La IA del juego de tarot gótico: un rival que recuerda tu juego</h1>
+        <h1 class="ex-h1" data-niv="1">La IA del juego de tarot gótico</h1>
         
         <nav class="main-nav">
             <a href="index_es.html" class="">Inicio</a>
@@ -387,7 +411,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Qué hace fuerte a la IA de este juego de cartas</h2>
+            <h2 class="ex-h2" data-niv="2">La fuerza de la IA del juego de tarot</h2>
             <ul>
                 <li><strong>Cero jugadas ilegales:</strong> cada carta que juega respeta las reglas del tarot.</li>
                 <li><strong>Subastas meditadas:</strong> evalúa su mano como un jugador experimentado antes de tomar.</li>
@@ -402,18 +426,18 @@
         </div>
 
         <div class="info-card">
-            <h2>Un jugador que siempre respeta las reglas</h2>
+            <div class="ex-h2" data-niv="2">Un jugador que siempre respeta las reglas</div>
             <p>Antes de cada jugada, la IA solo considera las cartas que la regla permite: <strong>seguir el palo pedido</strong>, <strong>fallar</strong> con triunfo si no puede, <strong>montar</strong> sobre el triunfo cuando es obligatorio. Nunca juega una carta prohibida, y una partida contra ella se desarrolla exactamente como alrededor de una mesa real.</p>
         </div>
 
         <div class="info-card">
-            <h2>Subastas meditadas</h2>
+            <h3 class="ex-h2" data-niv="2">Pujas meditadas en el juego de tarot</h3>
             <p>Para decidir si toma, la IA examina su mano como un jugador experimentado: sus <strong>Bouts</strong>, la <strong>longitud y fuerza de sus triunfos</strong>, sus <strong>reyes y damas</strong>, sus <strong>palos largos</strong>, sus <strong>fallos y semifallos</strong>. De ahí saca el contrato adecuado, de la Petite a la Garde contre, o pasa.</p>
             <p>También desconfía de un <strong>Petit mal protegido</strong>: con muy pocos triunfos para defenderlo, corre el riesgo de ser capturado, y la IA lo tiene en cuenta antes de comprometerse.</p>
         </div>
 
         <div class="info-card">
-            <h2>La llamada del rey y el descarte de un jugador experimentado</h2>
+            <div class="ex-h2" data-niv="2">La llamada del rey y el descarte de un jugador experimentado</div>
             <p>A 5 jugadores, la IA tomadora <strong>llama al rey de su palo más largo</strong> que no tiene: se apoya en su fuerza y obliga a los demás a fallar en ese palo. Solo se llama a sí misma como último recurso. Para el descarte, procede así:</p>
             <ul>
                 <li><strong>Fallos preparados:</strong> primero descarta sus palos más cortos para crearse fallos.</li>
@@ -424,7 +448,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Una memoria completa de la mano</h2>
+            <h4 class="ex-h2" data-niv="2">Una IA de juego de tarot con memoria completa</h4>
             <p>Durante cada mano, la IA lleva la cuenta de lo que un muy buen jugador tiene en mente. Todo se reinicia en la mano siguiente.</p>
             <ul>
                 <li><strong>Las cartas jugadas:</strong> todas las cartas jugadas desde la primera baza. Así sabe qué cartas de cada palo siguen ocultas y reconoce una <strong>carta maestra</strong>.</li>
@@ -437,7 +461,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Probabilidades en cada baza</h2>
+            <div class="ex-h2" data-niv="2">Probabilidades en cada baza</div>
             <p>Gracias a su memoria, la IA calcula antes de jugar:</p>
             <ul>
                 <li><strong>El riesgo de fallo:</strong> un jugador que ya no tiene el palo pero conserva triunfos fallará; si no, la IA estima la probabilidad de que no tenga ninguna de las cartas aún ocultas, teniendo en cuenta su tendencia a fallar.</li>
@@ -447,7 +471,7 @@
         </div>
 
         <div class="info-card">
-            <h2>El dominio del Petit</h2>
+            <div class="ex-h2" data-niv="2">El dominio del Petit</div>
             <ul>
                 <li><strong>Con una mano rica en triunfos:</strong> guarda el Petit para la <strong>última baza</strong>, siempre que su cálculo le dé buenas posibilidades: compara sus triunfos con los que siguen ocultos en manos de los rivales.</li>
                 <li><strong>Con pocos triunfos, o si el riesgo aumenta:</strong> <strong>salva el Petit</strong> lo antes posible, deslizándolo en una baza segura.</li>
@@ -456,7 +480,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Una IA que aprende tus hábitos</h2>
+            <h5 class="ex-h2" data-niv="2">Una IA de juego de tarot que aprende tus hábitos</h5>
             <p>De una mano a otra, la IA observa la forma de jugar de cada jugador y elabora un perfil, ordenado según el papel desempeñado: tomador, defensa o compañero.</p>
             <p>Completa este seguimiento con un <strong>perfil global</strong> de cada jugador: frecuencia de toma, contrato preferido, agresividad, tendencia a fallar, tasa de éxito.</p>
             <p>Un hábito solo cuenta una vez <strong>observado con suficiente frecuencia</strong>, y las ocasiones <strong>recientes pesan más</strong>: un jugador que cambia de estilo se reevalúa rápido, sin que una sola partida baste para catalogarlo.</p>
@@ -478,13 +502,13 @@
         </div>
 
         <div class="info-card">
-            <h2>Un factor humano del 7 % en las cartas neutras</h2>
+            <div class="ex-h2" data-niv="2">Un factor humano del 7 % en las cartas neutras</div>
             <p>Una IA que siempre juega la jugada perfecta es previsible y poco agradable de enfrentar. En <strong>alrededor del 7 % de sus decisiones</strong>, la IA de Tarot Gótico juega otra carta baja distinta de la mejor, como lo haría un jugador humano.</p>
             <p>Este factor humano solo afecta a <strong>cartas neutras</strong>: <strong>nunca</strong> una carta con puntos, un triunfo, el Petit ni la Excusa, y nunca una jugada que cambiaría el ganador de la baza. La IA varía su juego sin regalar jamás puntos a sus rivales.</p>
         </div>
 
         <div class="info-card">
-            <h2>Un nivel adaptado en torneo</h2>
+            <div class="ex-h2" data-niv="2">Un nivel adaptado en torneo</div>
             <p>Fuera del torneo, la IA juega a plena potencia, solo con su factor humano del 7 %. En el <strong>torneo del fin de semana</strong>, el nivel de los bots depende de la categoría del jugador, asignada por el servidor según su <strong>tasa de victorias</strong>.</p>
             <div class="table-defile"><table>
                 <tr><th scope="col">Categoría</th><th scope="col">Asignación</th><th scope="col">Jugadas al azar de los bots de la mesa</th></tr>
@@ -496,14 +520,14 @@
         </div>
 
         <div class="info-card">
-            <h2>Preguntas frecuentes sobre la IA</h2>
-            <h3>¿Se puede jugar al tarot solo contra la computadora?</h3>
+            <h6 class="ex-h2" data-niv="2">La IA del juego de tarot en preguntas</h6>
+            <div class="ex-h3" data-niv="3">¿Se puede jugar al tarot solo contra la computadora?</div>
             <p>Sí. Los asientos libres los ocupa la IA: puedes jugar una partida completa de tarot a 3, 4 o 5 jugadores en solitario, en un smartphone o tableta Android.</p>
-            <h3>¿La IA ve mis cartas?</h3>
+            <div class="ex-h3" data-niv="3">¿La IA ve mis cartas?</div>
             <p>No. Solo conoce su propia mano y las cartas visibles para todos; sus deducciones vienen de las bazas jugadas, como las de un jugador humano.</p>
-            <h3>¿La IA se adapta a mi nivel?</h3>
+            <div class="ex-h3" data-niv="3">¿La IA se adapta a mi nivel?</div>
             <p>En torneo, sí: el nivel de los bots depende de tu categoría, calculada a partir de tu tasa de victorias. Fuera del torneo, la IA juega a plena potencia, con alrededor de un 7 % de jugadas voluntariamente imperfectas.</p>
-            <h3>¿Se envían mis hábitos de juego por Internet?</h3>
+            <div class="ex-h3" data-niv="3">¿Se envían mis hábitos de juego por Internet?</div>
             <p>No. El perfil de tus hábitos se queda en tu dispositivo. Solo tus números de manos jugadas y ganadas se envían al servidor, para fijar tu categoría de torneo.</p>
         </div>
 

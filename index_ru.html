@@ -208,6 +208,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.78);
@@ -244,6 +252,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.6rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.6rem;
@@ -299,6 +314,12 @@
             margin: 0 0 0.3rem 0;
             text-shadow: 0 1px 3px rgba(0,0,0,0.8);
         }
+.top-description .ex-h2 {
+            color: #ffffff;
+            font-size: 1.25rem;
+            margin: 0 0 0.3rem 0;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+        }
         .top-description p {
             color: var(--text-muted);
             font-size: 0.92rem;
@@ -346,6 +367,11 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .feature-card h3 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.02rem;
+        }
+.feature-card .ex-h3 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.02rem;
@@ -410,7 +436,17 @@
             font-size: 1.12rem;
             margin: 0 0 0.45rem 0;
         }
+.content-card .ex-h2 {
+            color: var(--primary-gold);
+            font-size: 1.12rem;
+            margin: 0 0 0.45rem 0;
+        }
         .content-card h3 {
+            color: #ffffff;
+            font-size: 0.98rem;
+            margin: 0.7rem 0 0.25rem 0;
+        }
+.content-card .ex-h3 {
             color: #ffffff;
             font-size: 0.98rem;
             margin: 0.7rem 0 0.25rem 0;
@@ -464,6 +500,7 @@
         .video-facade:focus-visible { outline: 3px solid var(--primary-gold); outline-offset: 2px; }
         .teaser-faucheuse { border: 1px solid var(--primary-gold); box-shadow: 0 0 18px rgba(243, 208, 96, 0.25); }
         .teaser-faucheuse h2 { color: var(--primary-gold); }
+.teaser-faucheuse .ex-h2 { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -473,6 +510,7 @@
         /* Section « Télécharger » : une carte par plateforme. */
         .telechargement { width: 100%; max-width: 1170px; box-sizing: border-box; margin: 2rem auto; padding: 0 16px; text-align: center; }
         .telechargement > h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
+.telechargement > .ex-h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
         .telechargement > p { opacity: 0.85; margin-top: 0; }
         .plateformes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 1.2rem 0; }
         @media (max-width: 900px) { .plateformes { grid-template-columns: repeat(2, 1fr); } }
@@ -481,6 +519,7 @@
                       border: 1px solid rgba(212, 175, 55, 0.35); background: rgba(20, 16, 28, 0.85); color: inherit; }
         .plateforme svg { color: var(--primary-gold); }
         .plateforme h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
+.plateforme .ex-h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
         .plateforme p { margin: 0; font-size: 0.92rem; opacity: 0.85; flex-grow: 1; }
         .plateforme .bouton-plateforme { display: inline-block; margin-top: 0.4rem; padding: 0.6rem 1.2rem; border-radius: 30px; font-weight: 700;
                       text-decoration: none; background: var(--primary-gold); color: #14101c; }
@@ -490,11 +529,12 @@
         .plateforme .badge { margin-top: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 30px; border: 1px solid var(--primary-gold);
                       color: var(--primary-gold); font-size: 0.85rem; font-weight: 700; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Играйте в таро бесплатно онлайн — на 3, 4 или 5 игроков</h1>
+        <h1 class="ex-h1" data-niv="1">Готическая карточная игра таро</h1>
         
         <nav class="main-nav">
             <a href="index_ru.html" class="active">Главная</a>
@@ -525,12 +565,12 @@
     <main>
         
         <div class="top-description">
-            <h2>Игра в таро онлайн в браузере, на Linux и на Android</h2>
+            <h2 class="ex-h2" data-niv="2">Особая готическая карточная игра таро</h2>
             <p>Добро пожаловать на официальный сайт Готического Таро 2026 — социальной игры в таро для Android. Играйте онлайн с другими или тренируйтесь в одиночку против ИИ в готическом мире с золотой отделкой по правилам французского таро для 3, 4 и 5 игроков.</p>
             <p>Играйте на Android, прямо в браузере или на Linux: присоединяйтесь к многопользовательским столам в реальном времени или начните одиночную партию, даже если других игроков нет.</p>
             <div class="cta-container"><a class="cta-button" href="jouer/">Играть сейчас</a></div>
         </div>
-        <!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">Рождественский подарок – код NOEL 2026</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Версия для Windows за 7,92 € вместо 9,90 €, вдвое больше жетонов и подарков, год турниров. До 31 декабря 2026.</p><a class="cta-button" href="noel-2026_ru.html">Смотреть предложение</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">Школа таро</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Научиться играть в таро шаг за шагом: анимированный урок, партии с подсказками и объяснение правил. Бесплатно.</p><a class="cta-button" href="ecole-du-tarot_ru.html">Открыть Школу таро</a></div></section><!-- ECOLE-NOEL:FIN -->
+        <!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><div class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">Рождественский подарок – код NOEL 2026</div><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Версия для Windows за 7,92 € вместо 9,90 €, вдвое больше жетонов и подарков, год турниров. До 31 декабря 2026.</p><a class="cta-button" href="noel-2026_ru.html">Смотреть предложение</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h3 class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">Карточная игра таро соло в Школе: учимся играть</h3><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Научиться играть в таро шаг за шагом: анимированный урок, партии с подсказками и объяснение правил. Бесплатно.</p><a class="cta-button" href="ecole-du-tarot_ru.html">Открыть Школу таро</a></div></section><!-- ECOLE-NOEL:FIN -->
 <!-- LIENS-AXES:DEBUT --><nav class="liens-axes" style="text-align:center;line-height:2;margin:1rem 0"><a href="code-promo-jeu-de-tarot_ru.html" style="color:#f1dc8c">Промокод на игру таро</a> &nbsp;·&nbsp; <a href="jeu-de-tarot-multijoueur-sans-pub_ru.html" style="color:#f1dc8c">Многопользовательская игра таро без рекламы</a> &nbsp;·&nbsp; <a href="offre-speciale-noel-jeu-de-tarot_ru.html" style="color:#f1dc8c">Специальное предложение к Рождеству – игра таро</a></nav><!-- LIENS-AXES:FIN -->
         <div class="media-row">
             <div class="media-item">
@@ -544,44 +584,44 @@
         </div>
         <div class="features-grid">
             <div class="feature-card">
-                <h3>Онлайн-игры и соло</h3>
+                <div class="ex-h3" data-niv="3">Онлайн-игры и соло</div>
                 <p>Сражайтесь онлайн с другими любителями таро или тренируйтесь в одиночку против искусственного интеллекта.</p>
             </div>
             <div class="feature-card">
-                <h3>Готическое таро</h3>
+                <div class="ex-h3" data-niv="3">Готическое таро</div>
                 <p>Погрузитесь в потрясающую готическую атмосферу с изысканными золотыми деталями.</p>
             </div>
             <div class="feature-card">
-                <h3>Правила карточной игры</h3>
+                <div class="ex-h3" data-niv="3">Правила карточной игры</div>
                 <p>Изучите правила французского таро, контракты и подсчет очков для 3, 4 и 5 игроков.</p>
             </div>
         </div>
         <section class="telechargement" id="telecharger">
-            <h2>Скачать Tarot Gothique 2026: Android, Web, Linux и Windows</h2>
+            <div class="ex-h2" data-niv="2">Скачать Tarot Gothique 2026: Android, Web, Linux и Windows</div>
             <p>Выберите платформу: та же игра в таро — в одиночку против ИИ или онлайн против других игроков.</p>
             <div class="plateformes">
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M10 22a14 14 0 0 1 28 0z" fill="#3DDC84"/><line x1="15" y1="9" x2="18" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><line x1="33" y1="9" x2="30" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><circle cx="18.5" cy="17" r="1.8" fill="#ffffff"/><circle cx="29.5" cy="17" r="1.8" fill="#ffffff"/><rect x="10" y="24" width="28" height="15" rx="3" fill="#3DDC84"/><rect x="4" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="39.5" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="16" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/><rect x="27.5" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/></svg>
-                    <h3>Android</h3>
+                    <div class="ex-h3" data-niv="3">Android</div>
                     <p>Приложение для смартфонов и планшетов, доступно в Google Play.</p>
                     <a class="bouton-plateforme" href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="8" ry="18"/><line x1="6" y1="24" x2="42" y2="24"/><path d="M9 15h30M9 33h30"/></svg>
-                    <h3>Браузер</h3>
+                    <div class="ex-h3" data-niv="3">Браузер</div>
                     <p>Играйте онлайн сразу, ничего не устанавливая.</p>
                     <a class="bouton-plateforme" href="jouer/">Играть сейчас</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><ellipse cx="24" cy="27" rx="12" ry="16" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="24" cy="30" rx="7.5" ry="11" fill="#ffffff"/><circle cx="24" cy="13" r="8" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="21" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><ellipse cx="27" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><circle cx="21.4" cy="12.5" r="0.9" fill="#1b1b1b"/><circle cx="26.6" cy="12.5" r="0.9" fill="#1b1b1b"/><path d="M20 16.2 24 19.6l4-3.4z" fill="#F9B21B"/><ellipse cx="16" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/><ellipse cx="32" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/></svg>
-                    <h3>Linux</h3>
+                    <div class="ex-h3" data-niv="3">Linux</div>
                     <p>Архив .tar.gz для 64-битных ПК с Linux (Ubuntu, Debian, Fedora…).</p>
                     <a class="bouton-plateforme" href="https://github.com/babylone01/tarot/releases/download/v1.0.17-linux/tarot-gothique-1.0.17-linux-x64.tar.gz" rel="noopener">Скачать для Linux</a>
                     <a class="lien-guide" href="linux_en.html">Инструкция по установке (на английском)</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M4 11.5C9.5 8 15 8 22 11V23.5C15 20.5 9.5 20.5 4 24Z" fill="#F25022"/><path d="M24 11.8C30.5 14.8 37 14.6 44 10.6V23C37 27 30.5 27.2 24 24.3Z" fill="#7FBA00"/><path d="M4 26.5C9.5 23 15 23 22 26V38.5C15 35.5 9.5 35.5 4 39Z" fill="#00A4EF"/><path d="M24 26.8C30.5 29.8 37 29.6 44 25.6V38C37 42 30.5 42.2 24 39.3Z" fill="#FFB900"/></svg>
-                    <h3>Windows</h3>
+                    <div class="ex-h3" data-niv="3">Windows</div>
                     <p>Версия для ПК с Windows 10 и 11.</p>
                     <a class="bouton-plateforme" href="windows.html">Купить – 9,90 €</a>
                 </div>
@@ -589,26 +629,26 @@
         </section>
         <div class="seo-content">
             <section class="content-card">
-                <h2>Как играть в карточную игру готическое таро</h2>
+                <div class="ex-h2" data-niv="2">Как играть в карточную игру готическое таро</div>
                 <p>Готический Таро следует <strong>традиционному французскому таро</strong>: 78 карт, торговля в начале каждой раздачи и взявший контракт, который взятка за взяткой сражается с защитой. Принцип понятен за пару минут, а мастерство приходит с каждой партией: выполнить контракт, забрав нужные карты в нужный момент.</p>
                 <p>Игра сама считает очки и показывает таблицу результатов в конце каждой раздачи — вы думаете о стратегии, а не о подсчётах.</p>
                 <p>Стоимость карт, Bouts и очки, нужные для каждого контракта, подробно описаны на странице <a href="regles_ru.html">правила французского таро</a>.</p>
             </section>
 
             <section class="content-card">
-                <h2>Карточная игра таро на 3, 4 и 5 игроков</h2>
+                <div class="ex-h2" data-niv="2">Карточная игра таро на 3, 4 и 5 игроков</div>
                 <ul>
                     <li><strong>3 игрока:</strong> динамичная партия, где каждый играет сам за себя. Каждый игрок получает 24 карты, ещё 6 уходят в прикуп.</li>
                     <li><strong>4 игрока:</strong> эталонный формат: по 18 карт на игрока, 6 в прикупе и один взявший контракт против трёх защитников.</li>
                     <li><strong>5 игроков:</strong> каждый получает 15 карт, 3 карты уходят в прикуп. Взявший контракт вызывает короля. Игрок, у которого он на руках, становится его тайным партнёром на эту раздачу, а остальные должны вычислить его до того, как вызванный король будет сыгран.</li>
                 </ul>
                 <p>При любом числе игроков взявший контракт должен набрать количество очков, которое зависит от взятых им Bouts (Пети, 21 козыря и Excuse): 56 очков без Bouts, 51 с одним, 41 с двумя и 36 со всеми тремя. Свободные места за столом занимает ИИ, поэтому играть втроём, вчетвером или впятером можно и в одиночку.</p>
-                <h3>Вариант готического таро</h3>
+                <div class="ex-h3" data-niv="3">Вариант готического таро</div>
                 <p>В Готическом Таро действует чёткое правило для вызванного короля: в первой взятке его масть можно заходить только самим королём. Подробно оно описано в правилах игры.</p>
             </section>
 
             <section class="content-card">
-                <h2>Мобильные игры: бесплатное приложение для Android, соло или с другими игроками</h2>
+                <h4 class="ex-h2" data-niv="2">Приложение для Android: карточная игра таро</h4>
                 <p>Тренируйтесь в одиночку против искусственного интеллекта, чтобы освоить правила в своём темпе, а затем садитесь за столы мультиплеера в реальном времени и сражайтесь с другими любителями таро.</p>
                 <p><strong>Игру можно бесплатно скачать и играть</strong>: офлайн-партии против ИИ ничего не стоят, а за онлайн-столами используются фишки, которые зарабатываются в игре. Фишки и элементы оформления (рубашки карт, сукно стола) также доступны как необязательные встроенные покупки. Реклама ненавязчива и никогда не прерывает партию. Приложение и этот сайт доступны на пятнадцати языках.</p>
             
@@ -616,18 +656,18 @@
             </section>
 
             <section class="content-card">
-                <h2>Готическое таро: уникальный мир видеоигры</h2>
+                <div class="ex-h2" data-niv="2">Готическое таро: уникальный мир видеоигры</div>
                 <p>Атмосферные игровые столы, карты с золотой отделкой и декорации собора: Готический Таро 2026 придуман и разработан Cyril Darbost, чтобы предложить таро, верное настоящим правилам дружеских вечеров, с ярким визуальным стилем.</p>
                 <p>Посмотрите игровые столы и интерфейс в <a href="galerie_ru.html">галерее скриншотов игры</a>  или прочитайте историю проекта на странице <a href="apropos_ru.html">о проекте и частые вопросы</a>.</p>
             </section>
 
             <section class="content-card wide teaser-faucheuse">
-                <h2>Сюрприз: Гадание Жнеца</h2>
+                <h5 class="ex-h2" data-niv="2">Карточная игра таро и гадание</h5>
                 <p>Займите <strong>первое место</strong> в онлайн-партии, чтобы увидеть расклад Жнеца. Эта тайна только для победителя: <a href="divination-faucheuse_ru.html">узнать больше, не раскрывая секрета</a>.</p>
             </section>
 
             <section class="content-card wide">
-                <h2>ИИ карточной игры, который запоминает ваш стиль</h2>
+                <h6 class="ex-h2" data-niv="2">Карточная игра таро: ИИ играет безупречно</h6>
                 <p>В Готическом Таро искусственный интеллект занимает свободные места за столом: он торгуется, вызывает короля при игре впятером, разыгрывает карты и считает очки как живой игрок. Запрещённых ходов он никогда не делает.</p>
                 <ul>
                     <li><strong>Память о раздаче:</strong> помнит все вышедшие карты, отмечает, каких мастей нет у каждого игрока, и знает, у кого закончились козыри.</li>
@@ -640,14 +680,14 @@
             </section>
 
             <section class="content-card wide">
-                <h2>Частые вопросы об игре в таро</h2>
-                <h3>Готический Таро бесплатный?</h3>
+                <div class="ex-h2" data-niv="2">Частые вопросы об игре в таро</div>
+                <div class="ex-h3" data-niv="3">Готический Таро бесплатный?</div>
                 <p>Да, игру можно бесплатно скачать и играть. Офлайн-партии против ИИ бесплатны; за онлайн-столами используются фишки, заработанные в игре. Фишки и элементы оформления также доступны как необязательные встроенные покупки. Реклама ненавязчива и никогда не прерывает партию.</p>
-                <h3>Можно ли играть в таро одному против ИИ?</h3>
+                <div class="ex-h3" data-niv="3">Можно ли играть в таро одному против ИИ?</div>
                 <p>Да. В одиночном режиме вы играете против искусственного интеллекта — идеально, чтобы выучить правила или потренироваться между партиями с друзьями.</p>
-                <h3>Сколько игроков нужно для таро?</h3>
+                <div class="ex-h3" data-niv="3">Сколько игроков нужно для таро?</div>
                 <p>В игре есть три классических формата: на 3, 4 или 5 игроков. Впятером взявший контракт вызывает короля, чтобы выбрать тайного партнёра.</p>
-                <h3>На каких устройствах можно играть в эту мобильную игру?</h3>
+                <div class="ex-h3" data-niv="3">На каких устройствах можно играть в эту мобильную игру?</div>
                 <p>В Tarot Gothique 2026 можно играть на <strong>Android</strong> (смартфоны и планшеты, через <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>), прямо <a href="jouer/">в браузере</a> и на <a href="linux_en.html">Linux</a>; версия, созданная специально для Windows, уже доступна. Игра и этот сайт доступны на 15 языках.</p>
             </section>
         </div>

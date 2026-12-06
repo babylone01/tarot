@@ -174,6 +174,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -208,6 +216,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -259,6 +274,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -335,17 +357,19 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>3·4·5인 타로 카드 게임 규칙: 고딕 타로 가이드</h1>
+<h1 class="ex-h1" data-niv="1">3, 4, 5인용 타로 카드 게임 규칙</h1>
 <nav class="main-nav">
 <a class="" href="index_ko.html">홈 / 게임</a>
 <a class="active" href="regles_ko.html">타로 규칙</a>
@@ -373,11 +397,11 @@
 </header>
 <main>
 <div class="rules-card wide">
-<h2>몇 분 만에 배우는 타로 카드 게임</h2>
+<h2 class="ex-h2" data-niv="2">몇 분 만에 배우는 타로 카드 게임</h2>
 <p>이 페이지에는 고딕 타로 한 판을 하는 데 필요한 모든 것이 담겨 있습니다: 인원수별 카드 장수, 고딕 변형 고유의 규칙, 각 카드의 가치, Bouts에 따라 필요한 점수. 안드로이드 모바일 앱으로 첫 게임을 할 때 곁에 두고 보세요.</p>
 </div>
 <div class="rules-card">
-<h2>1. 인원수별 차이 (3인, 4인, 5인)</h2>
+<div class="ex-h2" data-niv="2">1. 인원수별 차이 (3인, 4인, 5인)</div>
 <ul>
 <li><strong>3인:</strong> 플레이어당 24장, 독에 6장. 각자 나머지 두 명을 상대로 자신을 위해 플레이합니다.</li>
 <li><strong>4인:</strong> 플레이어당 18장 분배, 독에 6장. 수비 측을 상대로 한 고전적인 단독 플레이.</li>
@@ -386,7 +410,7 @@
             <figure class="section-photo"><picture><source srcset="jeux-de-cartes.webp" type="image/webp"><img src="jeux-de-cartes.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="카드 게임: 5인 타로의 킹 호출, 테이블 가운데의 킹 네 장"></picture><figcaption>카드 게임: 5인 타로의 킹 호출, 테이블 가운데의 킹 네 장</figcaption></figure>
 </div>
 <div class="rules-card">
-<h2>2. 고딕 변형 고유 규칙</h2>
+<h3 class="ex-h2" data-niv="2">타로 카드 게임의 고딕 변형</h3>
 <ul>
 <li><strong>지명된 무늬 규칙:</strong> 지명된 킹의 무늬는 첫 트릭에서 낼 수 없습니다. <em>단, 리드하는 플레이어가 그 킹을 가지고 있고 바로 그 킹을 내는 경우는 예외입니다</em>.</li>
 <li><strong>마지막 트릭의 Excuse:</strong> Excuse가 마지막 트릭에 나오면 그 트릭을 이긴 쪽에 돌아갑니다. 예외: 슬램(chelem) 중에는 슬램을 하는 쪽이 마지막 트릭에 낸 Excuse가 그 트릭을 이깁니다.</li>
@@ -394,7 +418,7 @@
 </ul>
 </div>
 <div class="rules-card">
-<h2>3. 타로 카드의 점수 (트릭 계산)</h2>
+<div class="ex-h2" data-niv="2">3. 타로 카드의 점수 (트릭 계산)</div>
 <p>판이 끝나면 카드를 두 장씩 짝지어 계산합니다 (높은 카드 1장 + 낮은 카드 1장):</p>
 <table class="rules-table">
 <tr><th>카드 종류</th><th>점수</th></tr>
@@ -407,7 +431,7 @@
 </table>
 </div>
 <div class="rules-card">
-<h2>4. 계약과 필요한 Bouts</h2>
+<div class="ex-h2" data-niv="2">4. 계약과 필요한 Bouts</div>
 <p>테이커는 얻은 Bouts(1, 21, Excuse)에 따라 정해진 점수 기준에 도달해야 합니다:</p>
 <ul>
 <li><strong>Bouts 3개:</strong> 최소 36점 필요.</li>
@@ -417,7 +441,7 @@
 </ul>
 </div>
 <div class="rules-card wide">
-<h2>5. 계약: Petite, Garde, Garde sans, Garde contre</h2>
+<h4 class="ex-h2" data-niv="2">고딕 타로 카드 게임의 계약</h4>
 <p>경매 중 각 플레이어는 패스하거나 앞선 것보다 높은 계약을 선언합니다. 계약이 높을수록 그 판의 가치(또는 비용)가 커집니다:</p>
 <table class="rules-table">
 <tr><th>계약</th><th>독</th><th>배수</th></tr>
@@ -428,7 +452,7 @@
 </table>
 </div>
 <div class="rules-card wide">
-<h2>6. 한 판의 진행</h2>
+<div class="ex-h2" data-niv="2">6. 한 판의 진행</div>
 <ol>
 <li><strong>분배:</strong> 카드를 나누고 몇 장을 따로 두어 독을 만듭니다.</li>
 <li><strong>경매:</strong> 각 플레이어가 가져갈지 말합니다. 가장 높은 선언을 한 사람이 테이커가 됩니다.</li>
@@ -439,7 +463,7 @@
             <figure class="section-photo"><picture><source srcset="divertissement.webp" type="image/webp"><img src="divertissement.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="5인 타로 게임의 카드 배분"></picture><figcaption>5인 타로 게임의 카드 배분</figcaption></figure>
 </div>
 <div class="rules-card wide">
-<h2>7. 타로 점수 계산 방법</h2>
+<h5 class="ex-h2" data-niv="2">타로 카드 게임 점수 계산</h5>
 <p>판이 끝나면 버린 카드를 포함해 테이커(5인일 때는 파트너 포함)의 트릭 점수를 합산합니다. 이 합계를 얻은 Bouts 수로 정해진 목표와 비교합니다: 그 차이를 마진이라고 합니다.</p>
             <figure class="section-photo portrait"><picture><source srcset="applications.webp" type="image/webp"><img src="applications.jpg" width="720" height="1600" loading="lazy" decoding="async" alt="타로 앱 Tarot Gothique 2026의 라운드 전체 점수표"></picture><figcaption>타로 앱 Tarot Gothique 2026의 라운드 전체 점수표</figcaption></figure>
 <ul>
@@ -451,14 +475,14 @@
 <p>고딕 타로에서는 앱이 이 계산을 대신하고 매 판이 끝날 때 점수표에 보여 줍니다.</p>
 </div>
 <div class="rules-card wide">
-<h2>8. Petit au bout, 푸아녜(poignée)와 보너스</h2>
+<div class="ex-h2" data-niv="2">8. Petit au bout, 푸아녜(poignée)와 보너스</div>
 <ul>
 <li><strong>Petit au bout:</strong> 마지막 트릭을 Petit(트럼프 1)로 이긴 쪽은 계약 배수를 곱한 10점 보너스를 받습니다. 그 쪽이 판에서 지더라도 적용됩니다.</li>
 <li><strong>푸아녜(poignée):</strong> 트럼프를 많이 가진 플레이어는 첫 카드를 내기 전에 그것을 보여 줄 수 있습니다. 고딕 타로에서 보너스는 싱글 푸아녜 20점, 더블 30점, 트리플 40점입니다. 계약 배수를 곱하지 않으며, 상대편이 보여 줬더라도 판을 이긴 쪽에 돌아갑니다. 손패가 조건을 충족하면 앱에 “푸아녜 선언” 버튼이 나타납니다.</li>
 </ul>
 </div>
 <div class="rules-card wide">
-<h2>9. 상금표</h2>
+<div class="ex-h2" data-niv="2">9. 상금표</div>
 <p>아래 표는 각 베팅액별 상금을 보여 줍니다.</p>
 <table class="rules-table">
 <tr><th>베팅</th><th>상금</th></tr>
@@ -469,14 +493,14 @@
 </table>
 </div>
 <div class="rules-card wide">
-<h2>타로 규칙에 관한 자주 묻는 질문</h2>
-<h3>타로에서 각 플레이어는 몇 장을 받나요?</h3>
+<h6 class="ex-h2" data-niv="2">타로 카드 게임 규칙 Q&amp;A</h6>
+<div class="ex-h3" data-niv="3">타로에서 각 플레이어는 몇 장을 받나요?</div>
 <p>3인이면 각자 24장, 독은 6장입니다. 4인이면 각자 18장, 독은 6장입니다. 5인이면 각자 15장, 독은 3장입니다.</p>
-<h3>타로 점수는 어떻게 계산하나요?</h3>
+<div class="ex-h3" data-niv="3">타로 점수는 어떻게 계산하나요?</div>
 <p>테이커의 트릭 점수를 합산해 Bouts로 정해진 목표(56, 51, 41 또는 36점)와 비교합니다. 그다음 판의 가치는 25점에 마진을 더한 뒤 계약 배수를 곱한 값입니다: Petite는 1, Garde는 2, Garde sans는 4, Garde contre는 6.</p>
-<h3>Petit au bout란 무엇인가요?</h3>
+<div class="ex-h3" data-niv="3">Petit au bout란 무엇인가요?</div>
 <p>트럼프 1인 Petit로 마지막 트릭을 이기는 것을 말합니다. 이를 해낸 쪽은 판에서 지더라도 계약 배수를 곱한 10점 보너스를 받습니다.</p>
-<h3>5인 타로는 어떻게 하나요?</h3>
+<div class="ex-h3" data-niv="3">5인 타로는 어떻게 하나요?</div>
 <p>5인이면 각자 15장을 받고 독은 3장입니다. 테이커가 킹을 지명하면 그 킹을 가진 플레이어가 비밀 파트너가 됩니다. 테이커는 판 가치의 두 배를, 파트너는 한 배를 얻거나 잃습니다.</p>
 <p>연습하고 싶나요? <a href="ia-tarot_ko.html">게임의 AI</a>와 혼자 겨루거나 우승자만을 위한 <a href="divination-faucheuse_ko.html">사신의 점술</a>을 알아보세요.</p>
 </div>

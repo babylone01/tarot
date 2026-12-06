@@ -162,6 +162,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -196,6 +204,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -244,6 +259,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -314,6 +336,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -322,11 +345,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Sobre o jogo de tarô gótico</h1>
+        <h1 class="ex-h1" data-niv="1">Sobre o jogo de tarô gótico</h1>
         
         <nav class="main-nav">
             <a href="index_pt.html" class="">Início</a>
@@ -357,7 +381,7 @@
     <main>
 
         <div class="info-card">
-            <h2>O Projeto Tarot Gótico 2026</h2>
+            <h2 class="ex-h2" data-niv="2">O projeto de jogo de tarô Tarot Gothique 2026</h2>
             <p>Criado, desenvolvido e publicado por <strong>Cyril Darbost</strong>, o <strong>Tarot Gótico 2026</strong> nasceu da vontade de oferecer um jogo de cartas tradicional com uma identidade visual forte, sombria e caprichada, garantindo um desempenho técnico impecável em smartphones e tablets.</p>
             <figure class="section-photo"><picture><source srcset="jeux-video.webp" type="image/webp"><img src="jeux-video.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Videogame de tarô gótico: a Morte corta uma carta com a foice"></picture><figcaption>Videogame de tarô gótico: a Morte corta uma carta com a foice</figcaption></figure>
             <p>O projeto reúne IA solo fluida, sistema multiplayer em tempo real e experiência imersiva.</p>
@@ -365,28 +389,28 @@
         </div>
 
         <div class="info-card">
-            <h2>Criador e editor</h2>
+            <h3 class="ex-h2" data-niv="2">O criador do jogo de tarô</h3>
             <p>O Tarot Gótico 2026 é inteiramente criado, desenvolvido e publicado por Cyril Darbost. Para dúvidas, sugestões ou relatos de bugs: <a href="mailto:babylone.ch@gmail.com">babylone.ch@gmail.com</a> ou <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>.</p>
         </div>
 
         <div class="info-card">
-            <h2>Um aplicativo de jogos para celular feito para a estabilidade</h2>
+            <h4 class="ex-h2" data-niv="2">Um jogo de tarô móvel feito para a estabilidade</h4>
             <p>O Tarot Gótico 2026 é desenvolvido com Flutter e usa o Supabase para contas, pontuações e mesas multijogador em tempo real. O aplicativo funciona em smartphones e tablets Android, oferece quinze idiomas e está disponível no Google Play.</p>
         </div>
 
 
         <div class="info-card">
-            <h2>Perguntas Frequentes (FAQ)</h2>
-            <h3>O aplicativo é gratuito?</h3>
+            <h5 class="ex-h2" data-niv="2">Perguntas frequentes do jogo de tarô gótico</h5>
+            <div class="ex-h3" data-niv="3">O aplicativo é gratuito?</div>
             <p>Sim, é grátis para baixar e jogar. As mesas online usam fichas que se ganham jogando; fichas e itens de personalização também são oferecidos como compras no app opcionais.</p>
-            <h3>Em quais aparelhos posso jogar?</h3>
+            <div class="ex-h3" data-niv="3">Em quais aparelhos posso jogar?</div>
             <p>Tarot Gothique 2026 roda no <strong>Android</strong> (smartphones e tablets, pelo <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>), direto <a href="jouer/">no navegador</a> e no <a href="linux_en.html">Linux</a>; a versão para PC Windows já está disponível (9,90 €). O jogo e este site estão disponíveis em 15 idiomas.</p>
-            <h3>Como contatar o desenvolvedor?</h3>
+            <div class="ex-h3" data-niv="3">Como contatar o desenvolvedor?</div>
             <p>Escreva para Cyril Darbost: <a href="mailto:babylone.ch@gmail.com">babylone.ch@gmail.com</a> ou <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>. Você também pode conversar com outros jogadores no servidor Discord da comunidade.</p>
         </div>
 
         <div class="info-card">
-            <h2>Agradecimentos e créditos musicais</h2>
+            <h6 class="ex-h2" data-niv="2">As músicas do jogo de tarô</h6>
             <p>As músicas do aplicativo são compostas por Alex-Productions:</p>
             <ul>
                 <li><strong>«Slice»</strong> – música de abertura. Fonte: <a href="https://onsound.eu" target="_blank" rel="noopener">onsound.eu</a>.</li>

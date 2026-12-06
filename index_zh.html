@@ -208,6 +208,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.78);
@@ -244,6 +252,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.6rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.6rem;
@@ -299,6 +314,12 @@
             margin: 0 0 0.3rem 0;
             text-shadow: 0 1px 3px rgba(0,0,0,0.8);
         }
+.top-description .ex-h2 {
+            color: #ffffff;
+            font-size: 1.25rem;
+            margin: 0 0 0.3rem 0;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+        }
         .top-description p {
             color: var(--text-muted);
             font-size: 0.92rem;
@@ -346,6 +367,11 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .feature-card h3 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.02rem;
+        }
+.feature-card .ex-h3 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.02rem;
@@ -410,7 +436,17 @@
             font-size: 1.12rem;
             margin: 0 0 0.45rem 0;
         }
+.content-card .ex-h2 {
+            color: var(--primary-gold);
+            font-size: 1.12rem;
+            margin: 0 0 0.45rem 0;
+        }
         .content-card h3 {
+            color: #ffffff;
+            font-size: 0.98rem;
+            margin: 0.7rem 0 0.25rem 0;
+        }
+.content-card .ex-h3 {
             color: #ffffff;
             font-size: 0.98rem;
             margin: 0.7rem 0 0.25rem 0;
@@ -464,6 +500,7 @@
         .video-facade:focus-visible { outline: 3px solid var(--primary-gold); outline-offset: 2px; }
         .teaser-faucheuse { border: 1px solid var(--primary-gold); box-shadow: 0 0 18px rgba(243, 208, 96, 0.25); }
         .teaser-faucheuse h2 { color: var(--primary-gold); }
+.teaser-faucheuse .ex-h2 { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -473,6 +510,7 @@
         /* Section « Télécharger » : une carte par plateforme. */
         .telechargement { width: 100%; max-width: 1170px; box-sizing: border-box; margin: 2rem auto; padding: 0 16px; text-align: center; }
         .telechargement > h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
+.telechargement > .ex-h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
         .telechargement > p { opacity: 0.85; margin-top: 0; }
         .plateformes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 1.2rem 0; }
         @media (max-width: 900px) { .plateformes { grid-template-columns: repeat(2, 1fr); } }
@@ -481,6 +519,7 @@
                       border: 1px solid rgba(212, 175, 55, 0.35); background: rgba(20, 16, 28, 0.85); color: inherit; }
         .plateforme svg { color: var(--primary-gold); }
         .plateforme h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
+.plateforme .ex-h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
         .plateforme p { margin: 0; font-size: 0.92rem; opacity: 0.85; flex-grow: 1; }
         .plateforme .bouton-plateforme { display: inline-block; margin-top: 0.4rem; padding: 0.6rem 1.2rem; border-radius: 30px; font-weight: 700;
                       text-decoration: none; background: var(--primary-gold); color: #14101c; }
@@ -490,11 +529,12 @@
         .plateforme .badge { margin-top: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 30px; border: 1px solid var(--primary-gold);
                       color: var(--primary-gold); font-size: 0.85rem; font-weight: 700; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>免费在线玩塔罗，3、4 或 5 人对局</h1>
+        <h1 class="ex-h1" data-niv="1">哥特塔罗纸牌游戏</h1>
         
         <nav class="main-nav">
             <a href="index_zh.html" class="active">首页</a>
@@ -525,12 +565,12 @@
     <main>
         
         <div class="top-description">
-            <h2>在浏览器、Linux 和安卓上畅玩的在线塔罗游戏</h2>
+            <h2 class="ex-h2" data-niv="2">特别的哥特风塔罗纸牌游戏</h2>
             <p>欢迎来到哥特塔罗2026官方网站，这是一款面向Android的社交塔罗牌游戏。您可以在线与其他玩家对战，或与AI单人练习，在镶金的哥特世界中按照3人、4人、5人局法式塔罗规则畅玩。</p>
             <p>可在 Android 上、直接在浏览器中或在 Linux 上游玩：加入实时多人牌桌，或在没有其他玩家时开始单人对局。</p>
             <div class="cta-container"><a class="cta-button" href="jouer/">立即开玩</a></div>
         </div>
-        <!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">圣诞礼物 – 优惠码 NOEL 2026</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Windows版由9.90 €降至7.92 €，代币与礼包翻倍，锦标赛通行证1年。截止2026年12月31日。</p><a class="cta-button" href="noel-2026_zh.html">查看圣诞优惠</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">塔罗学校</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">一步步学会玩塔罗牌：动画课程、引导对局与规则讲解。免费。</p><a class="cta-button" href="ecole-du-tarot_zh.html">了解塔罗学校</a></div></section><!-- ECOLE-NOEL:FIN -->
+        <!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><div class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">圣诞礼物 – 优惠码 NOEL 2026</div><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Windows版由9.90 €降至7.92 €，代币与礼包翻倍，锦标赛通行证1年。截止2026年12月31日。</p><a class="cta-button" href="noel-2026_zh.html">查看圣诞优惠</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h3 class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">在学校单人学习塔罗纸牌游戏</h3><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">一步步学会玩塔罗牌：动画课程、引导对局与规则讲解。免费。</p><a class="cta-button" href="ecole-du-tarot_zh.html">了解塔罗学校</a></div></section><!-- ECOLE-NOEL:FIN -->
 <!-- LIENS-AXES:DEBUT --><nav class="liens-axes" style="text-align:center;line-height:2;margin:1rem 0"><a href="code-promo-jeu-de-tarot_zh.html" style="color:#f1dc8c">塔罗游戏优惠码</a> &nbsp;·&nbsp; <a href="jeu-de-tarot-multijoueur-sans-pub_zh.html" style="color:#f1dc8c">无广告多人塔罗游戏</a> &nbsp;·&nbsp; <a href="offre-speciale-noel-jeu-de-tarot_zh.html" style="color:#f1dc8c">圣诞特别优惠塔罗游戏</a></nav><!-- LIENS-AXES:FIN -->
         <div class="media-row">
             <div class="media-item">
@@ -544,44 +584,44 @@
         </div>
         <div class="features-grid">
             <div class="feature-card">
-                <h3>在线游戏与单人模式</h3>
+                <div class="ex-h3" data-niv="3">在线游戏与单人模式</div>
                 <p>在线与其他塔罗牌爱好者对战，或与人工智能单人练习。</p>
             </div>
             <div class="feature-card">
-                <h3>哥特塔罗</h3>
+                <div class="ex-h3" data-niv="3">哥特塔罗</div>
                 <p>沉浸在精美金色细节的震撼暗黑哥特美学中。</p>
             </div>
             <div class="feature-card">
-                <h3>纸牌游戏规则</h3>
+                <div class="ex-h3" data-niv="3">纸牌游戏规则</div>
                 <p>掌握3人、4人和5人局的法国塔罗完整规则、契约策略与计分方式。</p>
             </div>
         </div>
         <section class="telechargement" id="telecharger">
-            <h2>下载 Tarot Gothique 2026：Android、Web、Linux 和 Windows</h2>
+            <div class="ex-h2" data-niv="2">下载 Tarot Gothique 2026：Android、Web、Linux 和 Windows</div>
             <p>选择你的平台：同一款塔罗纸牌游戏，可单人对战AI，也可在线与其他玩家对战。</p>
             <div class="plateformes">
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M10 22a14 14 0 0 1 28 0z" fill="#3DDC84"/><line x1="15" y1="9" x2="18" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><line x1="33" y1="9" x2="30" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><circle cx="18.5" cy="17" r="1.8" fill="#ffffff"/><circle cx="29.5" cy="17" r="1.8" fill="#ffffff"/><rect x="10" y="24" width="28" height="15" rx="3" fill="#3DDC84"/><rect x="4" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="39.5" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="16" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/><rect x="27.5" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/></svg>
-                    <h3>Android</h3>
+                    <div class="ex-h3" data-niv="3">Android</div>
                     <p>适用于手机和平板的应用，已在 Google Play 上架。</p>
                     <a class="bouton-plateforme" href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="8" ry="18"/><line x1="6" y1="24" x2="42" y2="24"/><path d="M9 15h30M9 33h30"/></svg>
-                    <h3>浏览器</h3>
+                    <div class="ex-h3" data-niv="3">浏览器</div>
                     <p>无需安装，立即在线开玩。</p>
                     <a class="bouton-plateforme" href="jouer/">立即开玩</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><ellipse cx="24" cy="27" rx="12" ry="16" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="24" cy="30" rx="7.5" ry="11" fill="#ffffff"/><circle cx="24" cy="13" r="8" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="21" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><ellipse cx="27" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><circle cx="21.4" cy="12.5" r="0.9" fill="#1b1b1b"/><circle cx="26.6" cy="12.5" r="0.9" fill="#1b1b1b"/><path d="M20 16.2 24 19.6l4-3.4z" fill="#F9B21B"/><ellipse cx="16" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/><ellipse cx="32" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/></svg>
-                    <h3>Linux</h3>
+                    <div class="ex-h3" data-niv="3">Linux</div>
                     <p>适用于64位 Linux 电脑的 .tar.gz 压缩包（Ubuntu、Debian、Fedora 等）。</p>
                     <a class="bouton-plateforme" href="https://github.com/babylone01/tarot/releases/download/v1.0.17-linux/tarot-gothique-1.0.17-linux-x64.tar.gz" rel="noopener">下载 Linux 版</a>
                     <a class="lien-guide" href="linux_en.html">安装指南（英文）</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M4 11.5C9.5 8 15 8 22 11V23.5C15 20.5 9.5 20.5 4 24Z" fill="#F25022"/><path d="M24 11.8C30.5 14.8 37 14.6 44 10.6V23C37 27 30.5 27.2 24 24.3Z" fill="#7FBA00"/><path d="M4 26.5C9.5 23 15 23 22 26V38.5C15 35.5 9.5 35.5 4 39Z" fill="#00A4EF"/><path d="M24 26.8C30.5 29.8 37 29.6 44 25.6V38C37 42 30.5 42.2 24 39.3Z" fill="#FFB900"/></svg>
-                    <h3>Windows</h3>
+                    <div class="ex-h3" data-niv="3">Windows</div>
                     <p>适用于 Windows 10 和 11 的电脑版。</p>
                     <a class="bouton-plateforme" href="windows.html">购买 – 9,90 €</a>
                 </div>
@@ -589,26 +629,26 @@
         </section>
         <div class="seo-content">
             <section class="content-card">
-                <h2>如何玩哥特塔罗纸牌游戏</h2>
+                <div class="ex-h2" data-niv="2">如何玩哥特塔罗纸牌游戏</div>
                 <p>哥特塔罗沿用<strong>传统法式塔罗牌</strong>玩法：一副78张牌，每局先叫牌，再由庄家一墩接一墩地与防守方对抗。规则几分钟就能上手，越玩越能体会其中的策略：在恰当的时机赢下恰当的牌，完成契约。</p>
                 <p>游戏会自动计分，并在每局结束时显示计分表，让您专注于策略，而不是算分。</p>
                 <p>牌面分值、Bout以及各契约所需分数，请参阅<a href="regles_zh.html">法式塔罗牌完整规则</a>页面。</p>
             </section>
 
             <section class="content-card">
-                <h2>3、4、5人塔罗纸牌游戏</h2>
+                <div class="ex-h2" data-niv="2">3、4、5人塔罗纸牌游戏</div>
                 <ul>
                     <li><strong>3人局：</strong> 节奏紧凑，人人各自为战。每名玩家拿到24张牌，另有6张作为底牌。</li>
                     <li><strong>4人局：</strong> 经典玩法：每人18张牌，底牌6张，一名庄家对抗三名防守者。</li>
                     <li><strong>5人局：</strong> 每人15张牌，3张作为底牌。庄家叫一张国王。持有这张国王的玩家成为他本局的秘密搭档，其他玩家需要在被叫国王打出之前识破他。</li>
                 </ul>
                 <p>无论几人对局，庄家都必须根据赢得的Bout（小牌、21点主牌和愚者）数量达到相应分数：没有Bout需56分，1个需51分，2个需41分，3个需36分。牌桌上的空位由AI补齐，所以即使只有你一个人，也能进行3人、4人或5人对局。</p>
-                <h3>哥特塔罗的变体规则</h3>
+                <div class="ex-h3" data-niv="3">哥特塔罗的变体规则</div>
                 <p>哥特塔罗对被叫国王有一条明确规则：第一墩中，该花色只能由国王本身领出。详细说明请见游戏规则。</p>
             </section>
 
             <section class="content-card">
-                <h2>手机游戏：免费安卓应用，单人或多人</h2>
+                <h4 class="ex-h2" data-niv="2">安卓应用：塔罗纸牌游戏</h4>
                 <p>先在单人模式中与人工智能对战，按自己的节奏学习规则，再加入实时多人牌桌，与其他塔罗牌爱好者一较高下。</p>
                 <p><strong>游戏可免费下载、免费游玩</strong>：与AI的离线对局不花一分钱，在线牌桌使用在游戏中赢得的筹码。筹码和个性化物品（牌背、桌布）也以可选的应用内购买形式提供。广告低调，绝不会打断进行中的牌局。应用和本网站提供15种语言。</p>
             
@@ -616,18 +656,18 @@
             </section>
 
             <section class="content-card">
-                <h2>哥特塔罗：独特的电子游戏世界</h2>
+                <div class="ex-h2" data-niv="2">哥特塔罗：独特的电子游戏世界</div>
                 <p>沉浸式牌桌、镶金边的卡牌和大教堂场景：哥特塔罗2026由Cyril Darbost设计开发，旨在提供忠于朋友聚会真实规则的塔罗牌游戏，并拥有鲜明的视觉风格。</p>
                 <p>在<a href="galerie_zh.html">游戏截图图库</a>中欣赏牌桌与界面，或在<a href="apropos_zh.html">关于与常见问题</a>页面了解项目故事。</p>
             </section>
 
             <section class="content-card wide teaser-faucheuse">
-                <h2>惊喜：死神占卜</h2>
+                <h5 class="ex-h2" data-niv="2">可以占卜的塔罗纸牌游戏</h5>
                 <p>在在线对局中拿下<strong>第一名</strong>，即可揭晓死神的占卜。这个秘密只属于赢家：<a href="divination-faucheuse_zh.html">了解更多，但不剧透</a>。</p>
             </section>
 
             <section class="content-card wide">
-                <h2>记住你打法的纸牌游戏AI</h2>
+                <h6 class="ex-h2" data-niv="2">塔罗纸牌游戏的AI完美出牌</h6>
                 <p>在哥特塔罗中，人工智能会补齐牌桌上的空位：它会叫牌、在5人局中叫王、出牌，并像真人玩家一样计分。它从不出违规的牌。</p>
                 <ul>
                     <li><strong>记住整局牌：</strong> 记住所有已出的牌，记录每位玩家缺少的花色，并知道谁已经没有主牌。</li>
@@ -640,14 +680,14 @@
             </section>
 
             <section class="content-card wide">
-                <h2>塔罗牌游戏常见问题</h2>
-                <h3>哥特塔罗免费吗？</h3>
+                <div class="ex-h2" data-niv="2">塔罗牌游戏常见问题</div>
+                <div class="ex-h3" data-niv="3">哥特塔罗免费吗？</div>
                 <p>是的，可免费下载、免费游玩。与AI的离线对局免费，在线牌桌使用在游戏中赢得的筹码。筹码和个性化物品也以可选的应用内购买形式提供。广告低调，绝不会打断进行中的牌局。</p>
-                <h3>可以一个人与AI对战玩塔罗牌吗？</h3>
+                <div class="ex-h3" data-niv="3">可以一个人与AI对战玩塔罗牌吗？</div>
                 <p>可以。单人模式让您与人工智能对战，非常适合学习规则，或在与朋友对局之间练习。</p>
-                <h3>塔罗牌需要几个人玩？</h3>
+                <div class="ex-h3" data-niv="3">塔罗牌需要几个人玩？</div>
                 <p>游戏提供3人、4人和5人三种经典玩法。5人局中，庄家叫一张国王来选出秘密搭档。</p>
-                <h3>这款手机游戏可以在哪些设备上玩？</h3>
+                <div class="ex-h3" data-niv="3">这款手机游戏可以在哪些设备上玩？</div>
                 <p>Tarot Gothique 2026 可在 <strong>Android</strong>（手机和平板，通过 <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>）、直接<a href="jouer/">在网页浏览器中</a>以及 <a href="linux_en.html">Linux</a> 上游玩；专为 Windows 打造的版本现已发售。游戏和本网站支持15种语言。</p>
             </section>
         </div>

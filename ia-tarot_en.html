@@ -176,6 +176,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -210,6 +218,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -258,6 +273,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -328,6 +350,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -346,11 +369,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>The gothic tarot card game AI: an opponent that remembers how you play</h1>
+        <h1 class="ex-h1" data-niv="1">The gothic tarot card game AI</h1>
         
         <nav class="main-nav">
             <a href="index_en.html" class="">Home / Game</a>
@@ -387,7 +411,7 @@
         </div>
 
         <div class="info-card">
-            <h2>What makes this card game AI strong</h2>
+            <h2 class="ex-h2" data-niv="2">The strength of the tarot card game AI</h2>
             <ul>
                 <li><strong>Zero illegal moves:</strong> every card it plays follows the rules of tarot.</li>
                 <li><strong>Thoughtful bidding:</strong> it assesses its hand like a seasoned player before taking.</li>
@@ -402,18 +426,18 @@
         </div>
 
         <div class="info-card">
-            <h2>A player that always follows the rules</h2>
+            <div class="ex-h2" data-niv="2">A player that always follows the rules</div>
             <p>Before each move, the AI only considers the cards the rules allow: <strong>follow the suit led</strong>, <strong>trump</strong> when it cannot, <strong>overtrump</strong> when required. It never plays an illegal card, so a game against it plays out exactly as it would around a real table.</p>
         </div>
 
         <div class="info-card">
-            <h2>Thoughtful bidding</h2>
+            <h3 class="ex-h2" data-niv="2">Thoughtful tarot card game bidding</h3>
             <p>To decide whether to take, the AI examines its hand like an experienced player: its <strong>Bouts</strong>, the <strong>length and strength of its trumps</strong>, its <strong>kings and queens</strong>, its <strong>long suits</strong>, its <strong>voids and singletons</strong>. From this it chooses the right contract, from the Petite to the Garde contre, or it passes.</p>
             <p>It is also wary of a <strong>poorly protected Petit</strong>: with too few trumps to defend it, it may be captured, and the AI takes this into account before committing.</p>
         </div>
 
         <div class="info-card">
-            <h2>King calling and discarding like an experienced player</h2>
+            <div class="ex-h2" data-niv="2">King calling and discarding like an experienced player</div>
             <p>In 5-player games, the AI taker <strong>calls the king of its longest suit</strong> that it does not hold: it builds on its strength and forces the others to trump that suit. It only calls itself as a last resort. For the discard, it proceeds as follows:</p>
             <ul>
                 <li><strong>Voids prepared in advance:</strong> it first discards its shortest suits to create voids.</li>
@@ -424,7 +448,7 @@
         </div>
 
         <div class="info-card">
-            <h2>A complete memory of the deal</h2>
+            <h4 class="ex-h2" data-niv="2">A tarot card game AI with full memory</h4>
             <p>During each deal, the AI keeps track of what a very good player keeps in mind. Everything is reset for the next deal.</p>
             <ul>
                 <li><strong>Cards played:</strong> every card played since the first trick. It therefore knows which cards of each suit are still hidden, and recognises a <strong>master card</strong>.</li>
@@ -437,7 +461,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Probabilities on every trick</h2>
+            <div class="ex-h2" data-niv="2">Probabilities on every trick</div>
             <p>Thanks to its memory, the AI calculates before playing:</p>
             <ul>
                 <li><strong>The risk of being trumped:</strong> a player who has run out of the suit but still holds trumps will trump; otherwise, the AI estimates the probability that they hold none of the hidden cards, taking into account their tendency to trump.</li>
@@ -447,7 +471,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Mastery of the Petit</h2>
+            <div class="ex-h2" data-niv="2">Mastery of the Petit</div>
             <ul>
                 <li><strong>With a hand rich in trumps:</strong> it keeps the Petit for the <strong>last trick</strong>, provided its calculation gives it good chances: it compares its trumps with those still hidden in the opponents&#x27; hands.</li>
                 <li><strong>With few trumps, or when the risk grows:</strong> it <strong>saves the Petit</strong> as soon as possible, slipping it into a safe trick.</li>
@@ -456,7 +480,7 @@
         </div>
 
         <div class="info-card">
-            <h2>An AI that learns your habits</h2>
+            <h5 class="ex-h2" data-niv="2">A tarot card game AI that learns your habits</h5>
             <p>From one deal to the next, the AI observes how each player plays and builds a profile, sorted by the role they held: taker, defence or partner.</p>
             <p>It complements this tracking with an <strong>overall profile</strong> of each player: how often they take, favourite contract, aggressiveness, tendency to trump, success rate.</p>
             <p>A habit only counts once it has been <strong>observed often enough</strong>, and <strong>recent occasions weigh more</strong>: a player who changes style is quickly reassessed, and a single game is never enough to label them.</p>
@@ -478,13 +502,13 @@
         </div>
 
         <div class="info-card">
-            <h2>A 7% human factor on neutral cards</h2>
+            <div class="ex-h2" data-niv="2">A 7% human factor on neutral cards</div>
             <p>An AI that always plays the perfect move is predictable and not much fun to face. In <strong>about 7% of its decisions</strong>, the Gothic Tarot AI therefore plays a different low card from the best one, as a human player would.</p>
             <p>This human factor only applies to <strong>neutral cards</strong>: <strong>never</strong> a card worth points, a trump, the Petit or the Excuse, and never a move that would change who wins the trick. The AI varies its play without ever giving points away to its opponents.</p>
         </div>
 
         <div class="info-card">
-            <h2>A level adapted to tournaments</h2>
+            <div class="ex-h2" data-niv="2">A level adapted to tournaments</div>
             <p>Outside tournaments, the AI plays at full strength, with only its 7% human factor. In the <strong>weekend tournament</strong>, the bots&#x27; level depends on the player&#x27;s category, assigned by the server according to their <strong>win rate</strong>.</p>
             <div class="table-defile"><table>
                 <tr><th scope="col">Category</th><th scope="col">Assignment</th><th scope="col">Random moves played by the table&#x27;s bots</th></tr>
@@ -496,14 +520,14 @@
         </div>
 
         <div class="info-card">
-            <h2>Frequently asked questions about the AI</h2>
-            <h3>Can I play tarot alone against the computer?</h3>
+            <h6 class="ex-h2" data-niv="2">The tarot card game AI: your questions</h6>
+            <div class="ex-h3" data-niv="3">Can I play tarot alone against the computer?</div>
             <p>Yes. Empty seats are filled by the AI: you can play a full game of tarot with 3, 4 or 5 players on your own, on an Android smartphone or tablet.</p>
-            <h3>Can the AI see my cards?</h3>
+            <div class="ex-h3" data-niv="3">Can the AI see my cards?</div>
             <p>No. It only knows its own hand and the cards everyone can see; its deductions come from the tricks played, just like a human player&#x27;s.</p>
-            <h3>Does the AI adapt to my level?</h3>
+            <div class="ex-h3" data-niv="3">Does the AI adapt to my level?</div>
             <p>In tournaments, yes: the bots&#x27; level depends on your category, calculated from your win rate. Outside tournaments, the AI plays at full strength, with about 7% deliberately imperfect moves.</p>
-            <h3>Are my playing habits sent over the Internet?</h3>
+            <div class="ex-h3" data-niv="3">Are my playing habits sent over the Internet?</div>
             <p>No. The profile of your habits stays on your device. Only your numbers of rounds played and won are sent to the server, to set your tournament category.</p>
         </div>
 

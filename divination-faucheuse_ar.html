@@ -173,6 +173,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -207,6 +215,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -255,6 +270,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -325,6 +347,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -343,11 +366,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>عرافة ملاك الموت: المكافأة السرية للفائز</h1>
+<h1 class="ex-h1" data-niv="1">عرافة الحاصد، مفاجأة لعبة ورق التاروت</h1>
 <nav class="main-nav">
 <a class="" href="index_ar.html">الرئيسية / اللعبة</a>
 <a class="" href="regles_ar.html">قواعد التاروت</a>
@@ -380,7 +404,7 @@
 <p>لن نكشف كل شيء هنا: المفاجأة جزء من اللعبة. إليك فقط ما تحتاج إلى معرفته لتحظى بفرصة عيشها.</p>
 </div>
 <div class="info-card">
-<h2>الأساسيات</h2>
+<h2 class="ex-h2" data-niv="2">قراءة لعبة ورق التاروت باختصار</h2>
 <ul>
 <li><strong>مخصصة للفائز:</strong> لا يحق لها إلا اللاعب الذي ينهي المجموع النهائي في المركز <strong>الأول</strong>.</li>
 <li><strong>أونلاين فقط:</strong> تُكسب على طاولة لعب جماعي أونلاين أو في بطولة، بين 3 و5 لاعبين.</li>
@@ -391,7 +415,7 @@
             <figure class="section-photo"><picture><source srcset="gaming.webp" type="image/webp"><img src="gaming.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="التاروت القوطي: سرداب ملك الموت حيث تجري قراءة نهاية المباراة"></picture><figcaption>التاروت القوطي: سرداب ملك الموت حيث تجري قراءة نهاية المباراة</figcaption></figure>
 </div>
 <div class="info-card">
-<h2>كيف تفتح قراءة ملاك الموت؟</h2>
+<h3 class="ex-h2" data-niv="2">فتح قراءة لعبة ورق التاروت القوطية</h3>
 <p>الشرط سهل القول، وأصعب بكثير في التحقيق:</p>
 <ul>
 <li><strong>انضم إلى مباراة أونلاين</strong> أو إلى بطولة، بـ3 أو 4 أو 5 لاعبين. المباريات دون اتصال ضد الذكاء الاصطناعي لا تمنح الوصول إلى العرافة.</li>
@@ -401,28 +425,28 @@
 <p>بعبارة أخرى، عليك أن تهزم خصومًا حقيقيين. ولتمنح نفسك كل الفرص، راجع <a href="regles_ar.html">قواعد التاروت</a> وتدرّب ضد <a href="ia-tarot_ar.html">الذكاء الاصطناعي في اللعبة</a> قبل اللعب أونلاين.</p>
 </div>
 <div class="info-card">
-<h2>ماذا يحدث عندما تفوز؟</h2>
+<h4 class="ex-h2" data-niv="2">الفوز في لعبة ورق التاروت واكتشاف قراءتك</h4>
 <p>نحتفظ بذلك سرًّا. لنقل فقط إن ملاك الموت لا يكتفي بتهنئتك: إنه يفتح أبواب مملكته ويأخذ وقته لـ<strong>قراءة قدرك في أركانا التاروت</strong>.</p>
             <figure class="section-photo"><picture><source srcset="tarot-gothique.webp" type="image/webp"><img src="tarot-gothique.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="التاروت القوطي: ثلاث أوراق مقلوبة مختارة في قراءة ملك الموت"></picture><figcaption>التاروت القوطي: ثلاث أوراق مقلوبة مختارة في قراءة ملك الموت</figcaption></figure>
 <p>صُمّمت هذه اللحظة كعرض قوطي حقيقي في عالم اللعبة المظلم. ما ستقوله لك الأوراق، لن يعرفه سواك.</p>
 </div>
 <div class="info-card">
-<h2>تنبؤات أكثر خصوصية</h2>
+<div class="ex-h2" data-niv="2">تنبؤات أكثر خصوصية</div>
 <p>في ملفك الشخصي يتيح لك قسم <strong>تاروت العرافة</strong> إدخال بعض المعلومات الشخصية إن شئت، للحصول على تنبؤات مخصصة. هذه المعلومات اختيارية و<strong>تبقى على هاتفك</strong>: لا تُرسل عبر الإنترنت.</p>
 </div>
 <div class="info-card">
-<h2>مفاجأة تُعاش بابتسامة</h2>
+<h5 class="ex-h2" data-niv="2">لعبة ورق التاروت تؤخذ بابتسامة</h5>
 <p>عرافة ملاك الموت <strong>تسلية</strong> تمدّ أجواء اللعبة. لا قيمة حقيقية لتنبؤاتها ولا تحل محل أي نصيحة، سواء في الحب أو المال أو الصحة.</p>
 </div>
 <div class="info-card">
-<h2>أسئلة شائعة عن عرافة ملاك الموت</h2>
-<h3>هل يمكنني الحصول على قراءة ملاك الموت باللعب وحدي ضد الذكاء الاصطناعي؟</h3>
+<h6 class="ex-h2" data-niv="2">الحاصد في لعبة ورق التاروت: أسئلة</h6>
+<div class="ex-h3" data-niv="3">هل يمكنني الحصول على قراءة ملاك الموت باللعب وحدي ضد الذكاء الاصطناعي؟</div>
 <p>لا. العرافة مخصصة للفائز في مباراة أونلاين أو في بطولة، بين 3 و5 لاعبين. المباريات دون اتصال للتدريب.</p>
-<h3>هل عليّ الفوز بكل جولة؟</h3>
+<div class="ex-h3" data-niv="3">هل عليّ الفوز بكل جولة؟</div>
 <p>لا. المهم فقط هو الترتيب في المجموع النهائي للمباراة: يجب أن تنهي في المركز الأول.</p>
-<h3>هل عرافة ملاك الموت مدفوعة؟</h3>
+<div class="ex-h3" data-niv="3">هل عرافة ملاك الموت مدفوعة؟</div>
 <p>لا. إنها جزء من التاروت القوطي 2026، المتاح على <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" target="_blank">Google Play</a>.</p>
-<h3>هل تُشارَك معلومات ملفي الشخصي؟</h3>
+<div class="ex-h3" data-niv="3">هل تُشارَك معلومات ملفي الشخصي؟</div>
 <p>لا. المعلومات الاختيارية في قسم تاروت العرافة محفوظة على هاتفك.</p>
 </div>
 <div class="info-card">

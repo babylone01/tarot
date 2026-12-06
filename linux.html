@@ -98,6 +98,14 @@
     </script>
 
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -132,6 +140,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -180,6 +195,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -250,6 +272,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -267,14 +290,16 @@
                          overflow-x: auto; white-space: pre; font-size: 0.9rem; }
         .info-card code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; }
         .info-card h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
+.info-card .ex-h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
         pre, pre code { white-space: pre-wrap; word-break: break-all; overflow-x: auto; max-width: 100%; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 
     <header>
-        <h1>Tarot Gothique 2026 sur Linux : jeu de tarot gratuit</h1>
+        <h1 class="ex-h1" data-niv="1">Jeu de tarot gratuit sur Linux</h1>
         <nav class="main-nav">
             <a href="./">Jeu de tarot</a>
             <a href="regles.html">Règles du Tarot</a>
@@ -305,10 +330,10 @@
     <main>
 
         <div class="info-card">
-            <h2>Télécharger le jeu de tarot pour Linux</h2>
+            <h2 class="ex-h2" data-niv="2">Télécharger le jeu de tarot pour Linux</h2>
             <p><strong>Tarot Gothique 2026</strong> est disponible gratuitement sur Linux : le même <strong>jeu de tarot</strong> que sur Android, en solo contre l’intelligence artificielle ou en ligne contre d’autres joueurs, avec les règles du tarot français à 3, 4 et 5 joueurs.</p>
             <p class="cta-linux"><a class="cta-button" href="https://github.com/babylone01/tarot/releases/download/v1.0.17-linux/tarot-gothique-1.0.17-linux-x64.tar.gz" rel="noopener">Télécharger Tarot Gothique 2026 pour Linux (.tar.gz, 80 Mo)</a></p>
-            <h3>Contenu de l’archive</h3>
+            <div class="ex-h3" data-niv="3">Contenu de l’archive</div>
             <ul>
                 <li>Version 1.0.17 du jeu, pour PC Linux 64 bits (x86_64).</li>
                 <li>Un dossier <code>tarot-gothique</code> prêt à lancer : aucune installation système, aucun droit administrateur pour le jeu lui-même.</li>
@@ -316,49 +341,49 @@
         </div>
 
         <div class="info-card">
-            <h2>Configuration requise</h2>
-            <h3>Système</h3>
+            <h3 class="ex-h2" data-niv="2">Configuration du jeu de tarot sur Linux</h3>
+            <div class="ex-h3" data-niv="3">Système</div>
             <ul>
                 <li>Distribution Linux 64 bits récente : Ubuntu, Debian, Linux Mint, Fedora, Arch, Manjaro…</li>
                 <li>Bureau graphique (X11 ou Wayland) avec accélération graphique.</li>
                 <li>Connexion Internet pour le jeu en ligne ; le mode solo fonctionne hors ligne.</li>
             </ul>
-            <h3>Bibliothèques nécessaires</h3>
+            <div class="ex-h3" data-niv="3">Bibliothèques nécessaires</div>
             <p>Le jeu utilise <strong>GTK 3</strong> pour sa fenêtre et <strong>GStreamer</strong> pour la musique et les sons. Elles sont déjà présentes sur la plupart des bureaux ; sinon, installez-les avec la commande de votre distribution ci-dessous.</p>
         </div>
 
         <div class="info-card">
-            <h2>Installation du jeu de tarot sur Linux</h2>
-            <h3>Ubuntu, Debian et Linux Mint</h3>
-            <h4>1. Installer les bibliothèques</h4>
+            <h4 class="ex-h2" data-niv="2">Installer le jeu de tarot sur Linux</h4>
+            <div class="ex-h3" data-niv="3">Ubuntu, Debian et Linux Mint</div>
+            <div class="ex-h4" data-niv="4">1. Installer les bibliothèques</div>
             <pre><code>sudo apt install libgtk-3-0 gstreamer1.0-plugins-base gstreamer1.0-plugins-good</code></pre>
-            <h4>2. Décompresser et lancer le jeu</h4>
+            <div class="ex-h4" data-niv="4">2. Décompresser et lancer le jeu</div>
             <pre><code>tar xzf tarot-gothique-1.0.17-linux-x64.tar.gz
 cd tarot-gothique
 ./tarot</code></pre>
-            <h3>Fedora</h3>
+            <div class="ex-h3" data-niv="3">Fedora</div>
             <pre><code>sudo dnf install gtk3 gstreamer1-plugins-base gstreamer1-plugins-good</code></pre>
             <p>Puis décompressez et lancez le jeu comme ci-dessus.</p>
-            <h3>Arch Linux et Manjaro</h3>
+            <div class="ex-h3" data-niv="3">Arch Linux et Manjaro</div>
             <pre><code>sudo pacman -S gtk3 gst-plugins-base gst-plugins-good</code></pre>
             <p>Puis décompressez et lancez le jeu comme ci-dessus.</p>
         </div>
 
         <div class="info-card">
-            <h2>Jouer au tarot sur Linux : solo et en ligne</h2>
+            <h5 class="ex-h2" data-niv="2">Jouer au jeu de tarot sur Linux, solo et en ligne</h5>
             <p>Le mode solo est gratuit et se joue sans compte, contre une IA qui apprend votre façon de jouer. Le jeu en ligne demande un compte : vous retrouvez alors vos jetons et vos amis, que vous jouiez sur Linux, sur Android ou <a href="jouer/">directement dans le navigateur</a>.</p>
             <p>Pour découvrir les règles avant votre première partie : <a href="regles.html">règles du jeu de tarot</a>.</p>
         </div>
 
         <div class="info-card">
-            <h2>Questions fréquentes sur la version Linux</h2>
-            <h3>Le jeu de tarot est-il gratuit sur Linux ?</h3>
+            <h6 class="ex-h2" data-niv="2">Le jeu de tarot Linux en questions</h6>
+            <div class="ex-h3" data-niv="3">Le jeu de tarot est-il gratuit sur Linux ?</div>
             <p>Oui : le téléchargement et le jeu sont gratuits. Des jetons et des éléments de personnalisation sont proposés en achats intégrés facultatifs pour le jeu en ligne.</p>
-            <h3>La musique ou les sons ne marchent pas, que faire ?</h3>
+            <div class="ex-h3" data-niv="3">La musique ou les sons ne marchent pas, que faire ?</div>
             <p>Installez les paquets GStreamer « plugins-base » et « plugins-good » de votre distribution (voir ci-dessus), puis relancez le jeu.</p>
-            <h3>Comment mettre à jour le jeu ?</h3>
+            <div class="ex-h3" data-niv="3">Comment mettre à jour le jeu ?</div>
             <p>Téléchargez la nouvelle archive sur cette page et remplacez l’ancien dossier <code>tarot-gothique</code>. Vos parties en ligne et vos jetons sont liés à votre compte, pas au dossier.</p>
-            <h3>Existe-t-il une version Windows ?</h3>
+            <div class="ex-h3" data-niv="3">Existe-t-il une version Windows ?</div>
             <p>Oui : la <a href="windows.html">version Windows</a> (Windows 10 et 11) est disponible pour 9,90 €, en paiement unique. Le jeu se joue aussi gratuitement <a href="jouer/">dans le navigateur</a>.</p>
         </div>
 

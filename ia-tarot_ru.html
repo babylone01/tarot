@@ -176,6 +176,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -210,6 +218,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -258,6 +273,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -328,6 +350,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -346,11 +369,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>ИИ карточной игры готическое таро: соперник, который запоминает вашу игру</h1>
+        <h1 class="ex-h1" data-niv="1">Карточная игра таро: готический ИИ</h1>
         
         <nav class="main-nav">
             <a href="index_ru.html" class="">Главная</a>
@@ -387,7 +411,7 @@
         </div>
 
         <div class="info-card">
-            <h2>В чём сила ИИ этой карточной игры</h2>
+            <h2 class="ex-h2" data-niv="2">Карточная игра таро: сила ИИ</h2>
             <ul>
                 <li><strong>Ни одного запрещённого хода:</strong> каждая сыгранная карта соответствует правилам таро.</li>
                 <li><strong>Продуманная торговля:</strong> он оценивает руку как опытный игрок, прежде чем взять контракт.</li>
@@ -402,18 +426,18 @@
         </div>
 
         <div class="info-card">
-            <h2>Игрок, который всегда соблюдает правила</h2>
+            <div class="ex-h2" data-niv="2">Игрок, который всегда соблюдает правила</div>
             <p>Перед каждым ходом ИИ рассматривает только те карты, которые разрешены правилами: <strong>ходить в масть</strong>, <strong>бить козырем</strong>, если масти нет, <strong>перебивать старшим козырем</strong>, когда это обязательно. Он никогда не делает запрещённый ход, и партия против него идёт точно так же, как за настоящим столом.</p>
         </div>
 
         <div class="info-card">
-            <h2>Продуманная торговля</h2>
+            <h3 class="ex-h2" data-niv="2">Карточная игра таро: продуманные торги</h3>
             <p>Решая, брать ли контракт, ИИ изучает руку как опытный игрок: свои <strong>Bouts</strong>, <strong>длину и силу козырей</strong>, <strong>королей и дам</strong>, <strong>длинные масти</strong>, <strong>отсутствующие масти и синглетоны</strong>. Исходя из этого он выбирает подходящий контракт, от Petite до Garde contre, или пасует.</p>
             <p>Он также опасается <strong>плохо защищённого Пти</strong>: если козырей для его защиты слишком мало, его могут перехватить, и ИИ учитывает это, прежде чем рисковать.</p>
         </div>
 
         <div class="info-card">
-            <h2>Вызов короля и снос опытного игрока</h2>
+            <div class="ex-h2" data-niv="2">Вызов короля и снос опытного игрока</div>
             <p>При игре впятером ИИ, взявший контракт, <strong>вызывает короля своей самой длинной масти</strong>, которого у него нет: он опирается на свою силу и заставляет остальных бить эту масть козырем. Себя он вызывает только в крайнем случае. Снос он делает так:</p>
             <ul>
                 <li><strong>Заранее подготовленные пустые масти:</strong> сначала он сносит самые короткие масти, чтобы освободиться от них.</li>
@@ -424,7 +448,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Полная память раздачи</h2>
+            <h4 class="ex-h2" data-niv="2">Карточная игра таро: ИИ с полной памятью</h4>
             <p>В каждой раздаче ИИ отслеживает всё, что держит в голове очень сильный игрок. В следующей раздаче всё обнуляется.</p>
             <ul>
                 <li><strong>Вышедшие карты:</strong> все карты, сыгранные с первой взятки. Поэтому он знает, какие карты каждой масти ещё скрыты, и распознаёт <strong>старшую карту</strong>.</li>
@@ -437,7 +461,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Вероятности в каждой взятке</h2>
+            <div class="ex-h2" data-niv="2">Вероятности в каждой взятке</div>
             <p>Благодаря памяти ИИ просчитывает перед ходом:</p>
             <ul>
                 <li><strong>Риск удара козырем:</strong> игрок, у которого нет масти, но есть козыри, побьёт; иначе ИИ оценивает вероятность того, что у него нет ни одной из ещё скрытых карт, с учётом его склонности бить козырем.</li>
@@ -447,7 +471,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Владение Пти</h2>
+            <div class="ex-h2" data-niv="2">Владение Пти</div>
             <ul>
                 <li><strong>С рукой, богатой козырями:</strong> он бережёт Пти для <strong>последней взятки</strong>, если расчёт даёт хорошие шансы: он сравнивает свои козыри с теми, что ещё скрыты у соперников.</li>
                 <li><strong>С малым числом козырей или при растущем риске:</strong> он <strong>спасает Пти</strong> как можно раньше, отдавая его в надёжную взятку.</li>
@@ -456,7 +480,7 @@
         </div>
 
         <div class="info-card">
-            <h2>ИИ, который изучает ваши привычки</h2>
+            <h5 class="ex-h2" data-niv="2">Карточная игра таро: ИИ изучает ваши привычки</h5>
             <p>От раздачи к раздаче ИИ наблюдает за манерой игры каждого и составляет профиль, распределённый по ролям: взявший контракт, защита или партнёр.</p>
             <p>Дополняет это <strong>общий профиль</strong> каждого игрока: как часто он берёт контракт, любимый контракт, агрессивность, склонность бить козырем, доля успехов.</p>
             <p>Привычка учитывается, только когда она <strong>замечена достаточно часто</strong>, а <strong>недавние случаи весят больше</strong>: игрок, сменивший стиль, быстро переоценивается, и одной партии никогда не хватит, чтобы навесить на него ярлык.</p>
@@ -478,13 +502,13 @@
         </div>
 
         <div class="info-card">
-            <h2>Человеческий фактор 7 % на нейтральных картах</h2>
+            <div class="ex-h2" data-niv="2">Человеческий фактор 7 % на нейтральных картах</div>
             <p>ИИ, который всегда делает идеальный ход, предсказуем, и играть против него неинтересно. Поэтому примерно <strong>в 7 % решений</strong> ИИ Готического Таро играет другую младшую карту вместо лучшей, как сделал бы человек.</p>
             <p>Этот человеческий фактор касается только <strong>нейтральных карт</strong>: <strong>никогда</strong> не карта с очками, не козырь, не Пти и не Excuse, и никогда не ход, который изменил бы победителя взятки. ИИ разнообразит игру, не отдавая соперникам ни одного очка.</p>
         </div>
 
         <div class="info-card">
-            <h2>Уровень, адаптированный для турнира</h2>
+            <div class="ex-h2" data-niv="2">Уровень, адаптированный для турнира</div>
             <p>Вне турнира ИИ играет в полную силу, лишь с человеческим фактором 7 %. В <strong>турнире выходного дня</strong> уровень ботов зависит от категории игрока, которую сервер назначает по его <strong>доле побед</strong>.</p>
             <div class="table-defile"><table>
                 <tr><th scope="col">Категория</th><th scope="col">Назначение</th><th scope="col">Случайные ходы ботов за столом</th></tr>
@@ -496,14 +520,14 @@
         </div>
 
         <div class="info-card">
-            <h2>Частые вопросы об ИИ</h2>
-            <h3>Можно ли играть в таро одному против компьютера?</h3>
+            <h6 class="ex-h2" data-niv="2">Карточная игра таро: вопросы об ИИ</h6>
+            <div class="ex-h3" data-niv="3">Можно ли играть в таро одному против компьютера?</div>
             <p>Да. Свободные места занимает ИИ: вы можете в одиночку сыграть полную партию в таро на 3, 4 или 5 игроков на смартфоне или планшете Android.</p>
-            <h3>Видит ли ИИ мои карты?</h3>
+            <div class="ex-h3" data-niv="3">Видит ли ИИ мои карты?</div>
             <p>Нет. Он знает только свою руку и карты, открытые для всех; его выводы основаны на сыгранных взятках, как у живого игрока.</p>
-            <h3>Подстраивается ли ИИ под мой уровень?</h3>
+            <div class="ex-h3" data-niv="3">Подстраивается ли ИИ под мой уровень?</div>
             <p>В турнире — да: уровень ботов зависит от вашей категории, рассчитанной по доле побед. Вне турнира ИИ играет в полную силу, примерно с 7 % намеренно неидеальных ходов.</p>
-            <h3>Отправляются ли мои игровые привычки в интернет?</h3>
+            <div class="ex-h3" data-niv="3">Отправляются ли мои игровые привычки в интернет?</div>
             <p>Нет. Профиль ваших привычек остаётся на устройстве. На сервер уходит только число сыгранных и выигранных раздач, чтобы определить вашу турнирную категорию.</p>
         </div>
 

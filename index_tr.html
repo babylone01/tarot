@@ -205,6 +205,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.78);
@@ -241,6 +249,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.6rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.6rem;
@@ -296,6 +311,12 @@
             margin: 0 0 0.3rem 0;
             text-shadow: 0 1px 3px rgba(0,0,0,0.8);
         }
+.top-description .ex-h2 {
+            color: #ffffff;
+            font-size: 1.25rem;
+            margin: 0 0 0.3rem 0;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+        }
         .top-description p {
             color: var(--text-muted);
             font-size: 0.92rem;
@@ -343,6 +364,11 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .feature-card h3 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.02rem;
+        }
+.feature-card .ex-h3 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.02rem;
@@ -407,7 +433,17 @@
             font-size: 1.12rem;
             margin: 0 0 0.45rem 0;
         }
+.content-card .ex-h2 {
+            color: var(--primary-gold);
+            font-size: 1.12rem;
+            margin: 0 0 0.45rem 0;
+        }
         .content-card h3 {
+            color: #ffffff;
+            font-size: 0.98rem;
+            margin: 0.7rem 0 0.25rem 0;
+        }
+.content-card .ex-h3 {
             color: #ffffff;
             font-size: 0.98rem;
             margin: 0.7rem 0 0.25rem 0;
@@ -461,6 +497,7 @@
         .video-facade:focus-visible { outline: 3px solid var(--primary-gold); outline-offset: 2px; }
         .teaser-faucheuse { border: 1px solid var(--primary-gold); box-shadow: 0 0 18px rgba(243, 208, 96, 0.25); }
         .teaser-faucheuse h2 { color: var(--primary-gold); }
+.teaser-faucheuse .ex-h2 { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -470,6 +507,7 @@
         /* Section « Télécharger » : une carte par plateforme. */
         .telechargement { width: 100%; max-width: 1170px; box-sizing: border-box; margin: 2rem auto; padding: 0 16px; text-align: center; }
         .telechargement > h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
+.telechargement > .ex-h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
         .telechargement > p { opacity: 0.85; margin-top: 0; }
         .plateformes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 1.2rem 0; }
         @media (max-width: 900px) { .plateformes { grid-template-columns: repeat(2, 1fr); } }
@@ -478,6 +516,7 @@
                       border: 1px solid rgba(212, 175, 55, 0.35); background: rgba(20, 16, 28, 0.85); color: inherit; }
         .plateforme svg { color: var(--primary-gold); }
         .plateforme h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
+.plateforme .ex-h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
         .plateforme p { margin: 0; font-size: 0.92rem; opacity: 0.85; flex-grow: 1; }
         .plateforme .bouton-plateforme { display: inline-block; margin-top: 0.4rem; padding: 0.6rem 1.2rem; border-radius: 30px; font-weight: 700;
                       text-decoration: none; background: var(--primary-gold); color: #14101c; }
@@ -487,11 +526,12 @@
         .plateforme .badge { margin-top: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 30px; border: 1px solid var(--primary-gold);
                       color: var(--primary-gold); font-size: 0.85rem; font-weight: 700; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>Tarotu ücretsiz çevrimiçi oynayın, 3, 4 veya 5 kişiyle</h1>
+<h1 class="ex-h1" data-niv="1">Gotik tarot kart oyunu</h1>
 <nav class="main-nav">
 <a class="active" href="index_tr.html">Ana sayfa / Oyun</a>
 <a class="" href="regles_tr.html">Tarot kuralları</a>
@@ -519,12 +559,12 @@
 </header>
 <main>
 <div class="top-description">
-<h2>Tarayıcıda, Linux'ta ve Android'de çevrimiçi tarot oyunu</h2>
+<h2 class="ex-h2" data-niv="2">Özel gotik tarot kart oyunu</h2>
 <p>Android için sosyal bir tarot oyunu olan Gotik Tarot 2026'nın resmî sitesine hoş geldiniz. Başkalarına karşı çevrimiçi oynayın ya da altın detaylı gotik bir dünyada, 3, 4 ve 5 oyuncu için Fransız tarotu kurallarıyla yapay zekâya karşı tek başınıza pratik yapın.</p>
 <p>Android’de, doğrudan tarayıcınızda ya da Linux’ta oynayın: gerçek zamanlı çok oyunculu masalara katılın ya da başka oyuncu olmasa bile tek kişilik bir oyun başlatın.</p>
             <div class="cta-container"><a class="cta-button" href="jouer/">Hemen oyna</a></div>
 </div>
-<!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">Noel hediyesi – kod NOEL 2026</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Windows sürümü 9,90 € yerine 7,92 €, iki kat jeton ve paket, 1 yıl turnuva. 31 Aralık 2026’ya kadar.</p><a class="cta-button" href="noel-2026_tr.html">Noel teklifini gör</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">Tarot Okulu</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Adım adım tarot oynamayı öğrenin: animasyonlu ders, rehberli oyunlar ve açıklanan kurallar. Ücretsiz.</p><a class="cta-button" href="ecole-du-tarot_tr.html">Tarot Okulu’nu keşfet</a></div></section><!-- ECOLE-NOEL:FIN -->
+<!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><div class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">Noel hediyesi – kod NOEL 2026</div><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Windows sürümü 9,90 € yerine 7,92 €, iki kat jeton ve paket, 1 yıl turnuva. 31 Aralık 2026’ya kadar.</p><a class="cta-button" href="noel-2026_tr.html">Noel teklifini gör</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h3 class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">Okulda tek başına tarot kart oyunu: oynamayı öğrenin</h3><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Adım adım tarot oynamayı öğrenin: animasyonlu ders, rehberli oyunlar ve açıklanan kurallar. Ücretsiz.</p><a class="cta-button" href="ecole-du-tarot_tr.html">Tarot Okulu’nu keşfet</a></div></section><!-- ECOLE-NOEL:FIN -->
 <!-- LIENS-AXES:DEBUT --><nav class="liens-axes" style="text-align:center;line-height:2;margin:1rem 0"><a href="code-promo-jeu-de-tarot_tr.html" style="color:#f1dc8c">Tarot oyunu promosyon kodu</a> &nbsp;·&nbsp; <a href="jeu-de-tarot-multijoueur-sans-pub_tr.html" style="color:#f1dc8c">Reklamsız çok oyunculu tarot oyunu</a> &nbsp;·&nbsp; <a href="offre-speciale-noel-jeu-de-tarot_tr.html" style="color:#f1dc8c">Noel özel teklifi tarot oyunu</a></nav><!-- LIENS-AXES:FIN -->
         <div class="media-row">
 <div class="media-item">
@@ -538,44 +578,44 @@
 </div>
 <div class="features-grid">
 <div class="feature-card">
-<h3>Çevrimiçi oyunlar ve tek kişilik</h3>
+<div class="ex-h3" data-niv="3">Çevrimiçi oyunlar ve tek kişilik</div>
 <p>Diğer tarot tutkunlarıyla çevrimiçi kapışın ya da yapay zekâya karşı tek başınıza pratik yapın.</p>
 </div>
 <div class="feature-card">
-<h3>Gotik tarot</h3>
+<div class="ex-h3" data-niv="3">Gotik tarot</div>
 <p>Zarif altın detaylarla süslenmiş göz alıcı, karanlık bir gotik estetiğe dalın.</p>
 </div>
 <div class="feature-card">
-<h3>Kart oyunu kuralları</h3>
+<div class="ex-h3" data-niv="3">Kart oyunu kuralları</div>
 <p>3, 4 ve 5 oyuncu için Fransız tarot kurallarını, kontrat stratejilerini ve puan hesabını öğrenin.</p>
 </div>
 </div>
 <section class="telechargement" id="telecharger">
-            <h2>Tarot Gothique 2026’yı indirin: Android, Web, Linux ve Windows</h2>
+            <div class="ex-h2" data-niv="2">Tarot Gothique 2026’yı indirin: Android, Web, Linux ve Windows</div>
             <p>Platformunuzu seçin: aynı tarot oyunu, yapay zekâya karşı tek başına ya da çevrim içi diğer oyunculara karşı.</p>
             <div class="plateformes">
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M10 22a14 14 0 0 1 28 0z" fill="#3DDC84"/><line x1="15" y1="9" x2="18" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><line x1="33" y1="9" x2="30" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><circle cx="18.5" cy="17" r="1.8" fill="#ffffff"/><circle cx="29.5" cy="17" r="1.8" fill="#ffffff"/><rect x="10" y="24" width="28" height="15" rx="3" fill="#3DDC84"/><rect x="4" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="39.5" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="16" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/><rect x="27.5" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/></svg>
-                    <h3>Android</h3>
+                    <div class="ex-h3" data-niv="3">Android</div>
                     <p>Akıllı telefon ve tabletler için uygulama, Google Play’de mevcut.</p>
                     <a class="bouton-plateforme" href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="8" ry="18"/><line x1="6" y1="24" x2="42" y2="24"/><path d="M9 15h30M9 33h30"/></svg>
-                    <h3>Tarayıcı</h3>
+                    <div class="ex-h3" data-niv="3">Tarayıcı</div>
                     <p>Hiçbir şey kurmadan hemen çevrim içi oynayın.</p>
                     <a class="bouton-plateforme" href="jouer/">Hemen oyna</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><ellipse cx="24" cy="27" rx="12" ry="16" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="24" cy="30" rx="7.5" ry="11" fill="#ffffff"/><circle cx="24" cy="13" r="8" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="21" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><ellipse cx="27" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><circle cx="21.4" cy="12.5" r="0.9" fill="#1b1b1b"/><circle cx="26.6" cy="12.5" r="0.9" fill="#1b1b1b"/><path d="M20 16.2 24 19.6l4-3.4z" fill="#F9B21B"/><ellipse cx="16" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/><ellipse cx="32" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/></svg>
-                    <h3>Linux</h3>
+                    <div class="ex-h3" data-niv="3">Linux</div>
                     <p>64 bit Linux bilgisayarlar için .tar.gz arşivi (Ubuntu, Debian, Fedora…).</p>
                     <a class="bouton-plateforme" href="https://github.com/babylone01/tarot/releases/download/v1.0.17-linux/tarot-gothique-1.0.17-linux-x64.tar.gz" rel="noopener">Linux için indir</a>
                     <a class="lien-guide" href="linux_en.html">Kurulum kılavuzu (İngilizce)</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M4 11.5C9.5 8 15 8 22 11V23.5C15 20.5 9.5 20.5 4 24Z" fill="#F25022"/><path d="M24 11.8C30.5 14.8 37 14.6 44 10.6V23C37 27 30.5 27.2 24 24.3Z" fill="#7FBA00"/><path d="M4 26.5C9.5 23 15 23 22 26V38.5C15 35.5 9.5 35.5 4 39Z" fill="#00A4EF"/><path d="M24 26.8C30.5 29.8 37 29.6 44 25.6V38C37 42 30.5 42.2 24 39.3Z" fill="#FFB900"/></svg>
-                    <h3>Windows</h3>
+                    <div class="ex-h3" data-niv="3">Windows</div>
                     <p>Windows 10 ve 11 için PC sürümü.</p>
                     <a class="bouton-plateforme" href="windows.html">Satın al – 9,90 €</a>
                 </div>
@@ -583,40 +623,40 @@
         </section>
 <div class="seo-content">
 <section class="content-card">
-<h2>Gotik tarot kart oyunu nasıl oynanır?</h2>
+<div class="ex-h2" data-niv="2">Gotik tarot kart oyunu nasıl oynanır?</div>
 <p>Gotik Tarot <strong>geleneksel Fransız tarotunu</strong> izler: 78 kart, her elin başında ihale, ardından savunmaya karşı el el mücadele eden bir alıcı. Kuralı birkaç dakikada kavranır, ustalaşmak için ise çok oyun gerekir: doğru kartları doğru anda kazanarak kontratınızı yapın.</p>
 <p>Oyun puanları sizin yerinize sayar ve her elin sonunda puan tablosunu gösterir; böylece hesap yerine stratejiye odaklanabilirsiniz.</p>
 <p>Kart değerleri, Bouts ve her kontrat için gereken puanlar <a href="regles_tr.html">Fransız tarot kuralları</a> sayfasında ayrıntılı olarak anlatılır.</p>
 </section>
 <section class="content-card">
-<h2>3, 4 ve 5 oyunculu tarot kart oyunu</h2>
+<div class="ex-h2" data-niv="2">3, 4 ve 5 oyunculu tarot kart oyunu</div>
 <ul>
 <li><strong>3 oyuncu:</strong> herkesin kendisi için oynadığı hızlı bir oyun. Her oyuncu 24 kart alır, 6 kart da köpeği (chien) oluşturur.</li>
 <li><strong>4 oyuncu:</strong> referans format: oyuncu başına 18 kart, köpekte 6 kart ve üç savunmacıya karşı tek başına bir alıcı.</li>
 <li><strong>5 oyuncu:</strong> her oyuncu 15 kart alır ve 3 kart köpeği oluşturur. Alıcı bir papaz çağırır. O papaza sahip oyuncu el boyunca gizli ortağı olur; diğerleri çağrılan papaz oynanmadan önce onu ortaya çıkarmalıdır.</li>
 </ul>
 <p>Oyuncu sayısı ne olursa olsun, alıcının kazandığı Bouts'a (Petit, kozun 21'i ve Excuse) bağlı bir puana ulaşması gerekir: Bout yoksa 56, bir tane ile 51, iki tane ile 41 ve üçüyle 36 puan. Masadaki boş yerleri yapay zekâ doldurur; böylece tek başınıza bile 3, 4 ya da 5 kişi oynayabilirsiniz.</p>
-<h3>Gotik tarot varyantı</h3>
+<div class="ex-h3" data-niv="3">Gotik tarot varyantı</div>
 <p>Gotik Tarot çağrılan papaz için özel bir kural uygular: ilk elde, onun rengi yalnızca papazın kendisiyle açılabilir. Bu kural, oyun kurallarıyla birlikte ayrıntılı olarak açıklanır.</p>
 </section>
 <section class="content-card">
-<h2>Mobil oyunlar: ücretsiz Android uygulaması, tek kişilik veya çok oyunculu</h2>
+<h4 class="ex-h2" data-niv="2">Android uygulaması: tarot kart oyunu</h4>
 <p>Kuralları kendi hızınızda öğrenmek için yapay zekâya karşı tek başınıza pratik yapın, ardından diğer tarot tutkunlarına meydan okumak için gerçek zamanlı çok oyunculu masalara katılın.</p>
 <p><strong>Oyunu indirmek ve oynamak ücretsizdir</strong>: yapay zekâya karşı çevrimdışı oyunlar hiçbir şeye mal olmaz, çevrimiçi masalarda ise oynayarak kazanılan jetonlar kullanılır. Jetonlar ve kişiselleştirme öğeleri (kart arkalıkları, masa örtüleri) isteğe bağlı uygulama içi satın alma olarak da sunulur. Reklamlar göze batmaz ve devam eden bir oyunu asla kesmez. Uygulama ve bu site on beş dilde mevcuttur.</p>
 
                 <figure class="section-photo"><picture><source srcset="jeux-mobile-800.webp 800w, jeux-mobile.webp 1600w" sizes="(max-width: 900px) 100vw, 900px" type="image/webp"><img src="jeux-mobile.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Mobil oyunlar: Android tarot uygulamasının ana ekranı, 3, 4 veya 5 oyuncu için çevrimdışı ve çevrimiçi"></picture><figcaption>Mobil oyunlar: Android tarot uygulamasının ana ekranı, 3, 4 veya 5 oyuncu için çevrimdışı ve çevrimiçi</figcaption></figure>
             </section>
 <section class="content-card">
-<h2>Gotik tarot: eşsiz bir video oyunu dünyası</h2>
+<div class="ex-h2" data-niv="2">Gotik tarot: eşsiz bir video oyunu dünyası</div>
 <p>Sürükleyici oyun masaları, altın kenarlı kartlar ve katedral dekorları: Gotik Tarot 2026, arkadaşlarla oyun gecelerinin gerçek kurallarına sadık, güçlü bir görsel kimliğe sahip bir tarot oyunu sunmak için Cyril Darbost tarafından tasarlandı ve geliştirildi.</p>
 <p>Oyun masalarını ve arayüzü <a href="galerie_tr.html">oyun ekran görüntüleri galerisinde</a> keşfedin ya da projenin hikâyesini <a href="apropos_tr.html">hakkında ve sık sorulan sorular</a> sayfasında okuyun.</p>
 </section>
 <section class="content-card wide teaser-faucheuse">
-<h2>Sürpriz: Azrail'in Kehaneti</h2>
+<h5 class="ex-h2" data-niv="2">Fal bakan tarot kart oyunu</h5>
 <p>Azrail'in falını keşfetmek için çevrimiçi bir oyunda <strong>birinci olun</strong>. Bu sır yalnızca kazanana ayrılmıştır: <a href="divination-faucheuse_tr.html">sürprizi bozmadan daha fazlasını öğrenin</a>.</p>
 </section>
 <section class="content-card wide">
-<h2>Oyun tarzınızı hatırlayan bir kart oyunu yapay zekâsı</h2>
+<h6 class="ex-h2" data-niv="2">Tarot kart oyununun yapay zekâsı kusursuz oynar</h6>
 <p>Gotik Tarot'ta yapay zekâ masadaki boş yerleri doldurur: ihaleye katılır, 5 oyuncuda papaz çağırır, kartlarını oynar ve puanları bir insan oyuncu gibi sayar. Asla kurala aykırı bir hamle yapmaz.</p>
 <ul>
 <li><strong>Elin hafızası:</strong> oynanan her kartı hatırlar, her oyuncunun hangi renklerden yoksun olduğunu not eder ve kimin kozunun bittiğini bilir.</li>
@@ -628,14 +668,14 @@
 <p>Hafta sonu turnuvasında botların seviyesi kategorinize uyum sağlar: Yeşil kategoride %30 rastgele hamle, Sarı'da %12, Kırmızı'da hiç yapmazlar. Tüm ayrıntılar <a href="ia-tarot_tr.html">oyunun yapay zekâsı nasıl çalışır</a> sayfasındadır.</p>
 </section>
 <section class="content-card wide">
-<h2>Tarot oyunu hakkında sık sorulan sorular</h2>
-<h3>Gotik Tarot ücretsiz mi?</h3>
+<div class="ex-h2" data-niv="2">Tarot oyunu hakkında sık sorulan sorular</div>
+<div class="ex-h3" data-niv="3">Gotik Tarot ücretsiz mi?</div>
 <p>Evet, indirmek ve oynamak ücretsizdir. Yapay zekâya karşı çevrimdışı oyunlar ücretsizdir; çevrimiçi masalarda oynayarak kazanılan jetonlar kullanılır. Jetonlar ve kişiselleştirme öğeleri isteğe bağlı uygulama içi satın alma olarak da sunulur. Reklamlar göze batmaz ve devam eden bir oyunu asla kesmez.</p>
-<h3>Yapay zekâya karşı tek başıma tarot oynayabilir miyim?</h3>
+<div class="ex-h3" data-niv="3">Yapay zekâya karşı tek başıma tarot oynayabilir miyim?</div>
 <p>Evet. Tek kişilik mod sizi bir yapay zekâyla karşı karşıya getirir; kuralları öğrenmek ya da arkadaşlarla oyunlar arasında pratik yapmak için idealdir.</p>
-<h3>Tarot kaç kişiyle oynanır?</h3>
+<div class="ex-h3" data-niv="3">Tarot kaç kişiyle oynanır?</div>
 <p>Oyun 3, 4 ya da 5 oyunculu üç klasik formatı sunar. 5 kişide alıcı, gizli bir ortak seçmek için bir papaz çağırır.</p>
-<h3>Bu mobil oyun hangi cihazlarda oynanır?</h3>
+<div class="ex-h3" data-niv="3">Bu mobil oyun hangi cihazlarda oynanır?</div>
 <p>Tarot Gothique 2026, <strong>Android</strong>’de (<a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a> üzerinden, akıllı telefon ve tabletlerde), doğrudan <a href="jouer/">tarayıcıda</a> ve <a href="linux_en.html">Linux</a>’ta oynanır; Windows için özel olarak tasarlanmış sürüm satışta. Oyun ve bu site 15 dilde sunulmaktadır.</p>
 </section>
 </div>

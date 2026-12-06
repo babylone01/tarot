@@ -65,6 +65,14 @@
     <!-- Données structurées Schema.org -->
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://tarot-gothique-2026.com/ecole-du-tarot_es.html#page", "url": "https://tarot-gothique-2026.com/ecole-du-tarot_es.html", "name": "Escuela de tarot: aprender a jugar al tarot gratis", "description": "Escuela de tarot: el aprendizaje del tarot francés paso a paso. Reglas del tarot, contratos, puntos, lecciones y partidas guiadas para jugar al tarot.", "inLanguage": "es", "isPartOf": {"@id": "https://tarot-gothique-2026.com/#site"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tarot Gothique 2026", "item": "https://tarot-gothique-2026.com/index_es.html"}, {"@type": "ListItem", "position": 2, "name": "Escuela de tarot: aprender a jugar al tarot, paso a paso", "item": "https://tarot-gothique-2026.com/ecole-du-tarot_es.html"}]}, {"@type": "Article", "headline": "Escuela de tarot: aprender a jugar al tarot gratis", "description": "Escuela de tarot: el aprendizaje del tarot francés paso a paso. Reglas del tarot, contratos, puntos, lecciones y partidas guiadas para jugar al tarot.", "inLanguage": "es", "datePublished": "2026-11-25", "dateModified": "2026-11-25", "image": "https://tarot-gothique-2026.com/jeux-de-tarot.jpg", "author": {"@type": "Person", "name": "Cyril Darbost"}, "mainEntityOfPage": "https://tarot-gothique-2026.com/ecole-du-tarot_es.html"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿La Escuela de tarot es gratuita?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Las lecciones y las partidas guiadas no cuestan fichas ni cuentan en las estadísticas."}}, {"@type": "Question", "name": "¿Cuánto se tarda en aprender a jugar al tarot?", "acceptedAnswer": {"@type": "Answer", "text": "Las reglas básicas se entienden en unas pocas manos. Saber cuándo tomar y defender bien exige más práctica."}}, {"@type": "Question", "name": "¿Hay que instalar una aplicación?", "acceptedAnswer": {"@type": "Answer", "text": "No. La Escuela se abre en el navegador, en ordenador, tableta o teléfono. Se necesita conexión a Internet."}}, {"@type": "Question", "name": "¿Se conserva siempre la Excusa?", "acceptedAnswer": {"@type": "Answer", "text": "No: jugada en la última baza, pasa al bando que la gana, salvo en caso de chelem."}}]}]}</script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -99,6 +107,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -150,6 +165,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -226,6 +248,7 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -236,19 +259,22 @@
         .page-longue .rules-card{display:block;margin:0 0 .9rem;padding:1rem 1.2rem}
         .page-longue .rules-card p,.page-longue .rules-card li{font-size:1rem;line-height:1.6}
         .page-longue h3{color:var(--primary-gold);font-size:1.02rem;margin:.8rem 0 .2rem}
+.page-longue .ex-h3 {color:var(--primary-gold);font-size:1.02rem;margin:.8rem 0 .2rem}
         .page-longue ol{color:var(--text-muted);padding-inline-start:1.3rem;line-height:1.6}
         .page-longue .rules-card a{color:var(--primary-gold)}
         .page-longue .rules-card a.cta-ecole{display:inline-block;margin:.5rem 0;padding:.8rem 1.3rem;border-radius:8px;background:#d4af37;color:#14100a;font-weight:bold;text-decoration:none}
         .code-promo{display:inline-block;font-size:1.7rem;font-weight:bold;letter-spacing:.12em;color:#f3d060;border:2px dashed #d4af37;border-radius:8px;padding:.4rem 1rem;margin:.3rem 0;user-select:all}
         .prix-noel{font-size:1.8rem;color:#f3d060;font-weight:bold}.prix-noel s{color:#cbd5e1;font-size:1.2rem;font-weight:normal;margin-inline-end:.6rem}
         [dir=rtl] .rules-card h2{border-left:0;padding-left:0;border-right:4px solid var(--primary-gold);padding-right:.5rem}
+[dir=rtl] .rules-card .ex-h2 {border-left:0;padding-left:0;border-right:4px solid var(--primary-gold);padding-right:.5rem}
         .table-defile{overflow-x:auto}
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body class="page-longue">
     <header>
-        <h1>Escuela de tarot: aprender a jugar al tarot, paso a paso</h1>
+        <h1 class="ex-h1" data-niv="1">Escuela del juego de tarot: aprender paso a paso</h1>
         
         <nav class="main-nav">
             <a href="index_es.html" class="">Inicio</a>
@@ -277,63 +303,63 @@
     
     </header>
     <main>
-<section class="rules-card"><h2>Aprender a jugar al tarot con una escuela dentro del juego</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Aprender a jugar al tarot con una escuela dentro del juego</div>
 <p>¿Quieres <strong>aprender a jugar al tarot</strong> sin descifrar un reglamento ni frenar a una mesa de veteranos? La <strong>Escuela de tarot</strong> de Tarot Gothique 2026 está hecha para eso. Se encuentra en el propio juego: lees una regla, la ves sobre el tapete y la aplicas en una mano real. Es gratis, sin apuesta ni fichas, y nada cuenta en tus estadísticas.</p>
 <p>Esta página reúne las dos mitades del <strong>aprendizaje del tarot</strong>: cómo funciona la Escuela y lo esencial de las <strong>reglas del tarot</strong> francés para 3, 4 y 5 jugadores.</p>
 <p><a class="cta-ecole" href="jouer/">Abrir la Escuela de tarot en el juego</a></p>
 </section>
-<section class="rules-card"><h2>Cómo funciona la Escuela de tarot</h2>
+<section class="rules-card"><h2 class="ex-h2" data-niv="2">Cómo funciona la Escuela del juego de tarot</h2>
 <p>En la pantalla de inicio del juego, toca la casilla «École». Te esperan tres actividades:</p>
 <ul><li><strong>El valor de las cartas</strong>: una lección animada sobre el tapete. El reparto, los Bouts, las figuras, las cartas bajas y el total de 91 puntos.</li><li><strong>Las partidas guiadas</strong>: once escenarios de una mano, con reparto y subasta preparados. Cinco en ataque, tres en defensa y tres con una mano débil o equilibrada.</li><li><strong>Las fichas prácticas</strong>: manos reales, una pregunta y la respuesta explicada cuando la pides.</li></ul>
 <p>Las lecciones y los bocadillos de la Escuela están redactados por ahora en francés. Esta página te ofrece las mismas bases en español para seguirlas con las cartas delante.</p>
 </section>
-<section class="rules-card"><h2>Una IA pedagógica que explica cada baza</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Una IA pedagógica que explica cada baza</div>
 <p>Durante una partida guiada, la carta recomendada parpadea en tu mano con su motivo en una frase. Sigues siendo libre: si juegas otra, un bocadillo explica qué cambia esa elección, por ejemplo puntos regalados o un Petit expuesto.</p>
 <p>Después de cada baza, el recuento es el del motor del juego. Cuando tu elección se aparta del consejo, la Escuela también puede mostrar qué habría dado la carta recomendada, con las demás cartas de la baza sin cambios. Esta IA se basa en reglas de juego precisas: no sustituye a un profesor, pero es paciente y está siempre disponible.</p>
 </section>
-<section class="rules-card"><h2>Las cartas del tarot francés</h2>
+<section class="rules-card"><h3 class="ex-h2" data-niv="2">Las cartas del juego de tarot francés</h3>
 <p>El <strong>tarot francés</strong> se juega con 78 cartas: cuatro palos de 14 cartas (del 1 al 10, más Sota, Caballero, Dama y Rey), 21 triunfos numerados y la Excusa. Tres cartas dominan el juego: el Petit (el 1 de triunfo), el 21 de triunfo y la Excusa. Son los <strong>Bouts</strong>, y su número fija los puntos necesarios.</p>
 <div class="table-defile"><table class="rules-table"><tr><th>Carta</th><th>Valor</th></tr><tr><td>Bout o Rey</td><td>4,5 puntos</td></tr><tr><td>Dama</td><td>3,5 puntos</td></tr><tr><td>Caballero</td><td>2,5 puntos</td></tr><tr><td>Sota</td><td>1,5 puntos</td></tr><tr><td>Cualquier otra carta</td><td>0,5 puntos</td></tr></table></div>
 </section>
-<section class="rules-card"><h2>El reparto y el perrillo</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">El reparto y el perrillo</div>
 <p>Parte de las cartas se aparta boca abajo: es el perrillo (<em>chien</em>). El número de cartas depende del número de jugadores.</p>
 <div class="table-defile"><table class="rules-table"><tr><th>Jugadores</th><th>Cartas por jugador</th><th>Perrillo</th></tr><tr><td>3</td><td>24</td><td>6</td></tr><tr><td>4</td><td>18</td><td>6</td></tr><tr><td>5</td><td>15</td><td>3</td></tr></table></div>
 </section>
-<section class="rules-card"><h2>La subasta y los contratos</h2>
+<section class="rules-card"><h4 class="ex-h2" data-niv="2">Pujas y contratos del juego de tarot</h4>
 <p>Cada jugador pasa o anuncia un contrato superior al anterior. Quien hace la oferta más alta se convierte en el tomador y juega contra la defensa.</p>
 <div class="table-defile"><table class="rules-table"><tr><th>Contrato</th><th>Perrillo</th><th>Multiplicador</th></tr><tr><td>Petite</td><td>Se muestra y lo toma el tomador</td><td>× 1</td></tr><tr><td>Garde</td><td>Se muestra y lo toma el tomador</td><td>× 2</td></tr><tr><td>Garde sans</td><td>Oculto, cuenta para el tomador</td><td>× 4</td></tr><tr><td>Garde contre</td><td>Oculto, cuenta para la defensa</td><td>× 6</td></tr></table></div>
 <p>En Petite y en Garde, el tomador añade el perrillo a su mano y descarta el mismo número de cartas: ni Rey ni Bout, y un triunfo solo si no tiene otra opción. Su descarte cuenta en sus puntos.</p>
 </section>
-<section class="rules-card"><h2>Jugar las bazas: asistir, fallar, superar</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Jugar las bazas: asistir, fallar, superar</div>
 <ul><li><strong>Asistir</strong> al palo pedido si lo tienes.</li><li>Si no, <strong>fallar</strong> con un triunfo.</li><li>Con triunfos, <strong>superar</strong> al más alto ya jugado siempre que sea posible.</li><li>Sin el palo ni triunfos, jugar la carta que prefieras.</li></ul>
 <p>El juego solo acepta cartas permitidas: una buena red de seguridad para empezar.</p>
 </section>
-<section class="rules-card"><h2>La Excusa, hasta la última baza</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">La Excusa, hasta la última baza</div>
 <p>La Excusa se juega casi cuando uno quiere, incluso teniendo el palo pedido. No gana la baza, pero se queda en el bando de quien la jugó, sin carta de intercambio en Tarot Gothique.</p>
 <p><strong>Cuidado con la última baza:</strong> jugada en ese momento, la Excusa pasa al bando que gana la baza. Guardarla demasiado puede costar un Bout y 4,5 puntos. Hay una sola excepción: el bando que ha ganado todas las demás bazas también gana esta al jugar la Excusa, y completa su chelem.</p>
 </section>
-<section class="rules-card"><h2>Contar los puntos</h2>
+<section class="rules-card"><h5 class="ex-h2" data-niv="2">Contar los puntos del juego de tarot en la Escuela</h5>
 <p>El tomador suma los puntos de sus bazas y de su descarte, y compara el total con su umbral.</p>
 <div class="table-defile"><table class="rules-table"><tr><th>Bouts ganados</th><th>Puntos necesarios</th></tr><tr><td>3</td><td>36</td></tr><tr><td>2</td><td>41</td></tr><tr><td>1</td><td>51</td></tr><tr><td>0</td><td>56</td></tr></table></div>
 <p>La mano vale (25 + diferencia con el umbral) × el multiplicador. Ejemplo con 4 jugadores: una Garde, 2 Bouts y 47 puntos. Hacían falta 41, la diferencia es 6, así que (25 + 6) × 2 = 62. Cada defensor pierde 62 puntos y el tomador gana 186.</p>
 </section>
-<section class="rules-card"><h2>Poignées, Petit au bout y chelem</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Poignées, Petit au bout y chelem</div>
 <ul><li><strong>Petit au bout</strong>: ganar la última baza con el Petit da 10 puntos, multiplicados por el contrato.</li><li><strong>Poignée</strong> (puñado): mostrar muchos triunfos antes de jugar. Simple 20 puntos, doble 30, triple 40. Con 4 jugadores hacen falta 10, 13 o 15 triunfos; con 3, 13, 15 o 18; con 5, 8, 10 o 13. La prima no se multiplica y es para el bando que gana la mano.</li><li><strong>Chelem</strong>: ganar todas las bazas. 400 puntos si se anuncia, 200 si no, y −200 si el anuncio fracasa.</li></ul>
 </section>
-<section class="rules-card"><h2>Tarot para 3, 4 o 5 jugadores: ¿cuál elegir?</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Tarot para 3, 4 o 5 jugadores: ¿cuál elegir?</div>
 <p><strong>Con 4 jugadores</strong>, la forma más clásica, el tomador se enfrenta a tres defensores: ideal para empezar. <strong>Con 3 jugadores</strong>, las manos de 24 cartas son largas y ricas en triunfos, y los contratos altos son más frecuentes.</p>
 <p><strong>Con 5 jugadores</strong>, el tomador llama a un Rey; quien lo tiene es su compañero secreto. El tomador marca dos partes y su compañero una. Si llama a un Rey que tiene él mismo, juega solo contra cuatro. En nuestro juego, el palo del Rey llamado está prohibido en la primera baza, salvo si se sale con ese Rey.</p>
 </section>
-<section class="rules-card"><h2>Cinco errores frecuentes al empezar</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Cinco errores frecuentes al empezar</div>
 <ul><li><strong>Tomar solo con Reyes.</strong> Sin triunfos te los fallan: mira primero tus Bouts y la longitud de tus triunfos.</li><li><strong>Olvidar contar los triunfos.</strong> Hay 21: seguirlos indica cuándo peligra el Petit.</li><li><strong>Sacar el Petit demasiado pronto.</strong> Cualquier triunfo superior lo captura y un Bout cambia de bando.</li><li><strong>Cargar una baza incierta.</strong> En defensa, da tus Damas y Reyes cuando tu bando esté seguro de ganar.</li><li><strong>Guardar la Excusa por costumbre.</strong> Antes de las últimas bazas, decide cuándo jugarla.</li></ul>
 </section>
-<section class="rules-card"><h2>Por dónde empezar el aprendizaje del tarot</h2>
+<section class="rules-card"><div class="ex-h2" data-niv="2">Por dónde empezar el aprendizaje del tarot</div>
 <ol><li>Mira la lección sobre el valor de las cartas.</li><li>Juega una partida guiada en ataque y otra en defensa.</li><li>Prueba una mano de 4 jugadores contra la IA, en modo sin conexión con otros jugadores.</li><li>Relee tus recuentos: ahí es donde se progresa más rápido.</li></ol>
 <p>Para <strong>jugar al tarot</strong> ahora mismo, abre el juego en tu navegador, sin instalar nada. También puedes tener a mano nuestras <a href="regles_es.html">reglas del tarot</a> completas o descubrir <a href="ia-tarot_es.html">la IA del juego</a>.</p>
 <p><a class="cta-ecole" href="jouer/">Abrir la Escuela de tarot en el juego</a></p>
 </section>
-<section class="rules-card"><h2>Preguntas frecuentes sobre la Escuela de tarot</h2>
-<h3>¿La Escuela de tarot es gratuita?</h3><p>Sí. Las lecciones y las partidas guiadas no cuestan fichas ni cuentan en las estadísticas.</p><h3>¿Cuánto se tarda en aprender a jugar al tarot?</h3><p>Las reglas básicas se entienden en unas pocas manos. Saber cuándo tomar y defender bien exige más práctica.</p><h3>¿Hay que instalar una aplicación?</h3><p>No. La Escuela se abre en el navegador, en ordenador, tableta o teléfono. Se necesita conexión a Internet.</p><h3>¿Se conserva siempre la Excusa?</h3><p>No: jugada en la última baza, pasa al bando que la gana, salvo en caso de chelem.</p>
+<section class="rules-card"><h6 class="ex-h2" data-niv="2">La Escuela del juego de tarot en preguntas</h6>
+<div class="ex-h3" data-niv="3">¿La Escuela de tarot es gratuita?</div><p>Sí. Las lecciones y las partidas guiadas no cuestan fichas ni cuentan en las estadísticas.</p><div class="ex-h3" data-niv="3">¿Cuánto se tarda en aprender a jugar al tarot?</div><p>Las reglas básicas se entienden en unas pocas manos. Saber cuándo tomar y defender bien exige más práctica.</p><div class="ex-h3" data-niv="3">¿Hay que instalar una aplicación?</div><p>No. La Escuela se abre en el navegador, en ordenador, tableta o teléfono. Se necesita conexión a Internet.</p><div class="ex-h3" data-niv="3">¿Se conserva siempre la Excusa?</div><p>No: jugada en la última baza, pasa al bando que la gana, salvo en caso de chelem.</p>
 </section>
 </main>
     <footer>

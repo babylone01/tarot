@@ -208,6 +208,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.78);
@@ -244,6 +252,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.6rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.6rem;
@@ -299,6 +314,12 @@
             margin: 0 0 0.3rem 0;
             text-shadow: 0 1px 3px rgba(0,0,0,0.8);
         }
+.top-description .ex-h2 {
+            color: #ffffff;
+            font-size: 1.25rem;
+            margin: 0 0 0.3rem 0;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+        }
         .top-description p {
             color: var(--text-muted);
             font-size: 0.92rem;
@@ -346,6 +367,11 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .feature-card h3 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.02rem;
+        }
+.feature-card .ex-h3 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.02rem;
@@ -410,7 +436,17 @@
             font-size: 1.12rem;
             margin: 0 0 0.45rem 0;
         }
+.content-card .ex-h2 {
+            color: var(--primary-gold);
+            font-size: 1.12rem;
+            margin: 0 0 0.45rem 0;
+        }
         .content-card h3 {
+            color: #ffffff;
+            font-size: 0.98rem;
+            margin: 0.7rem 0 0.25rem 0;
+        }
+.content-card .ex-h3 {
             color: #ffffff;
             font-size: 0.98rem;
             margin: 0.7rem 0 0.25rem 0;
@@ -464,6 +500,7 @@
         .video-facade:focus-visible { outline: 3px solid var(--primary-gold); outline-offset: 2px; }
         .teaser-faucheuse { border: 1px solid var(--primary-gold); box-shadow: 0 0 18px rgba(243, 208, 96, 0.25); }
         .teaser-faucheuse h2 { color: var(--primary-gold); }
+.teaser-faucheuse .ex-h2 { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -473,6 +510,7 @@
         /* Section « Télécharger » : une carte par plateforme. */
         .telechargement { width: 100%; max-width: 1170px; box-sizing: border-box; margin: 2rem auto; padding: 0 16px; text-align: center; }
         .telechargement > h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
+.telechargement > .ex-h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
         .telechargement > p { opacity: 0.85; margin-top: 0; }
         .plateformes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 1.2rem 0; }
         @media (max-width: 900px) { .plateformes { grid-template-columns: repeat(2, 1fr); } }
@@ -481,6 +519,7 @@
                       border: 1px solid rgba(212, 175, 55, 0.35); background: rgba(20, 16, 28, 0.85); color: inherit; }
         .plateforme svg { color: var(--primary-gold); }
         .plateforme h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
+.plateforme .ex-h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
         .plateforme p { margin: 0; font-size: 0.92rem; opacity: 0.85; flex-grow: 1; }
         .plateforme .bouton-plateforme { display: inline-block; margin-top: 0.4rem; padding: 0.6rem 1.2rem; border-radius: 30px; font-weight: 700;
                       text-decoration: none; background: var(--primary-gold); color: #14101c; }
@@ -490,11 +529,12 @@
         .plateforme .badge { margin-top: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 30px; border: 1px solid var(--primary-gold);
                       color: var(--primary-gold); font-size: 0.85rem; font-weight: 700; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>タロットを無料でオンライン対戦、3〜5人で</h1>
+        <h1 class="ex-h1" data-niv="1">ゴシックなタロットカードゲーム</h1>
         
         <nav class="main-nav">
             <a href="index_ja.html" class="active">ホーム</a>
@@ -525,12 +565,12 @@
     <main>
         
         <div class="top-description">
-            <h2>ブラウザ、Linux、Androidで遊べるオンラインタロットゲーム</h2>
+            <h2 class="ex-h2" data-niv="2">特別なゴシック・タロットカードゲーム</h2>
             <p>Android向けソーシャル・タロットゲーム「ゴシック・タロット2026」の公式サイトへようこそ。オンラインで他のプレイヤーと対戦したり、AIを相手にソロで練習したりできます。金の装飾が映えるゴシックな世界で、3人・4人・5人のフランス式タロットのルールに沿って遊べます。</p>
             <p>Android で、ブラウザで直接、または Linux でプレイ。リアルタイムのマルチプレイヤーテーブルに参加するか、他のプレイヤーがいなくてもソロでゲームを始められます。</p>
             <div class="cta-container"><a class="cta-button" href="jouer/">今すぐプレイ</a></div>
         </div>
-        <!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">クリスマスプレゼント – コード NOEL 2026</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Windows版が9.90 €から7.92 €に。トークンと特典パックが2倍、トーナメント1年間。2026年12月31日まで。</p><a class="cta-button" href="noel-2026_ja.html">クリスマス企画を見る</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">タロット学校</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">タロットの遊び方を一歩ずつ学習：アニメーションレッスン、ガイド付き対局、ルール解説。無料。</p><a class="cta-button" href="ecole-du-tarot_ja.html">タロット学校を見る</a></div></section><!-- ECOLE-NOEL:FIN -->
+        <!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><div class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">クリスマスプレゼント – コード NOEL 2026</div><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Windows版が9.90 €から7.92 €に。トークンと特典パックが2倍、トーナメント1年間。2026年12月31日まで。</p><a class="cta-button" href="noel-2026_ja.html">クリスマス企画を見る</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h3 class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">スクールで一人でも学べるタロットカードゲーム</h3><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">タロットの遊び方を一歩ずつ学習：アニメーションレッスン、ガイド付き対局、ルール解説。無料。</p><a class="cta-button" href="ecole-du-tarot_ja.html">タロット学校を見る</a></div></section><!-- ECOLE-NOEL:FIN -->
 <!-- LIENS-AXES:DEBUT --><nav class="liens-axes" style="text-align:center;line-height:2;margin:1rem 0"><a href="code-promo-jeu-de-tarot_ja.html" style="color:#f1dc8c">タロットゲームのプロモコード</a> &nbsp;·&nbsp; <a href="jeu-de-tarot-multijoueur-sans-pub_ja.html" style="color:#f1dc8c">広告なしマルチプレイのタロットゲーム</a> &nbsp;·&nbsp; <a href="offre-speciale-noel-jeu-de-tarot_ja.html" style="color:#f1dc8c">クリスマス特別オファー・タロットゲーム</a></nav><!-- LIENS-AXES:FIN -->
         <div class="media-row">
             <div class="media-item">
@@ -544,44 +584,44 @@
         </div>
         <div class="features-grid">
             <div class="feature-card">
-                <h3>オンラインゲームとソロ</h3>
+                <div class="ex-h3" data-niv="3">オンラインゲームとソロ</div>
                 <p>オンラインで他のタロットファンと対戦したり、AIを相手にソロで腕を磨いたりできます。</p>
             </div>
             <div class="feature-card">
-                <h3>ゴシックタロット</h3>
+                <div class="ex-h3" data-niv="3">ゴシックタロット</div>
                 <p>洗練されたゴールドのディテールを持つ、息を呑むほど美しいダークゴシックの世界観。</p>
             </div>
             <div class="feature-card">
-                <h3>カードゲームのルール</h3>
+                <div class="ex-h3" data-niv="3">カードゲームのルール</div>
                 <p>3人、4人、5人プレイ向けのフランス式タロットの全ルール、コントラクト、スコア計算をマスターしよう。</p>
             </div>
         </div>
         <section class="telechargement" id="telecharger">
-            <h2>Tarot Gothique 2026 をダウンロード：Android・Web・Linux・Windows</h2>
+            <div class="ex-h2" data-niv="2">Tarot Gothique 2026 をダウンロード：Android・Web・Linux・Windows</div>
             <p>プラットフォームを選んでください。同じタロットカードゲームを、AI相手にソロで、またはオンラインで他のプレイヤーと。</p>
             <div class="plateformes">
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M10 22a14 14 0 0 1 28 0z" fill="#3DDC84"/><line x1="15" y1="9" x2="18" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><line x1="33" y1="9" x2="30" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><circle cx="18.5" cy="17" r="1.8" fill="#ffffff"/><circle cx="29.5" cy="17" r="1.8" fill="#ffffff"/><rect x="10" y="24" width="28" height="15" rx="3" fill="#3DDC84"/><rect x="4" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="39.5" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="16" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/><rect x="27.5" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/></svg>
-                    <h3>Android</h3>
+                    <div class="ex-h3" data-niv="3">Android</div>
                     <p>スマートフォン・タブレット向けアプリ（Google Play で配信中）。</p>
                     <a class="bouton-plateforme" href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="8" ry="18"/><line x1="6" y1="24" x2="42" y2="24"/><path d="M9 15h30M9 33h30"/></svg>
-                    <h3>ブラウザ</h3>
+                    <div class="ex-h3" data-niv="3">ブラウザ</div>
                     <p>インストール不要で、今すぐオンラインでプレイ。</p>
                     <a class="bouton-plateforme" href="jouer/">今すぐプレイ</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><ellipse cx="24" cy="27" rx="12" ry="16" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="24" cy="30" rx="7.5" ry="11" fill="#ffffff"/><circle cx="24" cy="13" r="8" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="21" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><ellipse cx="27" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><circle cx="21.4" cy="12.5" r="0.9" fill="#1b1b1b"/><circle cx="26.6" cy="12.5" r="0.9" fill="#1b1b1b"/><path d="M20 16.2 24 19.6l4-3.4z" fill="#F9B21B"/><ellipse cx="16" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/><ellipse cx="32" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/></svg>
-                    <h3>Linux</h3>
+                    <div class="ex-h3" data-niv="3">Linux</div>
                     <p>64ビット Linux PC 向け .tar.gz アーカイブ（Ubuntu、Debian、Fedora など）。</p>
                     <a class="bouton-plateforme" href="https://github.com/babylone01/tarot/releases/download/v1.0.17-linux/tarot-gothique-1.0.17-linux-x64.tar.gz" rel="noopener">Linux 版をダウンロード</a>
                     <a class="lien-guide" href="linux_en.html">インストールガイド（英語）</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M4 11.5C9.5 8 15 8 22 11V23.5C15 20.5 9.5 20.5 4 24Z" fill="#F25022"/><path d="M24 11.8C30.5 14.8 37 14.6 44 10.6V23C37 27 30.5 27.2 24 24.3Z" fill="#7FBA00"/><path d="M4 26.5C9.5 23 15 23 22 26V38.5C15 35.5 9.5 35.5 4 39Z" fill="#00A4EF"/><path d="M24 26.8C30.5 29.8 37 29.6 44 25.6V38C37 42 30.5 42.2 24 39.3Z" fill="#FFB900"/></svg>
-                    <h3>Windows</h3>
+                    <div class="ex-h3" data-niv="3">Windows</div>
                     <p>Windows 10・11 向け PC 版。</p>
                     <a class="bouton-plateforme" href="windows.html">購入 – 9,90 €</a>
                 </div>
@@ -589,26 +629,26 @@
         </section>
         <div class="seo-content">
             <section class="content-card">
-                <h2>ゴシックタロットのカードゲームの遊び方</h2>
+                <div class="ex-h2" data-niv="2">ゴシックタロットのカードゲームの遊び方</div>
                 <p>ゴシック・タロットは<strong>伝統的なフランス式タロット</strong>に基づいています。78枚のカードを使い、各ラウンドのビッドの後、テイカーがトリックごとにディフェンス側と戦います。基本は数分で理解でき、対戦を重ねるほど奥深さがわかります。目標は、適切なタイミングで適切なカードを取り、コントラクトを達成することです。</p>
                 <p>点数はゲームが自動で計算し、各ラウンドの終わりにスコア表を表示します。計算ではなく戦略に集中できます。</p>
                 <p>カードの点数、Bout、各コントラクトに必要な得点は<a href="regles_ja.html">フランス式タロットの全ルール</a>のページで詳しく解説しています。</p>
             </section>
 
             <section class="content-card">
-                <h2>3人・4人・5人で遊ぶタロットカードゲーム</h2>
+                <div class="ex-h2" data-niv="2">3人・4人・5人で遊ぶタロットカードゲーム</div>
                 <ul>
                     <li><strong>3人プレイ：</strong> 全員が自分のために戦うスピーディーな対戦。各プレイヤーに24枚が配られ、6枚が犬（チアン）になります。</li>
                     <li><strong>4人プレイ：</strong> 基本となる形式。1人18枚、犬は6枚で、1人のテイカーが3人のディフェンスに挑みます。</li>
                     <li><strong>5人プレイ：</strong> 各プレイヤーに15枚、犬は3枚です。テイカーがキングを1枚指名します。そのキングを持つプレイヤーがそのラウンドの秘密のパートナーとなり、他のプレイヤーは指名されたキングが出る前にその正体を見抜かなければなりません。</li>
                 </ul>
                 <p>人数にかかわらず、テイカーは獲得したBout（プチ、21、エキューズ）の数に応じた点数を取る必要があります。Boutなしで56点、1つで51点、2つで41点、3つすべてで36点です。空いた席はAIが担当するので、1人でも3人・4人・5人の対局を遊べます。</p>
-                <h3>ゴシックタロットの独自ルール</h3>
+                <div class="ex-h3" data-niv="3">ゴシックタロットの独自ルール</div>
                 <p>ゴシック・タロットでは、指名されたキングに特別なルールがあります。最初のトリックでは、そのスートはキング自身でしかリードできません。詳しくはゲームのルールで解説しています。</p>
             </section>
 
             <section class="content-card">
-                <h2>モバイルゲーム：ソロでもマルチでも遊べる無料のAndroidアプリ</h2>
+                <h4 class="ex-h2" data-niv="2">Androidアプリのタロットカードゲーム</h4>
                 <p>まずはAIとのソロプレイで自分のペースでルールを覚え、その後リアルタイムのマルチプレイ卓で他のタロットファンと対戦しましょう。</p>
                 <p><strong>ダウンロードもプレイも無料</strong>です。AIとのオフライン対戦は費用がかからず、オンラインのテーブルではゲーム内で獲得したチップを使います。チップやカスタマイズ用アイテム（カードの裏面、テーブルマット）は任意のアプリ内課金でも提供しています。広告は控えめで、対戦中に表示されることはありません。アプリとこのサイトは15か国語に対応しています。</p>
             
@@ -616,18 +656,18 @@
             </section>
 
             <section class="content-card">
-                <h2>ゴシックタロット：唯一無二のビデオゲームの世界</h2>
+                <div class="ex-h2" data-niv="2">ゴシックタロット：唯一無二のビデオゲームの世界</div>
                 <p>没入感のあるゲームテーブル、金の装飾が施されたカード、大聖堂の背景。ゴシック・タロット2026は、仲間内で遊ぶ本来のルールに忠実なタロットを、強いビジュアルとともに届けるためにCyril Darbostが設計・開発しました。</p>
                 <p>ゲームテーブルや画面は<a href="galerie_ja.html">ゲームのスクリーンショット・ギャラリー</a>で、プロジェクトの背景は<a href="apropos_ja.html">概要とよくある質問</a>のページでご覧いただけます。</p>
             </section>
 
             <section class="content-card wide teaser-faucheuse">
-                <h2>サプライズ：死神の占い</h2>
+                <h5 class="ex-h2" data-niv="2">占いもできるタロットカードゲーム</h5>
                 <p>オンライン対戦で<strong>1位</strong>になると、死神の占いが見られます。この秘密は勝者だけのものです。<a href="divination-faucheuse_ja.html">ネタバレなしで詳しく見る</a></p>
             </section>
 
             <section class="content-card wide">
-                <h2>あなたの打ち筋を覚えるカードゲームAI</h2>
+                <h6 class="ex-h2" data-niv="2">完璧にプレイするタロットカードゲームのAI</h6>
                 <p>ゴシック・タロットでは、卓の空いた席を人工知能が担当します。ビッドを行い、5人戦ではキングを指名し、カードを出し、人間のプレイヤーと同じように点数を数えます。ルール違反の手は決して打ちません。</p>
                 <ul>
                     <li><strong>ディールの記憶：</strong> 出たカードをすべて覚え、各プレイヤーに欠けているスートを記録し、切り札がなくなったプレイヤーを把握します。</li>
@@ -640,14 +680,14 @@
             </section>
 
             <section class="content-card wide">
-                <h2>タロットゲームに関するよくある質問</h2>
-                <h3>ゴシック・タロットは無料ですか？</h3>
+                <div class="ex-h2" data-niv="2">タロットゲームに関するよくある質問</div>
+                <div class="ex-h3" data-niv="3">ゴシック・タロットは無料ですか？</div>
                 <p>はい、ダウンロードもプレイも無料です。AIとのオフライン対戦は無料で、オンラインのテーブルではゲーム内で獲得したチップを使います。チップやカスタマイズ用アイテムは任意のアプリ内課金でも提供しています。広告は控えめで、対戦を中断することはありません。</p>
-                <h3>AI相手に1人でタロットを遊べますか？</h3>
+                <div class="ex-h3" data-niv="3">AI相手に1人でタロットを遊べますか？</div>
                 <p>はい。ソロモードではAIと対戦できます。ルールを覚えたり、友達との対戦の合間に練習したりするのに最適です。</p>
-                <h3>タロットは何人で遊びますか？</h3>
+                <div class="ex-h3" data-niv="3">タロットは何人で遊びますか？</div>
                 <p>3人、4人、5人の定番3形式に対応しています。5人プレイでは、テイカーがキングを指名して秘密のパートナーを決めます。</p>
-                <h3>このモバイルゲームはどの端末で遊べますか？</h3>
+                <div class="ex-h3" data-niv="3">このモバイルゲームはどの端末で遊べますか？</div>
                 <p>Tarot Gothique 2026 は <strong>Android</strong>（スマートフォン・タブレット、<a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a> から）、<a href="jouer/">ウェブブラウザ</a>上で直接、そして <a href="linux_en.html">Linux</a> でプレイできます。Windows 専用に設計された版も購入できます。ゲームとこのサイトは15言語に対応しています。</p>
             </section>
         </div>

@@ -177,6 +177,14 @@
     </script>
 
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -211,6 +219,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -259,6 +274,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -329,6 +351,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -347,12 +370,13 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 
     <header>
-        <h1>L&#x27;IA du jeu de tarot gothique : un adversaire qui retient votre jeu</h1>
+        <h1 class="ex-h1" data-niv="1">L'IA du jeu de tarot gothique</h1>
         <nav class="main-nav">
             <a href="./">Jeu de tarot</a>
             <a href="regles.html">Règles du Tarot</a>
@@ -389,7 +413,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Ce qui fait la force de l&#x27;IA de ce jeu de cartes</h2>
+            <h2 class="ex-h2" data-niv="2">La force de l'IA du jeu de tarot</h2>
             <ul>
                 <li><strong>Zéro coup illégal :</strong> chaque carte jouée respecte les règles du tarot.</li>
                 <li><strong>Des enchères réfléchies :</strong> elle juge sa main comme un joueur confirmé avant de prendre.</li>
@@ -404,18 +428,18 @@
         </div>
 
         <div class="info-card">
-            <h2>Un joueur qui respecte toujours les règles</h2>
+            <div class="ex-h2" data-niv="2">Un joueur qui respecte toujours les règles</div>
             <p>Avant chaque coup, l&#x27;IA ne retient que les cartes que la règle autorise : <strong>fournir la couleur demandée</strong>, <strong>couper</strong> à défaut, <strong>monter à l&#x27;atout</strong> quand c&#x27;est obligatoire. Elle ne joue donc jamais un coup interdit, et une partie contre elle se déroule exactement comme autour d&#x27;une vraie table.</p>
         </div>
 
         <div class="info-card">
-            <h2>Des enchères réfléchies</h2>
+            <h3 class="ex-h2" data-niv="2">Des enchères de jeu de tarot réfléchies</h3>
             <p>Pour décider de prendre, l&#x27;IA examine sa main comme un joueur confirmé : ses <strong>bouts</strong>, la <strong>longueur et la force de ses atouts</strong>, ses <strong>rois et ses dames</strong>, ses <strong>couleurs longues</strong>, ses <strong>coupes et singletons</strong>. Elle en tire le contrat adapté, de la petite à la garde contre, ou elle passe.</p>
             <p>Elle se méfie aussi d&#x27;un <strong>Petit mal protégé</strong> : avec trop peu d&#x27;atouts pour le défendre, il risque d&#x27;être pris, et l&#x27;IA en tient compte avant de s&#x27;engager.</p>
         </div>
 
         <div class="info-card">
-            <h2>L&#x27;appel du roi et l&#x27;écart d&#x27;un joueur expérimenté</h2>
+            <div class="ex-h2" data-niv="2">L&#x27;appel du roi et l&#x27;écart d&#x27;un joueur expérimenté</div>
             <p>À 5 joueurs, l&#x27;IA preneuse <strong>appelle le roi de sa couleur la plus longue</strong> qu&#x27;elle ne détient pas : elle s&#x27;appuie sur sa force et oblige les autres à couper dans cette couleur. Elle ne s&#x27;appelle elle-même qu&#x27;en dernier recours. Pour l&#x27;écart, elle procède ainsi :</p>
             <ul>
                 <li><strong>Des coupes préparées :</strong> elle écarte d&#x27;abord ses couleurs les plus courtes pour se créer des coupes.</li>
@@ -426,7 +450,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Une mémoire complète de la donne</h2>
+            <h4 class="ex-h2" data-niv="2">Une IA de jeu de tarot à la mémoire complète</h4>
             <p>Pendant chaque donne, l&#x27;IA tient à jour ce qu&#x27;un très bon joueur garde en tête. Tout est remis à zéro à la donne suivante.</p>
             <ul>
                 <li><strong>Les cartes tombées :</strong> toutes les cartes jouées depuis le premier pli. Elle sait ainsi quelles cartes de chaque couleur sont encore cachées, et reconnaît une <strong>carte maîtresse</strong>.</li>
@@ -439,7 +463,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Des probabilités à chaque pli</h2>
+            <div class="ex-h2" data-niv="2">Des probabilités à chaque pli</div>
             <p>Grâce à sa mémoire, l&#x27;IA calcule avant de jouer :</p>
             <ul>
                 <li><strong>Le risque de coupe :</strong> un joueur qui n&#x27;a plus la couleur mais garde de l&#x27;atout coupera ; sinon, l&#x27;IA estime la probabilité qu&#x27;il n&#x27;ait aucune des cartes encore cachées, en tenant compte de sa tendance à couper.</li>
@@ -449,7 +473,7 @@
         </div>
 
         <div class="info-card">
-            <h2>La maîtrise du Petit</h2>
+            <div class="ex-h2" data-niv="2">La maîtrise du Petit</div>
             <ul>
                 <li><strong>Avec une main riche en atouts :</strong> elle garde le Petit pour le <strong>dernier pli</strong>, à condition que son calcul lui donne de bonnes chances : elle compare ses atouts à ceux encore cachés chez les adversaires.</li>
                 <li><strong>Avec peu d&#x27;atouts, ou si le risque grandit :</strong> elle <strong>sauve le Petit</strong> dès que possible, en le glissant dans un pli sûr.</li>
@@ -458,7 +482,7 @@
         </div>
 
         <div class="info-card">
-            <h2>Une IA qui apprend vos habitudes</h2>
+            <h5 class="ex-h2" data-niv="2">Une IA de jeu de tarot qui apprend vos habitudes</h5>
             <p>D&#x27;une donne à l&#x27;autre, l&#x27;IA observe la façon de jouer de chaque joueur et en dresse un profil, rangé selon le rôle tenu : preneur, défense ou partenaire.</p>
             <p>Elle complète ce suivi par un <strong>profil d&#x27;ensemble</strong> de chaque joueur : fréquence de prise, contrat préféré, agressivité, tendance à couper, taux de réussite.</p>
             <p>Une habitude ne compte qu&#x27;une fois <strong>observée assez souvent</strong>, et les occasions <strong>récentes pèsent davantage</strong> : un joueur qui change de style est vite relu, sans qu&#x27;une seule partie suffise à le cataloguer.</p>
@@ -480,13 +504,13 @@
         </div>
 
         <div class="info-card">
-            <h2>Un facteur humain de 7 % sur les cartes neutres</h2>
+            <div class="ex-h2" data-niv="2">Un facteur humain de 7 % sur les cartes neutres</div>
             <p>Une IA qui joue toujours le coup parfait est prévisible et peu agréable à affronter. Dans <strong>environ 7 % de ses décisions</strong>, l&#x27;IA de Tarot Gothique joue donc une autre petite carte que la meilleure, comme le ferait un joueur humain.</p>
             <p>Ce facteur humain ne concerne que des <strong>cartes neutres</strong> : <strong>jamais</strong> une carte à points, un atout, le Petit ni l&#x27;Excuse, et jamais un coup qui changerait le gagnant du pli. L&#x27;IA varie son jeu sans jamais offrir de points à ses adversaires.</p>
         </div>
 
         <div class="info-card">
-            <h2>Un niveau adapté en tournoi</h2>
+            <div class="ex-h2" data-niv="2">Un niveau adapté en tournoi</div>
             <p>En dehors du tournoi, l&#x27;IA joue à pleine force, avec son seul facteur humain de 7 %. Dans le <strong>tournoi du week-end</strong>, le niveau des bots dépend de la catégorie du joueur, attribuée par le serveur selon son <strong>taux de victoire</strong>.</p>
             <div class="table-defile"><table>
                 <tr><th scope="col">Catégorie</th><th scope="col">Attribution</th><th scope="col">Coups joués au hasard par les bots de la table</th></tr>
@@ -498,14 +522,14 @@
         </div>
 
         <div class="info-card">
-            <h2>Questions fréquentes sur l&#x27;IA</h2>
-            <h3>Peut-on jouer au tarot seul contre l&#x27;ordinateur ?</h3>
+            <h6 class="ex-h2" data-niv="2">L'IA du jeu de tarot en questions</h6>
+            <div class="ex-h3" data-niv="3">Peut-on jouer au tarot seul contre l&#x27;ordinateur ?</div>
             <p>Oui. Les places libres sont tenues par l&#x27;IA : vous pouvez jouer une partie complète de tarot à 3, 4 ou 5 en solo, sur smartphone ou tablette Android.</p>
-            <h3>L&#x27;IA voit-elle mes cartes ?</h3>
+            <div class="ex-h3" data-niv="3">L&#x27;IA voit-elle mes cartes ?</div>
             <p>Non. Elle ne connaît que sa propre main et les cartes visibles de tous ; ses déductions viennent des plis joués, comme pour un joueur humain.</p>
-            <h3>L&#x27;IA s&#x27;adapte-t-elle à mon niveau ?</h3>
+            <div class="ex-h3" data-niv="3">L&#x27;IA s&#x27;adapte-t-elle à mon niveau ?</div>
             <p>En tournoi, oui : le niveau des bots dépend de votre catégorie, calculée à partir de votre taux de victoire. Hors tournoi, l&#x27;IA joue à pleine force, avec environ 7 % de coups volontairement imparfaits.</p>
-            <h3>Mes habitudes de jeu sont-elles envoyées sur Internet ?</h3>
+            <div class="ex-h3" data-niv="3">Mes habitudes de jeu sont-elles envoyées sur Internet ?</div>
             <p>Non. Le profil de vos habitudes reste sur votre appareil. Seuls vos nombres de manches jouées et gagnées partent au serveur, pour fixer votre catégorie de tournoi.</p>
         </div>
 

@@ -162,6 +162,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -196,6 +204,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -244,6 +259,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -314,6 +336,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -322,11 +345,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>关于哥特塔罗纸牌游戏</h1>
+        <h1 class="ex-h1" data-niv="1">关于哥特塔罗纸牌游戏</h1>
         
         <nav class="main-nav">
             <a href="index_zh.html" class="">首页</a>
@@ -357,7 +381,7 @@
     <main>
 
         <div class="info-card">
-            <h2>哥特塔罗 2026 项目</h2>
+            <h2 class="ex-h2" data-niv="2">塔罗纸牌游戏项目 Tarot Gothique 2026</h2>
             <p>由<strong>Cyril Darbost</strong>构思、开发并发行的<strong>哥特塔罗2026</strong>，旨在打造一款视觉风格鲜明、暗黑且精致的传统卡牌游戏，并确保在手机和平板上拥有出色的技术表现。</p>
             <figure class="section-photo"><picture><source srcset="jeux-video.webp" type="image/webp"><img src="jeux-video.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="哥特塔罗电子游戏：死神用镰刀斩断一张牌"></picture><figcaption>哥特塔罗电子游戏：死神用镰刀斩断一张牌</figcaption></figure>
             <p>本项目结合了流畅的人机对战引擎、实时多人联机系统以及为塔罗爱好者打造的沉浸式体验。</p>
@@ -365,28 +389,28 @@
         </div>
 
         <div class="info-card">
-            <h2>开发者与发行方</h2>
+            <h3 class="ex-h2" data-niv="2">塔罗纸牌游戏的作者</h3>
             <p>哥特塔罗2026由Cyril Darbost独立创作、开发和发行。如有问题、建议或错误反馈，请联系<a href="mailto:babylone.ch@gmail.com">babylone.ch@gmail.com</a>或<a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>。</p>
         </div>
 
         <div class="info-card">
-            <h2>为稳定性打造的手机游戏应用</h2>
+            <h4 class="ex-h2" data-niv="2">注重稳定性的手机塔罗纸牌游戏</h4>
             <p>哥特塔罗2026采用Flutter开发，并使用Supabase管理账号、分数和实时多人牌桌。应用可在Android手机和平板上运行，支持15种语言，已在Google Play上架。</p>
         </div>
 
 
         <div class="info-card">
-            <h2>常见问题 (FAQ)</h2>
-            <h3>应用是免费的吗？</h3>
+            <h5 class="ex-h2" data-niv="2">哥特塔罗纸牌游戏常见问题</h5>
+            <div class="ex-h3" data-niv="3">应用是免费的吗？</div>
             <p>是的，可免费下载、免费游玩。在线牌桌使用在游戏中赢得的筹码；筹码和个性化物品也以可选的应用内购买形式提供。</p>
-            <h3>可以在哪些设备上玩？</h3>
+            <div class="ex-h3" data-niv="3">可以在哪些设备上玩？</div>
             <p>Tarot Gothique 2026 可在 <strong>Android</strong>（手机和平板，通过 <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>）、直接<a href="jouer/">在网页浏览器中</a>以及 <a href="linux_en.html">Linux</a> 上游玩；Windows 电脑版现已推出（9,90 €）。游戏和本网站支持15种语言。</p>
-            <h3>如何联系开发者？</h3>
+            <div class="ex-h3" data-niv="3">如何联系开发者？</div>
             <p>请发送邮件至Cyril Darbost：<a href="mailto:babylone.ch@gmail.com">babylone.ch@gmail.com</a> 或 <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>。您也可以在社区Discord服务器上与其他玩家交流。</p>
         </div>
 
         <div class="info-card">
-            <h2>致谢与音乐版权</h2>
+            <h6 class="ex-h2" data-niv="2">塔罗纸牌游戏的音乐</h6>
             <p>应用中的音乐由Alex-Productions创作：</p>
             <ul>
                 <li><strong>《Slice》</strong>——欢迎界面音乐。来源：<a href="https://onsound.eu" target="_blank" rel="noopener">onsound.eu</a>。</li>

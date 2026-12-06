@@ -173,6 +173,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -207,6 +215,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -255,6 +270,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -325,6 +347,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -343,11 +366,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>মৃত্যুদূতের ভবিষ্যদ্বাণী: বিজয়ীর গোপন পুরস্কার</h1>
+<h1 class="ex-h1" data-niv="1">মৃত্যুদূতের ভবিষ্যদ্বাণী, ট্যারো কার্ড গেমের চমক</h1>
 <nav class="main-nav">
 <a class="" href="index_bn.html">হোম / খেলা</a>
 <a class="" href="regles_bn.html">ট্যারোর নিয়ম</a>
@@ -380,7 +404,7 @@
 <p>এখানে আমরা সব ফাঁস করব না: চমকটাই খেলার অংশ। এটি অনুভব করার সুযোগ পেতে যা জানা দরকার, শুধু তা-ই রইল।</p>
 </div>
 <div class="info-card">
-<h2>মূল কথা</h2>
+<h2 class="ex-h2" data-niv="2">ট্যারো কার্ড গেমের ভবিষ্যদ্বাণী সংক্ষেপে</h2>
 <ul>
 <li><strong>শুধু বিজয়ীর জন্য:</strong> চূড়ান্ত মোটে <strong>প্রথম</strong> হওয়া খেলোয়াড়ই এর অধিকারী।</li>
 <li><strong>শুধু অনলাইনে:</strong> এটি মেলে ৩ থেকে ৫ জনের অনলাইন মাল্টিপ্লেয়ার টেবিলে বা টুর্নামেন্টে।</li>
@@ -391,7 +415,7 @@
             <figure class="section-photo"><picture><source srcset="gaming.webp" type="image/webp"><img src="gaming.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="গথিক ট্যারো: মৃত্যুদূতের ভূগর্ভস্থ কক্ষ, খেলার শেষের ভবিষ্যৎবাণীর স্থান"></picture><figcaption>গথিক ট্যারো: মৃত্যুদূতের ভূগর্ভস্থ কক্ষ, খেলার শেষের ভবিষ্যৎবাণীর স্থান</figcaption></figure>
 </div>
 <div class="info-card">
-<h2>মৃত্যুদূতের পাঠ কীভাবে আনলক করবেন?</h2>
+<h3 class="ex-h2" data-niv="2">গথিক ট্যারো কার্ড গেমের ভবিষ্যদ্বাণী খুলুন</h3>
 <p>শর্তটা বলা সহজ, পূরণ করা অনেক কঠিন:</p>
 <ul>
 <li>৩, ৪ বা ৫ জনের <strong>অনলাইন খেলায়</strong> বা টুর্নামেন্টে <strong>যোগ দিন</strong>। AI-এর বিরুদ্ধে অফলাইন খেলায় ভবিষ্যদ্বাণী মেলে না।</li>
@@ -401,28 +425,28 @@
 <p>অন্যভাবে বললে, আপনাকে আসল প্রতিপক্ষদের হারাতে হবে। সুযোগ সর্বোচ্চ করতে অনলাইনে খেলার আগে <a href="regles_bn.html">ট্যারোর সম্পূর্ণ নিয়ম</a> ঝালিয়ে নিন এবং <a href="ia-tarot_bn.html">খেলার AI</a>-এর বিরুদ্ধে অনুশীলন করুন।</p>
 </div>
 <div class="info-card">
-<h2>জিতলে কী হয়?</h2>
+<h4 class="ex-h2" data-niv="2">ট্যারো কার্ড গেম জিতে ভবিষ্যদ্বাণী দেখুন</h4>
 <p>সেটা আমরা গোপন রাখছি। শুধু এটুকু বলি, মৃত্যুদূত কেবল অভিনন্দন জানায় না: সে তার রাজ্যের দরজা খোলে এবং সময় নিয়ে <strong>ট্যারো আর্কানায় আপনার নিয়তি পড়ে</strong>।</p>
             <figure class="section-photo"><picture><source srcset="tarot-gothique.webp" type="image/webp"><img src="tarot-gothique.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="গথিক ট্যারো: মৃত্যুদূতের পাঠে বেছে নেওয়া তিনটি উল্টো তাস"></picture><figcaption>গথিক ট্যারো: মৃত্যুদূতের পাঠে বেছে নেওয়া তিনটি উল্টো তাস</figcaption></figure>
 <p>মুহূর্তটি খেলার অন্ধকার জগতে এক সত্যিকারের গথিক মঞ্চায়ন হিসেবে সাজানো হয়েছে। তাসগুলো আপনাকে কী বলে, তা শুধু আপনিই জানবেন।</p>
 </div>
 <div class="info-card">
-<h2>আরও ব্যক্তিগত ভবিষ্যদ্বাণী</h2>
+<div class="ex-h2" data-niv="2">আরও ব্যক্তিগত ভবিষ্যদ্বাণী</div>
 <p>আপনার প্রোফাইলের <strong>ভাগ্য-গণনার ট্যারো</strong> অংশে চাইলে ব্যক্তিগত ভবিষ্যদ্বাণীর জন্য কিছু নিজস্ব তথ্য দিতে পারেন। এগুলো ঐচ্ছিক এবং <strong>আপনার ফোনেই থাকে</strong>: অনলাইনে পাঠানো হয় না।</p>
 </div>
 <div class="info-card">
-<h2>হাসিমুখে উপভোগ করার মতো এক চমক</h2>
+<h5 class="ex-h2" data-niv="2">হাসিমুখে খেলার ট্যারো কার্ড গেম</h5>
 <p>মৃত্যুদূতের ভবিষ্যদ্বাণী একটি <strong>বিনোদন</strong>, যা খেলার আবহকে আরও বিস্তৃত করে। এর ভবিষ্যদ্বাণীর কোনো বাস্তব মূল্য নেই এবং প্রেম, অর্থ বা স্বাস্থ্য, কোনো বিষয়েই পরামর্শের বিকল্প নয়।</p>
 </div>
 <div class="info-card">
-<h2>মৃত্যুদূতের ভবিষ্যদ্বাণী সম্পর্কে সাধারণ প্রশ্ন</h2>
-<h3>AI-এর বিরুদ্ধে একা খেলে কি মৃত্যুদূতের পাঠ পেতে পারি?</h3>
+<h6 class="ex-h2" data-niv="2">ট্যারো কার্ড গেমের মৃত্যুদূত নিয়ে প্রশ্ন</h6>
+<div class="ex-h3" data-niv="3">AI-এর বিরুদ্ধে একা খেলে কি মৃত্যুদূতের পাঠ পেতে পারি?</div>
 <p>না। ভবিষ্যদ্বাণী ৩ থেকে ৫ জনের অনলাইন খেলা বা টুর্নামেন্টের বিজয়ীর জন্য সংরক্ষিত। অফলাইন খেলা অনুশীলনের জন্য।</p>
-<h3>আমাকে কি প্রতিটি দান জিততে হবে?</h3>
+<div class="ex-h3" data-niv="3">আমাকে কি প্রতিটি দান জিততে হবে?</div>
 <p>না। শুধু খেলার চূড়ান্ত মোটের র‍্যাঙ্কিং গুরুত্বপূর্ণ: আপনাকে প্রথম হতে হবে।</p>
-<h3>মৃত্যুদূতের ভবিষ্যদ্বাণীর জন্য কি টাকা লাগে?</h3>
+<div class="ex-h3" data-niv="3">মৃত্যুদূতের ভবিষ্যদ্বাণীর জন্য কি টাকা লাগে?</div>
 <p>না। এটি <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" target="_blank">Google Play</a>-তে পাওয়া গথিক ট্যারো ২০২৬-এর অংশ।</p>
-<h3>আমার প্রোফাইলের তথ্য কি শেয়ার করা হয়?</h3>
+<div class="ex-h3" data-niv="3">আমার প্রোফাইলের তথ্য কি শেয়ার করা হয়?</div>
 <p>না। ভাগ্য-গণনার ট্যারো অংশের ঐচ্ছিক তথ্য আপনার ফোনে সংরক্ষিত থাকে।</p>
 </div>
 <div class="info-card">

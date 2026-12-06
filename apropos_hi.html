@@ -159,6 +159,14 @@
     }
     </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -193,6 +201,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -241,6 +256,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -311,6 +333,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -319,11 +342,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>गॉथिक टैरो कार्ड गेम के बारे में</h1>
+<h1 class="ex-h1" data-niv="1">गॉथिक टैरो कार्ड गेम के बारे में</h1>
 <nav class="main-nav">
 <a class="" href="index_hi.html">होम / गेम</a>
 <a class="" href="regles_hi.html">टैरो के नियम</a>
@@ -351,31 +375,31 @@
 </header>
 <main>
 <div class="info-card">
-<h2>गॉथिक टैरो 2026 प्रोजेक्ट</h2>
+<h2 class="ex-h2" data-niv="2">टैरो कार्ड गेम प्रोजेक्ट Tarot Gothique 2026</h2>
 <p><strong>Cyril Darbost</strong> द्वारा डिज़ाइन, विकसित और प्रकाशित <strong>गॉथिक टैरो 2026</strong> का जन्म एक ऐसा पारंपरिक कार्ड गेम पेश करने की इच्छा से हुआ जिसकी दृश्य पहचान मज़बूत, गहरी और निखरी हुई हो, और जो स्मार्टफ़ोन और टैबलेट पर बेदाग़ तकनीकी प्रदर्शन भी दे।</p>
             <figure class="section-photo"><picture><source srcset="jeux-video.webp" type="image/webp"><img src="jeux-video.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="गॉथिक टैरो वीडियो गेम: मृत्यु देवता अपनी दरांती से एक पत्ता काटते हुए"></picture><figcaption>गॉथिक टैरो वीडियो गेम: मृत्यु देवता अपनी दरांती से एक पत्ता काटते हुए</figcaption></figure>
 <p>यह प्रोजेक्ट आर्टिफ़िशियल इंटेलिजेंस के ख़िलाफ़ एक सहज सोलो गेम इंजन, एक रियल-टाइम मल्टीप्लेयर सिस्टम और टैरो प्रेमियों के लिए बनाए गए डूबा देने वाले उपयोगकर्ता अनुभव को जोड़ता है।</p>
 <p><strong>Tarot 2026</strong> Android के लिए एक सोशल टैरो गेम है: स्मार्टफ़ोन और टैबलेट के लिए एक <strong>Android मोबाइल ऐप</strong>, जो <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" target="_blank">Google Play</a> पर मुफ़्त उपलब्ध है।</p>
 </div>
 <div class="info-card">
-<h2>निर्माता और प्रकाशक</h2>
+<h3 class="ex-h2" data-niv="2">टैरो कार्ड गेम के निर्माता</h3>
 <p>गॉथिक टैरो 2026 पूरी तरह Cyril Darbost द्वारा बनाया, विकसित और प्रकाशित किया गया है। किसी भी सवाल, सुझाव या बग रिपोर्ट के लिए: <a href="mailto:babylone.ch@gmail.com">babylone.ch@gmail.com</a> या <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>।</p>
 </div>
 <div class="info-card">
-<h2>स्थिरता के लिए बना मोबाइल गेम ऐप</h2>
+<h4 class="ex-h2" data-niv="2">स्थिरता के लिए बना मोबाइल टैरो कार्ड गेम</h4>
 <p>गॉथिक टैरो 2026 Flutter से बना है और खातों, स्कोर और रियल-टाइम मल्टीप्लेयर टेबल के लिए Supabase पर निर्भर है। ऐप Android स्मार्टफ़ोन और टैबलेट पर चलता है, पंद्रह भाषाएँ देता है और Google Play पर उपलब्ध है।</p>
 </div>
 <div class="info-card">
-<h2>अक्सर पूछे जाने वाले सवाल (FAQ)</h2>
-<h3>क्या ऐप मुफ़्त है?</h3>
+<h5 class="ex-h2" data-niv="2">गॉथिक टैरो कार्ड गेम FAQ</h5>
+<div class="ex-h3" data-niv="3">क्या ऐप मुफ़्त है?</div>
 <p>हाँ, इसे डाउनलोड करना और खेलना मुफ़्त है। ऑनलाइन टेबल पर खेलकर कमाए गए चिप्स इस्तेमाल होते हैं; चिप्स और कस्टमाइज़ेशन आइटम वैकल्पिक इन-ऐप ख़रीदारी के रूप में भी उपलब्ध हैं।</p>
-<h3>मैं किन डिवाइस पर खेल सकता/सकती हूँ?</h3>
+<div class="ex-h3" data-niv="3">मैं किन डिवाइस पर खेल सकता/सकती हूँ?</div>
 <p>Tarot Gothique 2026 <strong>Android</strong> (<a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a> के ज़रिए स्मार्टफ़ोन और टैबलेट), सीधे <a href="jouer/">वेब ब्राउज़र में</a> और <a href="linux_en.html">Linux</a> पर खेला जा सकता है; Windows PC संस्करण उपलब्ध है (9,90 €)। यह गेम और यह साइट 15 भाषाओं में उपलब्ध हैं।</p>
-<h3>मैं डेवलपर से कैसे संपर्क करूँ?</h3>
+<div class="ex-h3" data-niv="3">मैं डेवलपर से कैसे संपर्क करूँ?</div>
 <p>Cyril Darbost को लिखें: <a href="mailto:babylone.ch@gmail.com">babylone.ch@gmail.com</a> या <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>। आप समुदाय के Discord सर्वर पर दूसरे खिलाड़ियों से बात भी कर सकते हैं।</p>
 </div>
 <div class="info-card">
-<h2>आभार और संगीत श्रेय</h2>
+<h6 class="ex-h2" data-niv="2">टैरो कार्ड गेम का संगीत</h6>
 <p>ऐप का संगीत Alex-Productions ने रचा है:</p>
 <ul>
 <li><strong>“Slice”</strong> – स्वागत संगीत। स्रोत: <a href="https://onsound.eu" rel="noopener" target="_blank">onsound.eu</a>।</li>

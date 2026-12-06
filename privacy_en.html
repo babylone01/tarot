@@ -116,6 +116,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -150,6 +158,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.4rem;
@@ -219,6 +234,7 @@
             flex-shrink: 0;
         }
         .feature-card h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
+.feature-card .ex-h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
         .feature-card p { color: var(--text-muted); font-size: 0.85rem; margin: 0; line-height: 1.3; }
         .cta-container { text-align: center; margin: 0.2rem 0; flex-shrink: 0; }
         .cta-button {
@@ -269,11 +285,12 @@
         main a { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Privacy Policy</h1>
+        <h1 class="ex-h1" data-niv="1">Tarot card game privacy</h1>
         
         <nav class="main-nav">
             <a href="index_en.html" class="">Home / Game</a>
@@ -308,57 +325,57 @@
             </div>
 
             <div>
-                <h2>1. Data controller</h2>
+                <div class="ex-h2" data-niv="2">1. Data controller</div>
                 <p><strong>Cyril Darbost</strong> — for any question or request: <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>.</p>
             </div>
 
             <div>
-                <h2>2. Data sent to our servers</h2>
+                <h2 class="ex-h2" data-niv="2">Tarot card game data sent to servers</h2>
                 <ul><li><strong>Account</strong> (online play): identifier, email address and, with Google sign-in, the account's name and photo.</li><li><strong>Profile</strong>: nickname, avatar, gender, region and city if you enter them, photos you add.</li><li><strong>Games</strong>: tables, scores, competition (rounds played and won), chip balance and transactions, purchases made through Google Play.</li><li><strong>Interactions</strong>: chat messages, invitations, friends list and online presence (visible to your friends), reports.</li><li><strong>Technical data</strong>: error and crash reports (error message and stack trace, device or browser model and system, app version, account identifier if you are signed in) and problems you report from the settings.</li><li><strong>Advertising</strong>: the Google AdMob SDK may collect the device's advertising ID, the IP address (approximate location) and usage and crash data. In Europe, Google asks for your choice at launch; you can change it at any time with the app's ad choices button.</li><li><strong>Acceptance</strong> of the terms of use and of this policy (date and version).</li></ul><p>Offline mode sends no game data.</p>
             </div>
 
             <div>
-                <h2>3. Data that stays on your device</h2>
+                <h3 class="ex-h2" data-niv="2">Tarot card game data kept on your device</h3>
                 <p>Never sent: your settings, the memory of the app's opponents (your playing habits observed during games), the name, city and date of birth entered for divination tarot, video and ad counters, and your sign-in session. Uninstalling the app, or clearing its data, erases them.</p>
             </div>
 
             <div>
-                <h2>4. Purposes and legal bases</h2>
+                <div class="ex-h2" data-niv="2">4. Purposes and legal bases</div>
                 <ul><li>Running online play (tables, rankings, chat, friends, profile), managing chips and purchases: performance of the service you use.</li><li>Moderation, security, fraud prevention and bug fixing: the publisher's legitimate interest.</li><li>Personalised advertising: your consent, which you can withdraw at any time.</li></ul><p>Your data is never sold.</p>
             </div>
 
             <div>
-                <h2>5. Security and encryption</h2>
+                <div class="ex-h2" data-niv="2">5. Security and encryption</div>
                 <p>All exchanges between the app and the server are encrypted (HTTPS / TLS). Data is hosted by Supabase, which encrypts it at rest. Server-enforced access rules prevent a player from reading or changing another player's data. With Google sign-in, the app never sees your password; with a password, it is sent encrypted and only its protected (hashed) form is stored. Sensitive operations (chips, bonuses, purchases, competition) are checked by the server.</p>
             </div>
 
             <div>
-                <h2>6. Sharing and service providers</h2>
+                <h4 class="ex-h2" data-niv="2">Sharing tarot card game data</h4>
                 <p>Only with the providers the service needs: <strong>Supabase</strong> (hosting and database), <strong>Google</strong> (sign-in, Google Play, AdMob advertising), <strong>Cloudflare</strong> (anti-bot check at sign-in), <strong>Stripe</strong> (web shop payments: your card details are handled by Stripe only; invoices kept for 10 years) and <strong>Resend</strong> (sending error alerts to the developer). Some of them process data outside the European Union, with the safeguards required by the GDPR (standard contractual clauses). Your nickname, avatar and public profile are visible to other online players.</p>
             </div>
 
             <div>
-                <h2>7. Retention</h2>
+                <div class="ex-h2" data-niv="2">7. Retention</div>
                 <ul><li>Account, profile and game data: as long as your account is active.</li><li>Error reports: 90 days, then deleted automatically.</li><li>After account deletion: only proof of your purchases is kept, without your identity, plus an unreadable fingerprint of your email that prevents the welcome bonus from being granted twice to the same address.</li></ul>
             </div>
 
             <div>
-                <h2>8. Account deletion</h2>
+                <h5 class="ex-h2" data-niv="2">Deleting your tarot card game account</h5>
                 <p>In the app: “My account” window, account deletion button; deletion is immediate. Without access to the app: follow the <a href="delete_en.html">account deletion</a> page; requests are handled within 72 hours.</p>
             </div>
 
             <div>
-                <h2>9. Your rights (GDPR)</h2>
+                <h6 class="ex-h2" data-niv="2">Your GDPR rights in the tarot card game</h6>
                 <p>You can access, correct, erase, object to the use of, retrieve your data or withdraw your consent by writing to <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>. You can also lodge a complaint with your data protection authority (in France, the CNIL: <a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
             </div>
 
             <div>
-                <h2>10. Minors</h2>
+                <div class="ex-h2" data-niv="2">10. Minors</div>
                 <p>Online play is reserved for players aged 15 and over, or with a parent's permission.</p>
             </div>
 
             <div>
-                <h2>11. This website</h2>
+                <div class="ex-h2" data-niv="2">11. This website</div>
                 <p>This website uses no cookies and no audience measurement tool. It is hosted by GitHub Pages, which technically processes visitors' IP addresses to serve the pages and keep them secure.</p>
                 <p>The Web, Linux and Windows versions of the game may show an ad after a game, never during it; their banners are served by our site without advertising cookies.</p>
             </div>

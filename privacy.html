@@ -117,6 +117,14 @@
     </script>
 
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #d4af37;
             --bg-black: #0b0b0f;
@@ -153,6 +161,12 @@
             font-size: 1.3rem;
             letter-spacing: 1px;
         }
+.ex-h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.2rem 0;
+            font-size: 1.3rem;
+            letter-spacing: 1px;
+        }
 
         main {
             flex: 1;
@@ -181,6 +195,7 @@
         }
 
         h2 { color: var(--primary-gold); font-size: 0.95rem; margin: 0 0 0.2rem 0; }
+.ex-h2 { color: var(--primary-gold); font-size: 0.95rem; margin: 0 0 0.2rem 0; }
         p, ul { color: var(--text-muted); font-size: 0.78rem; line-height: 1.3; margin: 0 0 0.4rem 0; }
         ul { padding-left: 1.2rem; }
         a { color: var(--primary-gold); }
@@ -211,12 +226,13 @@
         main a { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 
     <header>
-        <h1>Politique de Confidentialité</h1>
+        <h1 class="ex-h1" data-niv="1">Confidentialité du jeu de tarot</h1>
         <div style="margin-top:0.3rem;">
             <a href="./" style="color:var(--text-main); font-weight:bold; text-decoration:none; font-size:0.85rem; margin-right:1rem;">Retour à l'accueil</a>
             <div class="lang-bar">
@@ -246,57 +262,57 @@
             </div>
 
             <div>
-                <h2>1. Responsable du traitement</h2>
+                <div class="ex-h2" data-niv="2">1. Responsable du traitement</div>
                 <p><strong>Cyril Darbost</strong> — pour toute question ou demande : <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>.</p>
             </div>
 
             <div>
-                <h2>2. Données envoyées à nos serveurs</h2>
+                <h2 class="ex-h2" data-niv="2">Données du jeu de tarot envoyées aux serveurs</h2>
                 <ul><li><strong>Compte</strong> (jeu en ligne) : identifiant, adresse e-mail et, avec la connexion Google, nom et photo du compte.</li><li><strong>Profil</strong> : pseudo, avatar, genre, région et ville si vous les indiquez, photos que vous ajoutez.</li><li><strong>Jeu</strong> : tables, scores, compétition (manches jouées et gagnées), solde et mouvements de jetons, achats réalisés via Google Play.</li><li><strong>Échanges</strong> : messages du chat, invitations, liste d'amis et présence en ligne (visible de vos amis), signalements.</li><li><strong>Données techniques</strong> : rapports d'erreurs et de plantages (message et trace de l'erreur, modèle et système de l'appareil ou du navigateur, version de l'application, identifiant du compte si vous êtes connecté) et problèmes que vous signalez depuis les réglages.</li><li><strong>Publicité</strong> : le kit Google AdMob peut collecter l'identifiant publicitaire de l'appareil, l'adresse IP (position approximative) et des données d'utilisation et de plantage. En Europe, Google vous demande votre choix au lancement ; vous pouvez le modifier à tout moment avec le bouton « Choix publicitaires » de l'application.</li><li><strong>Acceptation</strong> des conditions d'utilisation et de cette politique (date et version).</li></ul><p>Le mode hors ligne ne transmet aucune donnée de jeu.</p>
             </div>
 
             <div>
-                <h2>3. Données qui restent sur votre appareil</h2>
+                <h3 class="ex-h2" data-niv="2">Données du jeu de tarot gardées sur l'appareil</h3>
                 <p>Jamais envoyées : vos réglages, la mémoire des adversaires de l'application (vos habitudes de jeu observées pendant les parties), le nom, la ville et la date de naissance saisis pour le tarot divinatoire, les compteurs de vidéos et de publicités, et votre session de connexion. Désinstaller l'application, ou vider ses données, les efface.</p>
             </div>
 
             <div>
-                <h2>4. Utilisation et bases légales</h2>
+                <div class="ex-h2" data-niv="2">4. Utilisation et bases légales</div>
                 <ul><li>Faire fonctionner le jeu en ligne (tables, classement, chat, amis, profil), gérer les jetons et les achats : exécution du service que vous utilisez.</li><li>Modération, sécurité, prévention de la fraude et correction des erreurs : intérêt légitime de l'éditeur.</li><li>Publicité personnalisée : votre consentement, que vous pouvez retirer à tout moment.</li></ul><p>Vos données ne sont jamais vendues.</p>
             </div>
 
             <div>
-                <h2>5. Sécurité et chiffrement</h2>
+                <div class="ex-h2" data-niv="2">5. Sécurité et chiffrement</div>
                 <p>Tous les échanges entre l'application et le serveur sont chiffrés (HTTPS / TLS). Les données sont hébergées par Supabase, qui les chiffre sur ses disques. Des règles d'accès vérifiées par le serveur empêchent un joueur de lire ou de modifier les données d'un autre. Avec la connexion Google, l'application ne voit jamais votre mot de passe ; avec un mot de passe, il est transmis chiffré et seule sa forme protégée (hachée) est conservée. Les opérations sensibles (jetons, bonus, achats, compétition) sont contrôlées par le serveur.</p>
             </div>
 
             <div>
-                <h2>6. Partage et prestataires</h2>
+                <h4 class="ex-h2" data-niv="2">Partage des données du jeu de tarot</h4>
                 <p>Uniquement avec les prestataires nécessaires au service : <strong>Supabase</strong> (hébergement et base de données), <strong>Google</strong> (connexion, Google Play, publicité AdMob), <strong>Cloudflare</strong> (vérification anti-robots à la connexion), <strong>Stripe</strong> (paiement de la boutique web : vos coordonnées bancaires ne sont traitées que par Stripe ; facture gardée 10 ans) et <strong>Resend</strong> (envoi au développeur des alertes d'erreurs). Certains traitent des données hors de l'Union européenne, avec les garanties prévues par le RGPD (clauses contractuelles types). Votre pseudo, votre avatar et votre profil public sont visibles des autres joueurs en ligne.</p>
             </div>
 
             <div>
-                <h2>7. Durée de conservation</h2>
+                <div class="ex-h2" data-niv="2">7. Durée de conservation</div>
                 <ul><li>Compte, profil et données de jeu : tant que votre compte est actif.</li><li>Rapports d'erreurs : 90 jours, puis effacés automatiquement.</li><li>Après suppression du compte : seule la preuve de vos achats est gardée, sans votre identité, ainsi qu'une empreinte illisible de votre e-mail, qui évite de redonner le bonus de bienvenue à la même adresse.</li></ul>
             </div>
 
             <div>
-                <h2>8. Suppression du compte</h2>
+                <h5 class="ex-h2" data-niv="2">Supprimer son compte de jeu de tarot</h5>
                 <p>Dans l'application : fenêtre « Mon compte », bouton « Supprimer mon compte » ; l'effacement est immédiat. Sans accès à l'application : suivez la page <a href="delete.html">suppression de compte</a> ; la demande est traitée sous 72 heures.</p>
             </div>
 
             <div>
-                <h2>9. Vos droits (RGPD)</h2>
+                <h6 class="ex-h2" data-niv="2">Vos droits RGPD sur le jeu de tarot</h6>
                 <p>Vous pouvez accéder à vos données, les corriger, les faire effacer, vous opposer à leur utilisation, les récupérer ou retirer votre consentement, en écrivant à <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>. Vous pouvez aussi saisir la CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
             </div>
 
             <div>
-                <h2>10. Mineurs</h2>
+                <div class="ex-h2" data-niv="2">10. Mineurs</div>
                 <p>Le jeu en ligne est réservé aux joueurs de 15 ans et plus, ou ayant l'accord d'un parent.</p>
             </div>
 
             <div>
-                <h2>11. Ce site</h2>
+                <div class="ex-h2" data-niv="2">11. Ce site</div>
                 <p>Ce site n'utilise ni cookie ni outil de mesure d'audience. Il est hébergé par GitHub Pages, qui traite techniquement l'adresse IP des visiteurs pour servir les pages et assurer leur sécurité.</p>
                 <p>Les versions Web, Linux et Windows du jeu peuvent afficher une publicité après une partie, jamais pendant ; leurs bannières sont servies par notre site, sans cookie publicitaire.</p>
             </div>

@@ -177,6 +177,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -211,6 +219,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -262,6 +277,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -338,17 +360,19 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Regras do jogo de tarô para 3, 4 e 5 jogadores: o guia do tarô gótico</h1>
+        <h1 class="ex-h1" data-niv="1">Regras do jogo de tarô para 3, 4 e 5 jogadores</h1>
         
         <nav class="main-nav">
             <a href="index_pt.html" class="">Início</a>
@@ -378,12 +402,12 @@
     </header>
     <main>
         <div class="rules-card wide">
-            <h2>Aprender o jogo de tarô em poucos minutos</h2>
+            <h2 class="ex-h2" data-niv="2">Aprender o jogo de tarô em poucos minutos</h2>
             <p>Esta página reúne tudo o que é preciso para jogar uma partida de Tarot Gótico: o número de cartas conforme os jogadores, as regras da variante gótica, o valor de cada carta e os pontos necessários conforme os Bouts. Tenha-a à mão nas suas primeiras partidas no aplicativo móvel Android.</p>
         </div>
         
         <div class="rules-card">
-            <h2>1. Variações por número de jogadores (3, 4, 5 jogadores)</h2>
+            <div class="ex-h2" data-niv="2">1. Variações por número de jogadores (3, 4, 5 jogadores)</div>
             <ul>
                 <li><strong>Em 3 jogadores:</strong> 24 cartas por jogador, 6 no monte. Cada jogador joga por si contra os outros dois.</li>
                 <li><strong>Em 4 jogadores:</strong> 18 cartas distribuídas por jogador, 6 no monte. Jogo clássico solo contra a defesa.</li>
@@ -392,7 +416,7 @@
             <figure class="section-photo"><picture><source srcset="jeux-de-cartes.webp" type="image/webp"><img src="jeux-de-cartes.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Jogo de cartas: chamada do rei no tarô com 5 jogadores, os quatro reis no centro da mesa"></picture><figcaption>Jogo de cartas: chamada do rei no tarô com 5 jogadores, os quatro reis no centro da mesa</figcaption></figure>
         </div>
         <div class="rules-card">
-            <h2>2. Regras Específicas da Variante Gótica</h2>
+            <h3 class="ex-h2" data-niv="2">A variante gótica do jogo de tarô</h3>
             <ul>
                 <li><strong>Regra do naipe chamado:</strong> O naipe do rei chamado não pode ser jogado na primeira vaza, <em>a menos que o jogador que inicia possua e jogue diretamente esse rei</em>.</li>
                 <li><strong>Regra da Desculpa na última vaza:</strong> Se a Desculpa for jogada na última vaza, ela vai para o time que vence essa vaza. Exceção: em um chelem, a Desculpa jogada na última vaza pelo time que faz o chelem vence essa vaza.</li>
@@ -400,7 +424,7 @@
             </ul>
         </div>
         <div class="rules-card">
-            <h2>3. Valor das cartas do tarô (contagem das vazas)</h2>
+            <div class="ex-h2" data-niv="2">3. Valor das cartas do tarô (contagem das vazas)</div>
             <p>No final da rodada, as cartas são associadas em pares (uma carta forte + uma carta baixa) para a contagem:</p>
             <table class="rules-table">
                 <tr><th>Tipo de carta</th><th>Valor em pontos</th></tr>
@@ -413,7 +437,7 @@
             </table>
         </div>
         <div class="rules-card">
-            <h2>4. Contratos e Bouts Necessários</h2>
+            <div class="ex-h2" data-niv="2">4. Contratos e Bouts Necessários</div>
             <p>O tomador deve atingir um limite exato de pontos dependendo dos Bouts (1, 21, Desculpa) capturados:</p>
             <ul>
                 <li><strong>Com 3 Bouts:</strong> 36 pontos mínimos exigidos.</li>
@@ -423,7 +447,7 @@
             </ul>
         </div>
         <div class="rules-card wide">
-            <h2>5. Os contratos: Petite, Garde, Garde sans, Garde contre</h2>
+            <h4 class="ex-h2" data-niv="2">Os contratos do jogo de tarô gótico</h4>
             <p>Durante os lances, cada jogador passa ou anuncia um contrato mais alto que o anterior. Quanto mais alto o contrato, mais a mão vale (ou custa):</p>
             <table class="rules-table">
                 <tr><th>Contrato</th><th>O monte</th><th>Multiplicador</th></tr>
@@ -434,7 +458,7 @@
             </table>
         </div>
         <div class="rules-card wide">
-            <h2>6. Como se desenrola uma rodada</h2>
+            <div class="ex-h2" data-niv="2">6. Como se desenrola uma rodada</div>
             <ol>
                 <li><strong>Distribuição:</strong> as cartas são distribuídas e algumas são separadas para formar o monte (chien).</li>
                 <li><strong>Lances:</strong> cada jogador diz se quer jogar; o lance mais alto define o tomador.</li>
@@ -446,7 +470,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>7. Como contar os pontos no tarô</h2>
+            <h5 class="ex-h2" data-niv="2">Contar os pontos do jogo de tarô</h5>
             <p>No fim da mão, somam-se os pontos das vazas do tomador (e do parceiro, com 5 jogadores), incluindo o descarte. Esse total é comparado com o mínimo definido pelo número de Bouts conquistados: a diferença chama-se margem.</p>
             <figure class="section-photo portrait"><picture><source srcset="applications.webp" type="image/webp"><img src="applications.jpg" width="720" height="1600" loading="lazy" decoding="async" alt="Placar completo de uma rodada no aplicativo de tarô Tarot Gothique 2026"></picture><figcaption>Placar completo de uma rodada no aplicativo de tarô Tarot Gothique 2026</figcaption></figure>
             <ul>
@@ -459,7 +483,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>8. Petit au bout, punhados e prémios</h2>
+            <div class="ex-h2" data-niv="2">8. Petit au bout, punhados e prémios</div>
             <ul>
                 <li><strong>Petit au bout:</strong> o lado que vence a última vaza com o Petit (o 1 de trunfo) ganha um prémio de 10 pontos, multiplicado pelo contrato. Vale mesmo que esse lado perca a mão.</li>
                 <li><strong>Punhado (poignée):</strong> um jogador com muitos trunfos pode mostrá-los antes de jogar a primeira carta. No Tarot Gótico, o prémio vale 20 pontos por um punhado simples, 30 por um duplo e 40 por um triplo. Não é multiplicado pelo contrato e vai para o lado que vence a mão, mesmo que tenha sido o outro lado a mostrá-lo. O aplicativo mostra o botão «Anunciar punhado» assim que a sua mão permitir.</li>
@@ -467,7 +491,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>9. Tabela de ganhos</h2>
+            <div class="ex-h2" data-niv="2">9. Tabela de ganhos</div>
             <p>A tabela abaixo indica o ganho correspondente a cada aposta.</p>
             <table class="rules-table">
                 <tr><th>Aposta</th><th>Ganho</th></tr>
@@ -479,14 +503,14 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>Perguntas frequentes sobre as regras do tarô</h2>
-            <h3>Quantas cartas recebe cada jogador no tarô?</h3>
+            <h6 class="ex-h2" data-niv="2">As regras do jogo de tarô em perguntas</h6>
+            <div class="ex-h3" data-niv="3">Quantas cartas recebe cada jogador no tarô?</div>
             <p>Com 3 jogadores, cada um recebe 24 cartas e 6 formam o monte. Com 4 jogadores, 18 cartas cada e 6 no monte. Com 5 jogadores, 15 cartas cada e 3 no monte.</p>
-            <h3>Como se contam os pontos no tarô?</h3>
+            <div class="ex-h3" data-niv="3">Como se contam os pontos no tarô?</div>
             <p>Somam-se os pontos das vazas do tomador e comparam-se com o mínimo definido pelos seus Bouts (56, 51, 41 ou 36 pontos). A mão vale então 25 pontos mais a margem, multiplicados pelo contrato: 1 para uma Petite, 2 para uma Garde, 4 para uma Garde sans e 6 para uma Garde contre.</p>
-            <h3>O que é o petit au bout?</h3>
+            <div class="ex-h3" data-niv="3">O que é o petit au bout?</div>
             <p>É vencer a última vaza com o Petit, o 1 de trunfo. O lado que consegue ganha um prémio de 10 pontos multiplicado pelo contrato, mesmo que perca a mão.</p>
-            <h3>Como se joga tarô com 5 jogadores?</h3>
+            <div class="ex-h3" data-niv="3">Como se joga tarô com 5 jogadores?</div>
             <p>Com 5 jogadores, cada um recebe 15 cartas e o monte tem 3. O tomador chama um rei: quem o tem torna-se seu parceiro secreto. O tomador ganha ou perde o dobro do valor da mão e o parceiro uma vez.</p>
             <p>Quer praticar? Enfrente sozinho a <a href="ia-tarot_pt.html">IA do jogo</a> ou descubra a <a href="divination-faucheuse_pt.html">adivinhação da Ceifadora</a> reservada aos vencedores.</p>
         </div>

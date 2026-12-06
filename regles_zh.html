@@ -177,6 +177,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -211,6 +219,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -262,6 +277,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -338,17 +360,19 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>3、4、5人塔罗纸牌游戏规则：哥特塔罗指南</h1>
+        <h1 class="ex-h1" data-niv="1">3、4、5人塔罗纸牌游戏规则</h1>
         
         <nav class="main-nav">
             <a href="index_zh.html" class="">首页</a>
@@ -378,12 +402,12 @@
     </header>
     <main>
         <div class="rules-card wide">
-            <h2>几分钟学会塔罗纸牌游戏</h2>
+            <h2 class="ex-h2" data-niv="2">几分钟学会塔罗纸牌游戏</h2>
             <p>本页汇集了玩一局哥特塔罗所需的全部知识：不同人数的发牌数量、哥特变体的特殊规则、每张牌的分值，以及根据Bout数量需要达到的分数。在Android移动应用上开始最初几局时，可随时参考。</p>
         </div>
         
         <div class="rules-card">
-            <h2>1. 玩家人数变体（3、4、5人局）</h2>
+            <div class="ex-h2" data-niv="2">1. 玩家人数变体（3、4、5人局）</div>
             <ul>
                 <li><strong>3人局：</strong> 每人24张牌，底牌（chien）6张。每人各为一营，对抗另外两人。</li>
                 <li><strong>4人局：</strong> 每人发18张牌，6张在底牌。经典的单人对抗防御方模式。</li>
@@ -392,7 +416,7 @@
             <figure class="section-photo"><picture><source srcset="jeux-de-cartes.webp" type="image/webp"><img src="jeux-de-cartes.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="纸牌游戏：五人塔罗中的叫王，四张国王位于牌桌中央"></picture><figcaption>纸牌游戏：五人塔罗中的叫王，四张国王位于牌桌中央</figcaption></figure>
         </div>
         <div class="rules-card">
-            <h2>2. 哥特变体特殊规则</h2>
+            <h3 class="ex-h2" data-niv="2">塔罗纸牌游戏的哥特变体</h3>
             <ul>
                 <li><strong>被叫花色规则：</strong> 第一墩牌不能出被呼叫国王的花色，<em>除非首攻的玩家持有并直接出了该国王</em>。</li>
                 <li><strong>最后一墩的Excuse（愚者）：</strong> 如果在最后一墩打出Excuse，它归赢得该墩的一方所有。例外：在大满贯（chelem）中，完成大满贯的一方在最后一墩打出的Excuse赢得该墩。</li>
@@ -400,7 +424,7 @@
             </ul>
         </div>
         <div class="rules-card">
-            <h2>3. 塔罗牌的分值（墩的计分）</h2>
+            <div class="ex-h2" data-niv="2">3. 塔罗牌的分值（墩的计分）</div>
             <p>每局结束时，卡牌按对子（一张大牌 + 一张小牌）进行计分：</p>
             <table class="rules-table">
                 <tr><th>卡牌类型</th><th>分值</th></tr>
@@ -413,7 +437,7 @@
             </table>
         </div>
         <div class="rules-card">
-            <h2>4. 契约与所需的Bout数</h2>
+            <div class="ex-h2" data-niv="2">4. 契约与所需的Bout数</div>
             <p>叫牌者必须根据捕获的Bout数（1、21、愚者）达到精确的分数阈值：</p>
             <ul>
                 <li><strong>拥有 3 个 Bout：</strong> 至少需要 36 分。</li>
@@ -423,7 +447,7 @@
             </ul>
         </div>
         <div class="rules-card wide">
-            <h2>5. 契约：Petite、Garde、Garde sans、Garde contre</h2>
+            <h4 class="ex-h2" data-niv="2">哥特塔罗纸牌游戏的定约</h4>
             <p>叫牌时，每位玩家选择不叫，或宣布比前一位更高的契约。契约越高，本局赢得（或输掉）的分数越多：</p>
             <table class="rules-table">
                 <tr><th>契约</th><th>底牌</th><th>倍数</th></tr>
@@ -434,7 +458,7 @@
             </table>
         </div>
         <div class="rules-card wide">
-            <h2>6. 一局的流程</h2>
+            <div class="ex-h2" data-niv="2">6. 一局的流程</div>
             <ol>
                 <li><strong>发牌：</strong>发完牌后，留出几张作为底牌（chien）。</li>
                 <li><strong>叫牌：</strong>每位玩家表明是否要当庄，出价最高者成为庄家。</li>
@@ -446,7 +470,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>7. 塔罗牌如何计分</h2>
+            <h5 class="ex-h2" data-niv="2">塔罗纸牌游戏计分</h5>
             <p>一局结束时，把庄家（5人局时连同搭档）所赢墩中的分数相加，包括扣牌。再把总分与所得Bout数决定的目标分比较，差值称为“差分”。</p>
             <figure class="section-photo portrait"><picture><source srcset="applications.webp" type="image/webp"><img src="applications.jpg" width="720" height="1600" loading="lazy" decoding="async" alt="塔罗应用 Tarot Gothique 2026 中一局的完整计分表"></picture><figcaption>塔罗应用 Tarot Gothique 2026 中一局的完整计分表</figcaption></figure>
             <ul>
@@ -459,7 +483,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>8. Petit au bout、王牌展示与奖励</h2>
+            <div class="ex-h2" data-niv="2">8. Petit au bout、王牌展示与奖励</div>
             <ul>
                 <li><strong>Petit au bout：</strong> 用Petit（王牌1）赢下最后一墩的一方获得10分奖励，再乘以契约倍数。即使该方输掉本局也同样计算。</li>
                 <li><strong>王牌展示（poignée）：</strong> 手中王牌很多的玩家可在出第一张牌前亮出王牌。在哥特塔罗中，单展示奖励20分，双展示30分，三展示40分。该奖励不乘契约倍数，归赢下本局的一方所有，即使是另一方亮出的。当您的手牌符合条件时，应用会显示“宣布王牌展示”按钮。</li>
@@ -467,7 +491,7 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>9. 奖励表</h2>
+            <div class="ex-h2" data-niv="2">9. 奖励表</div>
             <p>下表列出了每档下注对应的奖励。</p>
             <table class="rules-table">
                 <tr><th>下注</th><th>奖励</th></tr>
@@ -479,14 +503,14 @@
         </div>
 
         <div class="rules-card wide">
-            <h2>塔罗牌规则常见问题</h2>
-            <h3>塔罗牌每位玩家发多少张牌？</h3>
+            <h6 class="ex-h2" data-niv="2">塔罗纸牌游戏规则问答</h6>
+            <div class="ex-h3" data-niv="3">塔罗牌每位玩家发多少张牌？</div>
             <p>3人局每人24张，6张作为底牌。4人局每人18张，底牌6张。5人局每人15张，底牌3张。</p>
-            <h3>塔罗牌如何计分？</h3>
+            <div class="ex-h3" data-niv="3">塔罗牌如何计分？</div>
             <p>把庄家所赢墩中的分数相加，与其Bout数决定的目标分（56、51、41或36分）比较。本局价值为25分加差分，再乘以契约倍数：Petite为1，Garde为2，Garde sans为4，Garde contre为6。</p>
-            <h3>什么是petit au bout？</h3>
+            <div class="ex-h3" data-niv="3">什么是petit au bout？</div>
             <p>指用Petit（王牌1）赢下最后一墩。做到的一方获得10分乘以契约倍数的奖励，即使输掉本局也照样计算。</p>
-            <h3>5人塔罗牌怎么玩？</h3>
+            <div class="ex-h3" data-niv="3">5人塔罗牌怎么玩？</div>
             <p>5人局每人15张牌，底牌3张。庄家叫一张国王：持有该国王的玩家成为其秘密搭档。庄家赢得或输掉两倍的本局价值，搭档为一倍。</p>
             <p>想练习一下？单人挑战<a href="ia-tarot_zh.html">游戏AI</a>，或了解只为赢家准备的<a href="divination-faucheuse_zh.html">死神占卜</a>。</p>
         </div>

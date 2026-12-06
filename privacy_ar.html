@@ -113,6 +113,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -147,6 +155,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.4rem;
@@ -216,6 +231,7 @@
             flex-shrink: 0;
         }
         .feature-card h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
+.feature-card .ex-h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
         .feature-card p { color: var(--text-muted); font-size: 0.85rem; margin: 0; line-height: 1.3; }
         .cta-container { text-align: center; margin: 0.2rem 0; flex-shrink: 0; }
         .cta-button {
@@ -266,11 +282,12 @@
         main a { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>سياسة الخصوصية</h1>
+<h1 class="ex-h1" data-niv="1">خصوصية لعبة ورق التاروت</h1>
 <nav class="main-nav">
 <a class="" href="index_ar.html">الرئيسية / اللعبة</a>
 <a class="" href="regles_ar.html">قواعد التاروت</a>
@@ -301,47 +318,47 @@
 <p>توضّح هذه السياسة البيانات التي يعالجها Tarot Gothique 2026، ولماذا، ومع مَن، ولأي مدة، وكيف تمارس حقوقك. وهي تنطبق على التطبيق (أندرويد وويندوز ونسخة الويب) وعلى هذا الموقع. آخر تحديث: 24 نوفمبر 2026.</p>
 </div>
 <div>
-<h2>1. المسؤول عن المعالجة</h2>
+<div class="ex-h2" data-niv="2">1. المسؤول عن المعالجة</div>
 <p><strong>Cyril Darbost</strong> — لأي سؤال أو طلب: <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>.</p>
 </div>
 <div>
-<h2>2. البيانات المرسلة إلى خوادمنا</h2>
+<h2 class="ex-h2" data-niv="2">بيانات لعبة ورق التاروت المرسلة إلى الخوادم</h2>
 <ul><li><strong>الحساب</strong> (اللعب عبر الإنترنت): المعرّف، عنوان البريد الإلكتروني، ومع تسجيل الدخول عبر Google اسم الحساب وصورته.</li><li><strong>الملف الشخصي</strong>: الاسم المستعار، الصورة الرمزية، الجنس، المنطقة والمدينة إن أدخلتهما، الصور التي تضيفها.</li><li><strong>اللعب</strong>: الطاولات، النتائج، المسابقة (الجولات التي لعبتها وفزت بها)، رصيد الرقائق وحركاتها، المشتريات عبر Google Play.</li><li><strong>التواصل</strong>: رسائل الدردشة، الدعوات، قائمة الأصدقاء والحضور على الإنترنت (يراه أصدقاؤك)، البلاغات.</li><li><strong>البيانات التقنية</strong>: تقارير الأخطاء والأعطال (رسالة الخطأ وتتبّعه، طراز الجهاز أو المتصفح ونظامه، إصدار التطبيق، معرّف الحساب إن كنت مسجّلاً الدخول) والمشكلات التي تبلّغ عنها من الإعدادات.</li><li><strong>الإعلانات</strong>: قد تجمع حزمة Google AdMob معرّف الإعلانات للجهاز وعنوان IP (موقع تقريبي) وبيانات الاستخدام والأعطال. في أوروبا تطلب Google اختيارك عند التشغيل، ويمكنك تغييره في أي وقت عبر زر خيارات الإعلانات في التطبيق.</li><li><strong>قبولك</strong> لشروط الاستخدام ولهذه السياسة (التاريخ والإصدار).</li></ul><p>لا يرسل وضع اللعب دون اتصال أي بيانات لعب.</p>
 </div>
 <div>
-<h2>3. بيانات تبقى على جهازك</h2>
+<h3 class="ex-h2" data-niv="2">بيانات لعبة ورق التاروت المحفوظة على الجهاز</h3>
 <p>لا تُرسل أبدًا: إعداداتك، وذاكرة خصوم التطبيق (عاداتك في اللعب الملاحظة خلال المباريات)، والاسم والمدينة وتاريخ الميلاد المدخلة لقراءة التاروت، وعدّادات الفيديو والإعلانات، وجلسة تسجيل دخولك. إلغاء تثبيت التطبيق أو مسح بياناته يحذفها.</p>
 </div>
 <div>
-<h2>4. الأغراض والأسس القانونية</h2>
+<div class="ex-h2" data-niv="2">4. الأغراض والأسس القانونية</div>
 <ul><li>تشغيل اللعب عبر الإنترنت (الطاولات، الترتيب، الدردشة، الأصدقاء، الملف الشخصي) وإدارة الرقائق والمشتريات: تنفيذ الخدمة التي تستخدمها.</li><li>الإشراف والأمان ومنع الاحتيال وتصحيح الأخطاء: المصلحة المشروعة للناشر.</li><li>الإعلانات المخصّصة: موافقتك، ويمكنك سحبها في أي وقت.</li></ul><p>لا تُباع بياناتك أبدًا.</p>
 </div>
 <div>
-<h2>5. الأمان والتشفير</h2>
+<div class="ex-h2" data-niv="2">5. الأمان والتشفير</div>
 <p>جميع الاتصالات بين التطبيق والخادم مشفّرة (HTTPS / TLS). تُستضاف البيانات لدى Supabase التي تشفّرها على أقراصها. تمنع قواعد وصول يتحقق منها الخادم أي لاعب من قراءة بيانات لاعب آخر أو تعديلها. مع تسجيل الدخول عبر Google لا يرى التطبيق كلمة مرورك أبدًا؛ ومع كلمة المرور تُرسل مشفّرة ولا يُحتفظ إلا بصيغتها المحمية (المجزّأة). العمليات الحساسة (الرقائق، المكافآت، المشتريات، المسابقة) يتحقق منها الخادم.</p>
 </div>
 <div>
-<h2>6. المشاركة ومزوّدو الخدمة</h2>
+<h4 class="ex-h2" data-niv="2">مشاركة بيانات لعبة ورق التاروت</h4>
 <p>فقط مع مزوّدي الخدمة الضروريين: <strong>Supabase</strong> (الاستضافة وقاعدة البيانات)، <strong>Google</strong> (تسجيل الدخول، Google Play، إعلانات AdMob)، <strong>Cloudflare</strong> (التحقق من الروبوتات عند تسجيل الدخول)، <strong>Stripe</strong> (مدفوعات متجر الويب: لا تعالج بياناتك المصرفية إلا Stripe؛ تُحفظ الفاتورة 10 سنوات) و<strong>Resend</strong> (إرسال تنبيهات الأخطاء إلى المطوّر). يعالج بعضهم البيانات خارج الاتحاد الأوروبي مع الضمانات التي تنص عليها اللائحة العامة لحماية البيانات (البنود التعاقدية النموذجية). اسمك المستعار وصورتك الرمزية وملفك العام مرئية للاعبين الآخرين على الإنترنت.</p>
 </div>
 <div>
-<h2>7. مدة الاحتفاظ</h2>
+<div class="ex-h2" data-niv="2">7. مدة الاحتفاظ</div>
 <ul><li>الحساب والملف الشخصي وبيانات اللعب: ما دام حسابك نشطًا.</li><li>تقارير الأخطاء: 90 يومًا، ثم تُحذف تلقائيًا.</li><li>بعد حذف الحساب: لا يُحتفظ إلا بإثبات مشترياتك دون هويتك، وببصمة غير مقروءة لبريدك الإلكتروني تمنع منح مكافأة الترحيب مرة أخرى للعنوان نفسه.</li></ul>
 </div>
 <div>
-<h2>8. حذف الحساب</h2>
+<h5 class="ex-h2" data-niv="2">حذف حسابك في لعبة ورق التاروت</h5>
 <p>في التطبيق: نافذة «حسابي»، زر حذف الحساب؛ يتم الحذف فورًا. دون الوصول إلى التطبيق: اتبع صفحة <a href="delete_ar.html">حذف الحساب</a>؛ تُعالج الطلبات خلال 72 ساعة.</p>
 </div>
 <div>
-<h2>9. حقوقك</h2>
+<h6 class="ex-h2" data-niv="2">حقوقك وفق GDPR في لعبة ورق التاروت</h6>
 <p>يمكنك الوصول إلى بياناتك وتصحيحها وحذفها والاعتراض على استخدامها ونقلها أو سحب موافقتك بالكتابة إلى <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>. ويمكنك أيضًا تقديم شكوى إلى سلطة حماية البيانات (في فرنسا: CNIL، <a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
 </div>
 <div>
-<h2>10. القاصرون</h2>
+<div class="ex-h2" data-niv="2">10. القاصرون</div>
 <p>اللعب عبر الإنترنت مخصّص للاعبين الذين تبلغ أعمارهم 15 عامًا فأكثر، أو الحاصلين على إذن أحد الوالدين.</p>
 </div>
 <div>
-<h2>11. هذا الموقع</h2>
+<div class="ex-h2" data-niv="2">11. هذا الموقع</div>
 <p>لا يستخدم هذا الموقع ملفات تعريف الارتباط ولا أدوات لقياس الجمهور. وهو مستضاف على GitHub Pages التي تعالج تقنيًا عناوين IP للزوّار لعرض الصفحات وتأمينها.</p>
                 <p>قد تعرض إصدارات الويب وLinux وWindows من اللعبة إعلانًا بعد انتهاء اللعب، وليس أثناءه أبدًا؛ وتُقدَّم لافتاتها من موقعنا دون ملفات تعريف ارتباط إعلانية.</p>
 </div>

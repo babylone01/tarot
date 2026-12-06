@@ -66,6 +66,14 @@
     <!-- Données structurées Schema.org -->
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "url": "https://tarot-gothique-2026.com/jeu-de-tarot-multijoueur-sans-pub_de.html", "name": "Multiplayer-Tarot-Spiel ohne Werbung für Windows-PC", "description": "Gemeinsam spielen ohne Werbepause: wie ein Online-Tisch abläuft, wer freie Plätze besetzt und auf welchem Gerät die Werbung verschwindet.", "inLanguage": "de"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tarot Gothique 2026", "item": "https://tarot-gothique-2026.com/index_de.html"}, {"@type": "ListItem", "position": 2, "name": "Multiplayer-Tarot-Spiel ohne Werbung", "item": "https://tarot-gothique-2026.com/jeu-de-tarot-multijoueur-sans-pub_de.html"}]}]}</script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -100,6 +108,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -151,6 +166,13 @@
             justify-content: center;
         }
         .rules-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.15rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.5rem;
+        }
+.rules-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.15rem;
             margin: 0 0 0.4rem 0;
@@ -227,6 +249,7 @@
         .rules-card ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
         .rules-card a { color: var(--primary-gold); }
         .rules-card h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
+.rules-card .ex-h3 { color: var(--primary-gold); font-size: 1rem; margin: 0.8rem 0 0.2rem; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -237,22 +260,26 @@
         .page-longue .rules-card{display:block;margin:0 0 .9rem;padding:1rem 1.2rem}
         .page-longue .rules-card p,.page-longue .rules-card li{font-size:1rem;line-height:1.6}
         .page-longue h3{color:var(--primary-gold);font-size:1.02rem;margin:.8rem 0 .2rem}
+.page-longue .ex-h3 {color:var(--primary-gold);font-size:1.02rem;margin:.8rem 0 .2rem}
         .page-longue ol{color:var(--text-muted);padding-inline-start:1.3rem;line-height:1.6}
         .page-longue .rules-card a{color:var(--primary-gold)}
         .page-longue .rules-card a.cta-ecole{display:inline-block;margin:.5rem 0;padding:.8rem 1.3rem;border-radius:8px;background:#d4af37;color:#14100a;font-weight:bold;text-decoration:none}
         .code-promo{display:inline-block;font-size:1.7rem;font-weight:bold;letter-spacing:.12em;color:#f3d060;border:2px dashed #d4af37;border-radius:8px;padding:.4rem 1rem;margin:.3rem 0;user-select:all}
         .prix-noel{font-size:1.8rem;color:#f3d060;font-weight:bold}.prix-noel s{color:#cbd5e1;font-size:1.2rem;font-weight:normal;margin-inline-end:.6rem}
         [dir=rtl] .rules-card h2{border-left:0;padding-left:0;border-right:4px solid var(--primary-gold);padding-right:.5rem}
+[dir=rtl] .rules-card .ex-h2 {border-left:0;padding-left:0;border-right:4px solid var(--primary-gold);padding-right:.5rem}
         .table-defile{overflow-x:auto}
     
         .page-longue h4,.page-longue h5,.page-longue h6{color:#f1dc8c;margin:.9rem 0 .2rem;font-size:1rem}
+.page-longue .ex-h4,.page-longue .ex-h5,.page-longue .ex-h6 {color:#f1dc8c;margin:.9rem 0 .2rem;font-size:1rem}
         .page-longue figure{margin:.8rem 0}.page-longue figure img{width:100%;height:auto;border-radius:8px;border:1px solid #d4af37}
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body class="page-longue">
     <header>
-        <h1>Multiplayer-Tarot-Spiel ohne Werbung</h1>
+        <h1 class="ex-h1" data-niv="1">Mehrspieler-Tarot-Kartenspiel ohne Werbung</h1>
         
         <nav class="main-nav">
             <a href="index_de.html" class="">Startseite</a>
@@ -282,50 +309,50 @@
     </header>
     <main>
 <section class="rules-card">
-<h2>Ohne Werbung: was der Bildschirm zeigt, sonst nichts</h2>
+<h2 class="ex-h2" data-niv="2">Ein Tarot-Kartenspiel ohne Werbung auf dem Bildschirm</h2>
 <p>Eine Partie Tarot lebt von ihrer Kontinuität. Man beobachtet, zählt, merkt sich den dritten gefallenen Trumpf. Eine Einblendung zwischen zwei Runden zerreißt diesen Faden. Ein <strong>Multiplayer-Tarot-Spiel ohne Werbung</strong> beseitigt die Unterbrechung: Nach der Abrechnung beginnt die nächste Verteilung.</p>
 <p>In Tarot Gothique 2026 hat dieses Versprechen einen genauen Umfang. Es gilt unter Windows, für das Konto des Käufers, und es läuft nicht nach einem Jahr ab. Die kostenlosen Ausgaben für Browser, Linux und Android finanzieren sich durch <u>Werbung</u>, die nach einer Runde erscheint und nie währenddessen.</p>
-<h3>Warum es anderswo Werbung gibt</h3>
+<div class="ex-h3" data-niv="3">Warum es anderswo Werbung gibt</div>
 <p>Weil diese Ausgaben ihre Nutzer nichts kosten. Pflege, Server und Aktualisierungen haben ihren Preis; die Werbung deckt ihn. Der Kauf für den PC entfernt sie nicht vom Telefon.</p>
 <figure><img src="multiplayer-tarot-spiel-ohne-werbung-1.webp" width="1200" height="540" loading="lazy" decoding="async" alt="Multiplayer-Tarot-Spiel ohne Werbung – das Reizen"></figure>
 </section>
 <section class="rules-card">
-<h2>Ein Multiplayer-Tisch, vom Einsatz bis zum letzten Stich</h2>
+<h3 class="ex-h2" data-niv="2">Ein Mehrspieler-Tisch im Tarot-Kartenspiel</h3>
 <p>Gefragt wird nach der Teilnehmerzahl und einem Einsatz von 200 bis 2.000 Jetons. Der Multiplayer sucht verfügbare Partner. Jeder spricht der Reihe nach, vom einfachen Passen bis zur Garde contre. Der Mutigste tritt gegen die anderen an, allein oder mit dem geheimen Verbündeten, den zu fünft der gerufene König bestimmt.</p>
-<h3>Tarot zu fünft, Land der Bündnisse</h3>
+<div class="ex-h3" data-niv="3">Tarot zu fünft, Land der Bündnisse</div>
 <p>Anfangs weiß niemand, mit wem er antritt. Eine wertvolle Karte im richtigen Moment verrät einen Partner; wer nicht sticht, weckt Verdacht. Diese Ungewissheit ist das Salz im <strong>Multiplayer</strong>: Gegen eine Maschine wird Tarot berechnet, gegen Menschen wird es erraten.</p>
 <figure><img src="multiplayer-tarot-spiel-ohne-werbung-2.webp" width="1200" height="540" loading="lazy" decoding="async" alt="Multiplayer-Tarot-Spiel ohne Werbung – der aufgedeckte Chien"></figure>
-<h4>Ein Spiel, das leere Plätze füllt</h4>
+<div class="ex-h4" data-niv="4">Ein Spiel, das leere Plätze füllt</div>
 <p>Ein junger Dienst hat um drei Uhr morgens nicht immer vier freie Unbekannte. Statt dich warten zu lassen, übergibt der Saal die leeren Stühle dem Computer. Tarot beginnt sofort, und ein Freund kann zur nächsten Partie dazukommen.</p>
-<h4>Privater Multiplayer: die Gegner selbst wählen</h4>
+<div class="ex-h4" data-niv="4">Privater Multiplayer: die Gegner selbst wählen</div>
 <p>Der private Tisch entsteht im Chat oder über ein Profil. Du legst den Einsatz fest, verschickst Einladungen, und ein Countdown wartet auf Antworten. Die Gäste kommen von jedem Gerät: einer am Computer, einer im Browser, einer auf Android. Der Multiplayer ist allen Ausgaben gemeinsam, ohne Kaufzwang.</p>
-<h5>Reden, ohne den Tarot-Tisch zu verlassen</h5>
+<div class="ex-h5" data-niv="5">Reden, ohne den Tarot-Tisch zu verlassen</div>
 <p>Fertige Sätze und Emojis genügen zum Grüßen oder Gratulieren. Die volle Tastatur bleibt außerhalb der Runde verfügbar, mit Übersetzung für ausländische Teilnehmer. Eine unpassende Nachricht meldest du mit zweimal Tippen.</p>
 </section>
 <section class="rules-card">
-<h2>Online-Spiel: was Jetons ändern</h2>
+<h4 class="ex-h2" data-niv="2">Die Jetons im Online-Tarot-Kartenspiel</h4>
 <p>In diesem Tarot-Spiel dienen Jetons als Einsatz und haben keinen realen Wert. Man gewinnt sie mit Siegen, dem Tagesbonus oder kurzen Videos auf dem Handy. Der Windows-Kauf bringt 100.000. Zur Festzeit verdoppelt ein <a href="code-promo-jeu-de-tarot_de.html">Rabattcode</a> diese Summe.</p>
-<h3>Verlieren ohne Ruin, auch beim Tarot</h3>
+<div class="ex-h3" data-niv="3">Verlieren ohne Ruin, auch beim Tarot</div>
 <p>Ist der Vorrat leer, bleibt das Spiel gegen den Computer offen, ohne Einsatz. Man gewinnt Vertrauen, probiert eine riskante Garde und kehrt in den Multiplayer zurück.</p>
 <figure><img src="multiplayer-tarot-spiel-ohne-werbung-3.webp" width="1200" height="540" loading="lazy" decoding="async" alt="Multiplayer-Tarot-Spiel ohne Werbung – das Ziel des Alleinspielers"></figure>
 </section>
 <section class="rules-card">
-<h2>Drei Turniertage ohne lästige Werbung</h2>
+<h5 class="ex-h2" data-niv="2">Das Turnier im Tarot-Kartenspiel ohne Werbung</h5>
 <p>Der Freitag eröffnet die Qualifikation, der Samstag den großen Wettbewerb, der Sonntag das Finale. Tarot-Tische haben fünf Plätze. Die Rangliste aktualisiert sich live, Podestplätze bringen Jetons. Der Eintritt kostet sonst 200 Jetons; für PC-Käufer ist er sechs Monate frei, mit dem Dezemberangebot ein Jahr.</p>
-<h4>Ein Spiel am Abend, ohne lange wach zu bleiben</h4>
+<div class="ex-h4" data-niv="4">Ein Spiel am Abend, ohne lange wach zu bleiben</div>
 <p>Die Anmeldung am Abend schließt vor Mitternacht, und jeder trägt seine Runden aus, wann er möchte. Das ganze Wochenende muss man dafür nicht freihalten.</p>
-<h6>Ohne Abo: ein Spiel, das man behält</h6>
+<div class="ex-h6" data-niv="6">Ohne Abo: ein Spiel, das man behält</div>
 <p>Eine einzige Zahlung, keine monatliche Abbuchung. Spätere Windows-Versionen kommen ohne Aufpreis, solange das Projekt weiterlebt. Wie eine Schachtel aus dem Laden, samt Korrekturen.</p>
-<h3>Ohne Werbung gewinnt das Tarot-Gedächtnis</h3>
+<div class="ex-h3" data-niv="3">Ohne Werbung gewinnt das Tarot-Gedächtnis</div>
 <p>Trümpfe zählen, sich merken, wer Herz gestochen hat, die Ablage erraten: Tarot belohnt Aufmerksamkeit. Ohne Werbung und ohne aufspringende Fenster hält sie von Runde zu Runde. Allein ist das ein Detail; im Multiplayer, wo alle auf Fehler lauern, ist es echter Komfort. Ein ruhiges Spiel hilft auch Anfängern: Man liest die Abrechnung nach, versteht die Niederlage und wird besser.</p>
-<h4>Vom Gratis-Spiel zum Spiel ohne Werbung</h4>
+<div class="ex-h4" data-niv="4">Vom Gratis-Spiel zum Spiel ohne Werbung</div>
 <p>Der Wechsel gelingt verlustfrei: gleiches Konto, gleiche Freunde, gleiche Jetons. Das gekaufte Spiel erkennt dein Profil bei der ersten Anmeldung, und der Multiplayer geht weiter, diesmal ohne Werbung.</p>
 </section>
 <section class="rules-card">
-<h2>Für wen ist dieses Multiplayer-Tarot gedacht?</h2>
+<h6 class="ex-h2" data-niv="2">Für wen ist dieses Mehrspieler-Tarot-Kartenspiel?</h6>
 <p>Für den Stammgast, den jede Werbung stört. Für den Haushalt mit gemeinsamem Computer. Für das frühere Klubmitglied, das regelmäßig Multiplayer mit fernen Freunden sucht. Wer nur zweimal im Monat mischt, dem reicht das Gratis-Spiel mit etwas Werbung: zuerst <a href="jouer/">im Browser</a> ausprobieren.</p>
 <p><a class="cta-ecole" href="windows.html?code=NOEL2026#commander">Zur Windows-Version</a></p>
-<h3>Kurze Antworten zu Werbung und Tisch</h3>
+<div class="ex-h3" data-niv="3">Kurze Antworten zu Werbung und Tisch</div>
 <p><strong>Muss ich verbunden bleiben?</strong> Ja, für den Multiplayer; die Erkennung des Kaufs bleibt auf dem Computer gespeichert.</p>
 <p><strong>Wird mein Telefon frei von Werbung?</strong> Nein, nur die Windows-Version.</p>
 <p><strong>Zwei Computer, ein Konto?</strong> Melde dich auf beiden mit dem Kaufkonto an.</p>

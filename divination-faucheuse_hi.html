@@ -173,6 +173,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -207,6 +215,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -255,6 +270,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -325,6 +347,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -343,11 +366,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>यमदूत की भविष्यवाणी: विजेता का गुप्त इनाम</h1>
+<h1 class="ex-h1" data-niv="1">मृत्यु-दूत की भविष्यवाणी, टैरो कार्ड गेम का सरप्राइज़</h1>
 <nav class="main-nav">
 <a class="" href="index_hi.html">होम / गेम</a>
 <a class="" href="regles_hi.html">टैरो के नियम</a>
@@ -380,7 +404,7 @@
 <p>हम यहाँ सब कुछ नहीं बताएँगे: सरप्राइज़ गेम का हिस्सा है। यहाँ बस वह है जो इसे अनुभव करने का मौक़ा पाने के लिए आपको जानना चाहिए।</p>
 </div>
 <div class="info-card">
-<h2>मुख्य बातें</h2>
+<h2 class="ex-h2" data-niv="2">टैरो कार्ड गेम की भविष्यवाणी संक्षेप में</h2>
 <ul>
 <li><strong>केवल विजेता के लिए:</strong> अंतिम कुल में <strong>पहले</strong> स्थान पर रहने वाला खिलाड़ी ही इसका हक़दार है।</li>
 <li><strong>केवल ऑनलाइन:</strong> यह 3 से 5 खिलाड़ियों वाली ऑनलाइन मल्टीप्लेयर टेबल या टूर्नामेंट में मिलता है।</li>
@@ -391,7 +415,7 @@
             <figure class="section-photo"><picture><source srcset="gaming.webp" type="image/webp"><img src="gaming.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="गॉथिक टैरो: मृत्यु देवता की तहखाना, खेल के अंत की भविष्यवाणी का स्थान"></picture><figcaption>गॉथिक टैरो: मृत्यु देवता की तहखाना, खेल के अंत की भविष्यवाणी का स्थान</figcaption></figure>
 </div>
 <div class="info-card">
-<h2>यमदूत का पाठ कैसे अनलॉक करें?</h2>
+<h3 class="ex-h2" data-niv="2">गॉथिक टैरो कार्ड गेम की भविष्यवाणी खोलें</h3>
 <p>शर्त कहने में आसान है, पूरी करने में कहीं ज़्यादा कठिन:</p>
 <ul>
 <li>3, 4 या 5 खिलाड़ियों के साथ <strong>किसी ऑनलाइन गेम</strong> या टूर्नामेंट <strong>से जुड़ें</strong>। AI के ख़िलाफ़ ऑफ़लाइन गेम से भविष्यवाणी नहीं मिलती।</li>
@@ -401,28 +425,28 @@
 <p>दूसरे शब्दों में, आपको असली प्रतिद्वंद्वियों को हराना होगा। अपनी हर संभावना बढ़ाने के लिए ऑनलाइन खेलने से पहले <a href="regles_hi.html">टैरो के पूरे नियम</a> दोहराएँ और <a href="ia-tarot_hi.html">गेम के AI</a> के ख़िलाफ़ अभ्यास करें।</p>
 </div>
 <div class="info-card">
-<h2>जीतने पर क्या होता है?</h2>
+<h4 class="ex-h2" data-niv="2">टैरो कार्ड गेम जीतें और भविष्यवाणी देखें</h4>
 <p>यह हम राज़ रखते हैं। बस इतना कहें कि यमदूत केवल बधाई नहीं देता: वह अपने लोक के द्वार खोलता है और समय निकालकर <strong>टैरो आर्काना में आपकी नियति पढ़ता है</strong>।</p>
             <figure class="section-photo"><picture><source srcset="tarot-gothique.webp" type="image/webp"><img src="tarot-gothique.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="गॉथिक टैरो: मृत्यु देवता के पाठ में चुने गए तीन उलटे पत्ते"></picture><figcaption>गॉथिक टैरो: मृत्यु देवता के पाठ में चुने गए तीन उलटे पत्ते</figcaption></figure>
 <p>यह पल गेम की अंधेरी दुनिया में एक सच्चे गॉथिक मंचन के रूप में रचा गया है। कार्ड आपसे क्या कहते हैं, यह केवल आप जानेंगे।</p>
 </div>
 <div class="info-card">
-<h2>और ज़्यादा व्यक्तिगत भविष्यवाणियाँ</h2>
+<div class="ex-h2" data-niv="2">और ज़्यादा व्यक्तिगत भविष्यवाणियाँ</div>
 <p>आपकी प्रोफ़ाइल में <strong>भविष्य-सूचक टैरो</strong> सेक्शन आपको, अगर आप चाहें, व्यक्तिगत भविष्यवाणियों के लिए कुछ निजी जानकारी भरने देता है। यह वैकल्पिक है और <strong>आपके फ़ोन पर ही रहती है</strong>: इसे ऑनलाइन नहीं भेजा जाता।</p>
 </div>
 <div class="info-card">
-<h2>मुस्कुराते हुए आनंद लेने वाला सरप्राइज़</h2>
+<h5 class="ex-h2" data-niv="2">मुस्कान के साथ खेलने वाला टैरो कार्ड गेम</h5>
 <p>यमदूत की भविष्यवाणी एक <strong>मनोरंजन</strong> है जो गेम के माहौल को आगे बढ़ाता है। इसकी भविष्यवाणियों का कोई वास्तविक मूल्य नहीं है और ये किसी भी सलाह की जगह नहीं लेतीं, चाहे प्रेम हो, पैसा हो या स्वास्थ्य।</p>
 </div>
 <div class="info-card">
-<h2>यमदूत की भविष्यवाणी के बारे में अक्सर पूछे जाने वाले सवाल</h2>
-<h3>क्या मैं AI के ख़िलाफ़ अकेले खेलकर यमदूत का पाठ पा सकता/सकती हूँ?</h3>
+<h6 class="ex-h2" data-niv="2">टैरो कार्ड गेम के मृत्यु-दूत पर सवाल</h6>
+<div class="ex-h3" data-niv="3">क्या मैं AI के ख़िलाफ़ अकेले खेलकर यमदूत का पाठ पा सकता/सकती हूँ?</div>
 <p>नहीं। भविष्यवाणी 3 से 5 खिलाड़ियों वाले किसी ऑनलाइन गेम या टूर्नामेंट के विजेता के लिए आरक्षित है। ऑफ़लाइन गेम अभ्यास के लिए हैं।</p>
-<h3>क्या मुझे हर राउंड जीतना होगा?</h3>
+<div class="ex-h3" data-niv="3">क्या मुझे हर राउंड जीतना होगा?</div>
 <p>नहीं। केवल गेम के अंतिम कुल की रैंकिंग मायने रखती है: आपको पहले स्थान पर रहना होगा।</p>
-<h3>क्या यमदूत की भविष्यवाणी के पैसे लगते हैं?</h3>
+<div class="ex-h3" data-niv="3">क्या यमदूत की भविष्यवाणी के पैसे लगते हैं?</div>
 <p>नहीं। यह गॉथिक टैरो 2026 का हिस्सा है, जो <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" target="_blank">Google Play</a> पर उपलब्ध है।</p>
-<h3>क्या मेरी प्रोफ़ाइल की जानकारी साझा की जाती है?</h3>
+<div class="ex-h3" data-niv="3">क्या मेरी प्रोफ़ाइल की जानकारी साझा की जाती है?</div>
 <p>नहीं। भविष्य-सूचक टैरो सेक्शन की वैकल्पिक जानकारी आपके फ़ोन पर सहेजी जाती है।</p>
 </div>
 <div class="info-card">

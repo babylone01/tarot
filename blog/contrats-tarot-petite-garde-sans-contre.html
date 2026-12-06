@@ -79,6 +79,14 @@
 }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -113,6 +121,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -161,6 +176,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -231,6 +253,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -248,6 +271,7 @@
                          overflow-x: auto; white-space: pre; font-size: 0.9rem; }
         .info-card code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; }
         .info-card h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
+.info-card .ex-h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
         pre, pre code { white-space: pre-wrap; word-break: break-all; overflow-x: auto; max-width: 100%; }
     
         .article-meta { color: var(--text-muted); font-size: 0.9rem; margin: 0 0 0.8rem; opacity: 0.85; }
@@ -273,7 +297,7 @@
 <body>
 
     <header>
-        <h1>Blog Tarot Gothique 2026</h1>
+        <h1 class="ex-h1" data-niv="1">Petite, Garde ou Garde contre : choisir son contrat au jeu de tarot</h1>
         <nav class="main-nav">
             <a href="../">Jeu de tarot</a>
             <a href="../regles.html">Règles du Tarot</a>
@@ -286,11 +310,10 @@
     <main>
 
         <article class="info-card">
-            <h2>Petite, Garde, Garde sans, Garde contre : quel contrat choisir au tarot ?</h2>
             <p class="article-meta">Publié le <time datetime="2026-11-27T06:00:00+00:00">27 novembre 2026</time> par Cyril Darbost</p>
             <div class="article-corps">
 <p>Au tarot, les enchères décident de tout : qui joue seul contre les autres, et combien la donne va rapporter ou coûter. Il existe quatre contrats, du plus faible au plus fort. Voici ce que chacun implique et comment choisir.</p>
-<h2>Les quatre contrats en un coup d'œil</h2>
+<h2 class="ex-h2" data-niv="2">Les quatre contrats du jeu de tarot</h2>
 <table>
 <thead>
 <tr>
@@ -323,15 +346,15 @@
 </tbody>
 </table>
 <p>Chaque joueur, à son tour, passe ou annonce un contrat plus fort que le précédent. Le dernier à avoir parlé devient le preneur.</p>
-<h2>La Petite : jouer prudemment</h2>
+<div class="ex-h2" data-niv="2">La Petite : jouer prudemment</div>
 <p>La Petite permet de prendre avec un jeu moyen tout en profitant du chien. Elle rapporte peu, mais elle coûte peu en cas de chute. C'est le contrat idéal pour apprendre à prendre sans risquer gros.</p>
-<h2>La Garde : le contrat le plus courant</h2>
+<h3 class="ex-h2" data-niv="2">La Garde, contrat phare du jeu de tarot</h3>
 <p>Même fonctionnement que la Petite, mais tout compte double. Prenez une Garde quand votre main est solide par elle-même et que le chien n'est qu'un bonus : plusieurs atouts maîtres, au moins un Bout, et une ou deux couleurs bien tenues.</p>
-<h2>La Garde sans : ne pas voir le chien</h2>
+<div class="ex-h2" data-niv="2">La Garde sans : ne pas voir le chien</div>
 <p>En Garde sans, personne ne voit le chien, mais ses points reviennent au preneur à la fin. Comme vous ne pouvez pas écarter, votre main doit se suffire : beaucoup d'atouts, des Bouts protégés et peu de cartes isolées. Le multiplicateur passe à 4.</p>
-<h2>La Garde contre : tout ou rien</h2>
+<h4 class="ex-h2" data-niv="2">La Garde contre au jeu de tarot</h4>
 <p>En Garde contre, le chien part directement à la défense. C'est le contrat le plus dur, réservé aux mains exceptionnelles, mais il rapporte six fois la valeur de la donne. Une chute en Garde contre peut coûter plusieurs centaines de points.</p>
-<h2>Comment savoir si l'on peut prendre ?</h2>
+<h5 class="ex-h2" data-niv="2">Savoir prendre au jeu de tarot</h5>
 <p>Il n'y a pas de formule magique, mais quelques repères aident les débutants :</p>
 <ul>
 <li><strong>Les Bouts d'abord.</strong> Avec 2 Bouts, il ne faut que 41 points ; sans Bout, il en faut 56. Un Petit seul et mal protégé est un risque plus qu'un atout.</li>
@@ -339,16 +362,16 @@
 <li><strong>Les rois et les coupes.</strong> Des rois secs, ou une couleur absente qui permet de couper, valent souvent autant qu'un gros atout.</li>
 <li><strong>Le nombre de joueurs.</strong> À 5 joueurs, le partenaire appelé compense une main plus courte ; à 3, chacun joue pour soi avec 24 cartes.</li>
 </ul>
-<h2>Un exemple de choix</h2>
+<div class="ex-h2" data-niv="2">Un exemple de choix</div>
 <p>Vous avez le 21, l'Excuse, sept autres atouts dont le 18 et le 19, deux rois et une couleur absente. La Garde est le choix naturel : votre main tient seule et le chien vous aidera à vous débarrasser d'une couleur faible. La Garde sans serait tentante, mais sans écart vous garderez vos cartes faibles jusqu'au bout.</p>
-<h2>S'entraîner sans risque</h2>
+<h6 class="ex-h2" data-niv="2">S'entraîner au jeu de tarot sans risque</h6>
 <p>Le plus sûr pour progresser est de multiplier les donnes. Dans <a href="../index.html">Tarot Gothique 2026</a>, vous pouvez jouer gratuitement contre l'intelligence artificielle <a href="../jouer/">directement dans le navigateur</a>, sans risquer de jetons, et le jeu calcule pour vous le résultat de chaque contrat. Les règles complètes sont sur la page <a href="../regles.html">règles du jeu de tarot</a>.</p>
             </div>
             <p class="cta-linux"><a class="cta-button" href="../jouer/">Jouer gratuitement dans le navigateur</a></p>
         </article>
 
         <section class="info-card" id="commentaires">
-            <h2>Commentaires</h2>
+            <div class="ex-h2" data-niv="2">Commentaires</div>
             <div id="liste-commentaires">Chargement des commentaires…</div>
             <form id="form-commentaire" class="form-commentaire">
                 <label for="pseudo">Pseudo</label>

@@ -173,6 +173,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -207,6 +215,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -255,6 +270,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -325,6 +347,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -343,11 +366,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>गॉथिक टैरो कार्ड गेम का AI: आपका खेल याद रखने वाला प्रतिद्वंद्वी</h1>
+<h1 class="ex-h1" data-niv="1">गॉथिक टैरो कार्ड गेम का AI</h1>
 <nav class="main-nav">
 <a class="" href="index_hi.html">होम / गेम</a>
 <a class="" href="regles_hi.html">टैरो के नियम</a>
@@ -380,7 +404,7 @@
 <p>यह पेज बताता है कि यह AI ठीक-ठीक क्या करता है: एक राउंड के दौरान वह क्या याद रखता है, एक गेम से दूसरे गेम तक आपके बारे में क्या सीखता है, कभी-कभी जान-बूझकर ग़लती क्यों करता है, और प्रतियोगिता में उसका स्तर कैसे ढलता है।</p>
 </div>
 <div class="info-card">
-<h2>इस कार्ड गेम के AI को क्या मज़बूत बनाता है</h2>
+<h2 class="ex-h2" data-niv="2">टैरो कार्ड गेम AI की ताक़त</h2>
 <ul>
 <li><strong>शून्य नियम-विरुद्ध चालें:</strong> वह जो भी कार्ड खेलता है, टैरो के नियमों के अनुसार होता है।</li>
 <li><strong>सोच-समझकर बोली:</strong> लेने से पहले वह अनुभवी खिलाड़ी की तरह अपना हाथ परखता है।</li>
@@ -394,16 +418,16 @@
             <figure class="section-photo"><picture><source srcset="jeux-en-ligne.webp" type="image/webp"><img src="jeux-en-ligne.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="ऑनलाइन गेम्स: गॉथिक टेबल पर 4 खिलाड़ियों के टैरो खेल की पहली चाल"></picture><figcaption>ऑनलाइन गेम्स: गॉथिक टेबल पर 4 खिलाड़ियों के टैरो खेल की पहली चाल</figcaption></figure>
 </div>
 <div class="info-card">
-<h2>एक खिलाड़ी जो हमेशा नियमों का पालन करता है</h2>
+<div class="ex-h2" data-niv="2">एक खिलाड़ी जो हमेशा नियमों का पालन करता है</div>
 <p>हर चाल से पहले AI केवल उन्हीं कार्डों पर विचार करता है जिनकी नियम अनुमति देते हैं: <strong>शुरू किए गए रंग का पालन</strong>, न कर पाए तो <strong>तुरुप से काटना</strong>, ज़रूरत हो तो <strong>ऊँचा तुरुप डालना</strong>। वह कभी नियम-विरुद्ध कार्ड नहीं खेलता, इसलिए उसके ख़िलाफ़ गेम बिल्कुल असली टेबल जैसा चलता है।</p>
 </div>
 <div class="info-card">
-<h2>सोच-समझकर बोली</h2>
+<h3 class="ex-h2" data-niv="2">टैरो कार्ड गेम में सोची-समझी बोली</h3>
 <p>लेने का फ़ैसला करने के लिए AI अनुभवी खिलाड़ी की तरह अपना हाथ जाँचता है: उसके <strong>Bouts</strong>, <strong>तुरुपों की लंबाई और ताक़त</strong>, उसके <strong>बादशाह और बेगम</strong>, उसके <strong>लंबे रंग</strong>, उसके <strong>ख़ाली रंग और अकेले कार्ड</strong>। इसी आधार पर वह Petite से लेकर Garde contre तक सही कॉन्ट्रैक्ट चुनता है, या पास कर देता है।</p>
 <p>वह <strong>कम सुरक्षित Petit</strong> से भी सावधान रहता है: उसे बचाने के लिए बहुत कम तुरुप हों तो वह पकड़ा जा सकता है, और AI फ़ैसला करने से पहले इसे ध्यान में रखता है।</p>
 </div>
 <div class="info-card">
-<h2>अनुभवी खिलाड़ी की तरह बादशाह बुलाना और कार्ड फेंकना</h2>
+<div class="ex-h2" data-niv="2">अनुभवी खिलाड़ी की तरह बादशाह बुलाना और कार्ड फेंकना</div>
 <p>5 खिलाड़ियों के गेम में टेकर बना AI <strong>अपने सबसे लंबे रंग का वह बादशाह बुलाता है</strong> जो उसके पास नहीं है: वह अपनी ताक़त पर भरोसा करता है और दूसरों को उस रंग में तुरुप चलने पर मजबूर करता है। वह ख़ुद को केवल अंतिम उपाय के रूप में बुलाता है। कार्ड फेंकते समय वह ऐसे करता है:</p>
 <ul>
 <li><strong>पहले से तैयार ख़ाली रंग:</strong> वह ख़ाली रंग बनाने के लिए पहले अपने सबसे छोटे रंग फेंकता है।</li>
@@ -413,7 +437,7 @@
 </ul>
 </div>
 <div class="info-card">
-<h2>राउंड की पूरी याददाश्त</h2>
+<h4 class="ex-h2" data-niv="2">पूरी याददाश्त वाला टैरो कार्ड गेम AI</h4>
 <p>हर राउंड के दौरान AI वह सब दर्ज करता है जो एक बहुत अच्छा खिलाड़ी याद रखता है। अगले राउंड के लिए सब कुछ रीसेट हो जाता है।</p>
 <ul>
 <li><strong>खेले गए कार्ड:</strong> पहली ट्रिक से खेला गया हर कार्ड। इसलिए वह जानता है कि हर रंग के कौन-से कार्ड अभी भी छिपे हैं, और <strong>मास्टर कार्ड</strong> पहचान लेता है।</li>
@@ -425,7 +449,7 @@
 <p><strong>5 खिलाड़ियों के गेम में वह छिपे साथी की खोजबीन करता है</strong>: जो खिलाड़ी टेकर की ट्रिक में अंक डालता है वह संदिग्ध बन जाता है, जो बचाव पक्ष की ट्रिक में डालता है वह भरोसा दिलाता है, और बुलाया गया बादशाह दिखते ही साथी की पुष्टि हो जाती है। बचाव में, दूसरी ट्रिक पर, वह बादशाह को बाहर निकालने के लिए बुलाए गए रंग के सबसे छोटे कार्ड से शुरुआत तक करता है।</p>
 </div>
 <div class="info-card">
-<h2>हर ट्रिक पर संभावनाएँ</h2>
+<div class="ex-h2" data-niv="2">हर ट्रिक पर संभावनाएँ</div>
 <p>अपनी याददाश्त की बदौलत AI खेलने से पहले गणना करता है:</p>
 <ul>
 <li><strong>तुरुप से कटने का जोखिम:</strong> जिस खिलाड़ी के पास उस रंग के कार्ड ख़त्म हो गए पर तुरुप हैं, वह काटेगा; वरना AI उसकी काटने की प्रवृत्ति को ध्यान में रखते हुए इस संभावना का अनुमान लगाता है कि उसके पास कोई भी छिपा कार्ड नहीं है।</li>
@@ -434,7 +458,7 @@
 <p><strong>रंग का पालन करते समय</strong> वह ट्रिक में अंक डालता है जब यह सुरक्षित हो या ट्रिक किसी पक्के साथी को जा रही हो। <strong>कार्ड फेंकते समय</strong> वह अपने बादशाह के रंग का संकेत देता है या किसी छोटे रंग के नीचे कार्ड से ख़ाली रंग बनाता है। <strong>शुरुआत करते समय</strong> वह हमले और बचाव में अलग रणनीति अपनाता है, और ऐसा रंग पसंद करता है जिसे कोई प्रतिद्वंद्वी काट न सके।</p>
 </div>
 <div class="info-card">
-<h2>Petit पर महारत</h2>
+<div class="ex-h2" data-niv="2">Petit पर महारत</div>
 <ul>
 <li><strong>तुरुपों से भरे हाथ के साथ:</strong> वह Petit को <strong>आख़िरी ट्रिक</strong> के लिए बचाकर रखता है, बशर्ते उसकी गणना अच्छी संभावना दे: वह अपने तुरुपों की तुलना प्रतिद्वंद्वियों के हाथों में अभी छिपे तुरुपों से करता है।</li>
 <li><strong>कम तुरुप होने पर, या जोखिम बढ़ने पर:</strong> वह किसी सुरक्षित ट्रिक में डालकर जितनी जल्दी हो सके <strong>Petit को बचा लेता है</strong>।</li>
@@ -442,7 +466,7 @@
 <p>Petit (तुरुप का 1) तीन Bouts में से एक है और आख़िरी ट्रिक में खेले जाने पर बोनस दिलाता है। AI इसे व्यवस्थित ढंग से संभालता है:</p>
 </div>
 <div class="info-card">
-<h2>एक AI जो आपकी आदतें सीखता है</h2>
+<h5 class="ex-h2" data-niv="2">आपकी आदतें सीखने वाला टैरो कार्ड गेम AI</h5>
 <p>एक राउंड से दूसरे राउंड तक AI देखता है कि हर खिलाड़ी कैसे खेलता है और उसकी निभाई भूमिका (टेकर, बचाव या साथी) के अनुसार छाँटी गई प्रोफ़ाइल बनाता है।</p>
 <p>वह इस निगरानी को हर खिलाड़ी की <strong>समग्र प्रोफ़ाइल</strong> से पूरा करता है: वह कितनी बार लेता है, पसंदीदा कॉन्ट्रैक्ट, आक्रामकता, काटने की प्रवृत्ति, सफलता दर।</p>
 <p>कोई आदत तभी गिनी जाती है जब वह <strong>पर्याप्त बार देखी गई हो</strong>, और <strong>हाल के मौक़ों को ज़्यादा महत्व मिलता है</strong>: शैली बदलने वाले खिलाड़ी को जल्दी दोबारा आँका जाता है, और सिर्फ़ एक गेम कभी किसी पर ठप्पा लगाने के लिए काफ़ी नहीं होता।</p>
@@ -463,12 +487,12 @@
 </table></div>
 </div>
 <div class="info-card">
-<h2>तटस्थ कार्डों पर 7% मानवीय कारक</h2>
+<div class="ex-h2" data-niv="2">तटस्थ कार्डों पर 7% मानवीय कारक</div>
 <p>हमेशा सबसे सटीक चाल चलने वाला AI अनुमान लगाने लायक़ होता है और उसका सामना करने में ज़्यादा मज़ा नहीं आता। इसलिए अपने <strong>लगभग 7% फ़ैसलों में</strong> गॉथिक टैरो AI सबसे अच्छे कार्ड के बजाय कोई दूसरा नीचा कार्ड खेलता है, जैसा कोई इंसानी खिलाड़ी करता।</p>
 <p>यह मानवीय कारक केवल <strong>तटस्थ कार्डों</strong> पर लागू होता है: अंकों वाला कार्ड, तुरुप, Petit या Excuse <strong>कभी नहीं</strong>, और कभी ऐसी चाल नहीं जो ट्रिक का विजेता बदल दे। AI अपने खेल में बदलाव करता है, पर प्रतिद्वंद्वियों को कभी अंक नहीं देता।</p>
 </div>
 <div class="info-card">
-<h2>टूर्नामेंट के अनुसार ढला स्तर</h2>
+<div class="ex-h2" data-niv="2">टूर्नामेंट के अनुसार ढला स्तर</div>
 <p>टूर्नामेंट के बाहर AI पूरी ताक़त से खेलता है, केवल 7% मानवीय कारक के साथ। <strong>वीकेंड टूर्नामेंट</strong> में बॉट्स का स्तर खिलाड़ी की उस श्रेणी पर निर्भर करता है जो सर्वर उसकी <strong>जीत दर</strong> के अनुसार तय करता है।</p>
 <div class="table-defile"><table>
 <tr><th scope="col">श्रेणी</th><th scope="col">निर्धारण</th><th scope="col">टेबल के बॉट्स की बेतरतीब चालें</th></tr>
@@ -479,14 +503,14 @@
 <p>श्रेणी शुक्रवार के क्वालिफ़ायर के अंत में तय होती है और चुनी नहीं जा सकती। निचले स्तर का बॉट खेल और बोली दोनों में ज़्यादा ग़लतियाँ करता है, और आपकी आदतों पर कम ध्यान देता है।</p>
 </div>
 <div class="info-card">
-<h2>AI के बारे में अक्सर पूछे जाने वाले सवाल</h2>
-<h3>क्या मैं कंप्यूटर के ख़िलाफ़ अकेले टैरो खेल सकता/सकती हूँ?</h3>
+<h6 class="ex-h2" data-niv="2">टैरो कार्ड गेम AI पर सवाल</h6>
+<div class="ex-h3" data-niv="3">क्या मैं कंप्यूटर के ख़िलाफ़ अकेले टैरो खेल सकता/सकती हूँ?</div>
 <p>हाँ। ख़ाली सीटें AI भरता है: आप Android स्मार्टफ़ोन या टैबलेट पर अकेले 3, 4 या 5 खिलाड़ियों का पूरा टैरो गेम खेल सकते हैं।</p>
-<h3>क्या AI मेरे कार्ड देख सकता है?</h3>
+<div class="ex-h3" data-niv="3">क्या AI मेरे कार्ड देख सकता है?</div>
 <p>नहीं। वह केवल अपना हाथ और वे कार्ड जानता है जो सबको दिखते हैं; उसके निष्कर्ष खेली गई ट्रिक से आते हैं, ठीक इंसानी खिलाड़ी की तरह।</p>
-<h3>क्या AI मेरे स्तर के अनुसार ढलता है?</h3>
+<div class="ex-h3" data-niv="3">क्या AI मेरे स्तर के अनुसार ढलता है?</div>
 <p>टूर्नामेंट में हाँ: बॉट्स का स्तर आपकी जीत दर से गणना की गई आपकी श्रेणी पर निर्भर करता है। टूर्नामेंट के बाहर AI पूरी ताक़त से खेलता है, लगभग 7% जान-बूझकर अपूर्ण चालों के साथ।</p>
-<h3>क्या मेरी खेलने की आदतें इंटरनेट पर भेजी जाती हैं?</h3>
+<div class="ex-h3" data-niv="3">क्या मेरी खेलने की आदतें इंटरनेट पर भेजी जाती हैं?</div>
 <p>नहीं। आपकी आदतों की प्रोफ़ाइल आपके डिवाइस पर रहती है। आपकी टूर्नामेंट श्रेणी तय करने के लिए सर्वर पर केवल आपके खेले और जीते गए राउंड की संख्या भेजी जाती है।</p>
 </div>
 <div class="info-card">

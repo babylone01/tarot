@@ -79,6 +79,14 @@
 }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -113,6 +121,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -161,6 +176,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -231,6 +253,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
@@ -248,6 +271,7 @@
                          overflow-x: auto; white-space: pre; font-size: 0.9rem; }
         .info-card code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; }
         .info-card h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
+.info-card .ex-h4 { margin: 1rem 0 0.4rem; color: var(--primary-gold); font-size: 1rem; }
         pre, pre code { white-space: pre-wrap; word-break: break-all; overflow-x: auto; max-width: 100%; }
     
         .article-meta { color: var(--text-muted); font-size: 0.9rem; margin: 0 0 0.8rem; opacity: 0.85; }
@@ -273,7 +297,7 @@
 <body>
 
     <header>
-        <h1>Blog Tarot Gothique 2026</h1>
+        <h1 class="ex-h1" data-niv="1">Où jouer au jeu de tarot Tarot Gothique 2026</h1>
         <nav class="main-nav">
             <a href="../">Jeu de tarot</a>
             <a href="../regles.html">Règles du Tarot</a>
@@ -286,19 +310,18 @@
     <main>
 
         <article class="info-card">
-            <h2>Tarot Gothique 2026 : où et comment jouer (navigateur, Linux, Windows, Android)</h2>
             <p class="article-meta">Publié le <time datetime="2026-11-18T17:13:22.400799+00:00">18 novembre 2026</time> par Cyril Darbost</p>
             <div class="article-corps">
 <p><strong>Tarot Gothique 2026</strong> est un jeu de tarot français à 3, 4 ou 5 joueurs, dans une ambiance gothique. On y joue en solo contre l’IA ou en ligne contre d’autres joueurs. Ce premier article du blog fait le point sur les versions disponibles aujourd’hui.</p>
-<h2>Dans le navigateur : gratuit, sans rien installer</h2>
+<h2 class="ex-h2" data-niv="2">Le jeu de tarot dans le navigateur</h2>
 <p>La façon la plus simple de découvrir le jeu : <a href="../jouer/">jouer dans le navigateur</a>. Le mode solo contre l’IA est gratuit et ne demande pas de compte. Pour jouer en ligne, un compte permet de retrouver ses jetons et ses amis.</p>
-<h2>Sur Linux : gratuit, en archive .tar.gz</h2>
+<h3 class="ex-h2" data-niv="2">Le jeu de tarot Linux en archive .tar.gz</h3>
 <p>Une version Linux 64 bits est disponible gratuitement. Le <a href="../linux.html">guide d’installation pour Linux</a> donne les commandes pour Ubuntu, Debian, Fedora et Arch.</p>
-<h2>Sur PC Windows : 9,90 €, paiement unique</h2>
+<h4 class="ex-h2" data-niv="2">Le jeu de tarot sur PC Windows</h4>
 <p>La <a href="../windows.html">version Windows</a> est conçue pour Windows 10 et 11. Elle coûte 9,90 € en une seule fois et comprend 100 000 jetons, un pack de bienvenue, aucune publicité, les mises à jour à vie et 6 mois de tournois.</p>
-<h2>Sur Android : Google Play</h2>
+<h5 class="ex-h2" data-niv="2">Le jeu de tarot sur Google Play</h5>
 <p>L’application Android pour smartphones et tablettes s’installe depuis sa <a href="https://play.google.com/store/apps/details?id=com.clea.tarot">fiche Google Play</a>.</p>
-<h2>Ce que l’on retrouve dans toutes les versions</h2>
+<h6 class="ex-h2" data-niv="2">Le même jeu de tarot sur toutes les versions</h6>
 <ul>
 <li>les <a href="../regles.html">règles du tarot</a> à 3, 4 et 5 joueurs : enchères de la Prise à la Garde contre, poignées, chelem, petit au bout ;</li>
 <li>un didacticiel pour la première partie ;</li>
@@ -307,14 +330,14 @@
 <li>le jeu et le site en 15 langues.</li>
 </ul>
 <p>Les illustrations du jeu ont été créées avec l’aide de l’IA.</p>
-<h2>Et ensuite ?</h2>
+<div class="ex-h2" data-niv="2">Et ensuite ?</div>
 <p>Ce blog publiera les nouveautés du jeu, des conseils pour progresser au tarot et les coulisses du développement. Pour suivre les annonces ou poser une question, rejoignez aussi le <a href="https://discord.gg/rFCtgdkGU">serveur Discord</a>. Les commentaires sont ouverts en bas de chaque article.</p>
             </div>
             <p class="cta-linux"><a class="cta-button" href="../jouer/">Jouer gratuitement dans le navigateur</a></p>
         </article>
 
         <section class="info-card" id="commentaires">
-            <h2>Commentaires</h2>
+            <div class="ex-h2" data-niv="2">Commentaires</div>
             <div id="liste-commentaires">Chargement des commentaires…</div>
             <form id="form-commentaire" class="form-commentaire">
                 <label for="pseudo">Pseudo</label>

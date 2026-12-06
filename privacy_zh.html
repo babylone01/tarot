@@ -116,6 +116,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -150,6 +158,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.4rem;
@@ -219,6 +234,7 @@
             flex-shrink: 0;
         }
         .feature-card h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
+.feature-card .ex-h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
         .feature-card p { color: var(--text-muted); font-size: 0.85rem; margin: 0; line-height: 1.3; }
         .cta-container { text-align: center; margin: 0.2rem 0; flex-shrink: 0; }
         .cta-button {
@@ -269,11 +285,12 @@
         main a { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>隐私政策</h1>
+        <h1 class="ex-h1" data-niv="1">塔罗纸牌游戏隐私政策</h1>
         
         <nav class="main-nav">
             <a href="index_zh.html" class="">首页</a>
@@ -307,47 +324,47 @@
 <p>本政策说明 Tarot Gothique 2026 处理哪些数据、为何处理、与谁共享、保存多久，以及如何行使您的权利。适用于应用（Android、Windows 和网页版）及本网站。最后更新：2026年11月24日。</p>
 </div>
 <div>
-<h2>1. 数据控制者</h2>
+<div class="ex-h2" data-niv="2">1. 数据控制者</div>
 <p><strong>Cyril Darbost</strong> — 如有任何问题或请求：<a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>。</p>
 </div>
 <div>
-<h2>2. 发送到我们服务器的数据</h2>
+<h2 class="ex-h2" data-niv="2">发送到服务器的塔罗纸牌游戏数据</h2>
 <ul><li><strong>账户</strong>（在线对战）：标识符、电子邮箱，使用 Google 登录时还包括账户名称和头像照片。</li><li><strong>个人资料</strong>：昵称、头像、性别、您填写的地区和城市、您添加的照片。</li><li><strong>游戏</strong>：牌桌、分数、比赛（已玩和获胜的局数）、筹码余额及变动、通过 Google Play 的购买。</li><li><strong>交流</strong>：聊天消息、邀请、好友列表和在线状态（好友可见）、举报。</li><li><strong>技术数据</strong>：错误和崩溃报告（错误信息和堆栈跟踪、设备或浏览器的型号与系统、应用版本、登录时的账户标识符）以及您在设置中报告的问题。</li><li><strong>广告</strong>：Google AdMob SDK 可能收集设备的广告 ID、IP 地址（大致位置）以及使用和崩溃数据。在欧洲，Google 会在启动时征求您的选择；您可随时通过应用中的广告选项按钮更改。</li><li>您对使用条款和本政策的<strong>同意</strong>（日期和版本）。</li></ul><p>离线模式不传输任何游戏数据。</p>
 </div>
 <div>
-<h2>3. 保留在您设备上的数据</h2>
+<h3 class="ex-h2" data-niv="2">保存在设备上的塔罗纸牌游戏数据</h3>
 <p>从不发送：您的设置、应用对手的记忆（对局中观察到的您的打牌习惯）、为占卜塔罗输入的姓名、城市和出生日期、视频和广告计数器，以及您的登录会话。卸载应用或清除其数据即可删除。</p>
 </div>
 <div>
-<h2>4. 用途与法律依据</h2>
+<div class="ex-h2" data-niv="2">4. 用途与法律依据</div>
 <ul><li>运行在线对战（牌桌、排行、聊天、好友、资料），管理筹码和购买：履行您所使用的服务。</li><li>内容管理、安全、防欺诈和错误修复：发行者的正当利益。</li><li>个性化广告：您的同意，可随时撤回。</li></ul><p>您的数据绝不出售。</p>
 </div>
 <div>
-<h2>5. 安全与加密</h2>
+<div class="ex-h2" data-niv="2">5. 安全与加密</div>
 <p>应用与服务器之间的所有通信均已加密（HTTPS / TLS）。数据托管于 Supabase，并在其磁盘上加密存储。由服务器校验的访问规则可防止玩家读取或修改他人的数据。使用 Google 登录时，应用从不接触您的密码；使用密码登录时，密码加密传输，仅保存其受保护的（哈希）形式。敏感操作（筹码、奖励、购买、比赛）由服务器校验。</p>
 </div>
 <div>
-<h2>6. 共享与服务提供商</h2>
+<h4 class="ex-h2" data-niv="2">塔罗纸牌游戏数据共享</h4>
 <p>仅与提供服务所必需的提供商共享：<strong>Supabase</strong>（托管和数据库）、<strong>Google</strong>（登录、Google Play、AdMob 广告）、<strong>Cloudflare</strong>（登录时的防机器人验证）、<strong>Stripe</strong>（网页商店付款：你的银行卡信息仅由 Stripe 处理；发票保存 10 年）以及 <strong>Resend</strong>（向开发者发送错误警报）。其中部分提供商在欧盟以外处理数据，并采用 GDPR 规定的保障措施（标准合同条款）。您的昵称、头像和公开资料对其他在线玩家可见。</p>
 </div>
 <div>
-<h2>7. 保存期限</h2>
+<div class="ex-h2" data-niv="2">7. 保存期限</div>
 <ul><li>账户、资料和游戏数据：在您的账户有效期间。</li><li>错误报告：90 天后自动删除。</li><li>删除账户后：仅保留不含您身份的购买凭证，以及您邮箱的不可读指纹，以防同一地址重复领取欢迎奖励。</li></ul>
 </div>
 <div>
-<h2>8. 删除账户</h2>
+<h5 class="ex-h2" data-niv="2">删除塔罗纸牌游戏账户</h5>
 <p>在应用中：“我的账户”窗口中的删除账户按钮，删除立即生效。无法使用应用时：请按照<a href="delete_zh.html">删除账户</a>页面操作，请求将在 72 小时内处理。</p>
 </div>
 <div>
-<h2>9. 您的权利（GDPR）</h2>
+<h6 class="ex-h2" data-niv="2">塔罗纸牌游戏中的GDPR权利</h6>
 <p>您可以写信至 <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>，要求访问、更正、删除您的数据，反对其使用，获取其副本或撤回同意。您也可以向数据保护机构投诉（在法国为 CNIL：<a href="https://www.cnil.fr">www.cnil.fr</a>）。</p>
 </div>
 <div>
-<h2>10. 未成年人</h2>
+<div class="ex-h2" data-niv="2">10. 未成年人</div>
 <p>在线对战仅限 15 岁及以上玩家，或已获得父母同意的玩家。</p>
 </div>
 <div>
-<h2>11. 本网站</h2>
+<div class="ex-h2" data-niv="2">11. 本网站</div>
 <p>本网站不使用 Cookie，也不使用任何访问统计工具。网站托管于 GitHub Pages，后者会为提供页面和保障安全而在技术上处理访问者的 IP 地址。</p>
                 <p>游戏的网页、Linux 和 Windows 版本可能在一局结束后展示广告，绝不会在游戏过程中展示；横幅由本网站提供，不使用广告 Cookie。</p>
 </div>

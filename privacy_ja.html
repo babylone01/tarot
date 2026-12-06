@@ -116,6 +116,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -150,6 +158,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.4rem;
@@ -219,6 +234,7 @@
             flex-shrink: 0;
         }
         .feature-card h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
+.feature-card .ex-h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
         .feature-card p { color: var(--text-muted); font-size: 0.85rem; margin: 0; line-height: 1.3; }
         .cta-container { text-align: center; margin: 0.2rem 0; flex-shrink: 0; }
         .cta-button {
@@ -269,11 +285,12 @@
         main a { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>プライバシーポリシー</h1>
+        <h1 class="ex-h1" data-niv="1">タロットカードゲームのプライバシー</h1>
         
         <nav class="main-nav">
             <a href="index_ja.html" class="">ホーム</a>
@@ -307,47 +324,47 @@
 <p>このポリシーでは、Tarot Gothique 2026 がどのデータを、なぜ、誰と、どのくらいの期間扱うか、そしてあなたの権利の行使方法を説明します。アプリ（Android、Windows、Web 版）とこのサイトに適用されます。最終更新日：2026年11月24日。</p>
 </div>
 <div>
-<h2>1. 管理者</h2>
+<div class="ex-h2" data-niv="2">1. 管理者</div>
 <p><strong>Cyril Darbost</strong> — ご質問・ご依頼はこちら：<a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>。</p>
 </div>
 <div>
-<h2>2. サーバーに送信されるデータ</h2>
+<h2 class="ex-h2" data-niv="2">サーバーに送られるタロットカードゲームのデータ</h2>
 <ul><li><strong>アカウント</strong>（オンライン対戦）：識別子、メールアドレス、Google ログインの場合はアカウントの名前と写真。</li><li><strong>プロフィール</strong>：ニックネーム、アバター、性別、入力した場合は地域と都市、追加した写真。</li><li><strong>ゲーム</strong>：テーブル、スコア、大会（プレイ・勝利したラウンド）、チップ残高と履歴、Google Play での購入。</li><li><strong>交流</strong>：チャットメッセージ、招待、フレンドリストとオンライン状態（フレンドに表示）、通報。</li><li><strong>技術データ</strong>：エラー・クラッシュレポート（エラーメッセージとスタックトレース、端末またはブラウザの機種とシステム、アプリのバージョン、ログイン中はアカウント識別子）と、設定から報告された問題。</li><li><strong>広告</strong>：Google AdMob SDK は端末の広告 ID、IP アドレス（おおよその位置）、利用状況とクラッシュのデータを収集することがあります。欧州では起動時に Google が選択を求め、アプリの広告設定ボタンからいつでも変更できます。</li><li>利用規約と本ポリシーへの<strong>同意</strong>（日付とバージョン）。</li></ul><p>オフラインモードではゲームデータを一切送信しません。</p>
 </div>
 <div>
-<h2>3. 端末内に残るデータ</h2>
+<h3 class="ex-h2" data-niv="2">端末に残るタロットカードゲームのデータ</h3>
 <p>送信されることはありません：設定、アプリの対戦相手の記憶（対局中に観察されたあなたのプレイ傾向）、占いタロットのために入力した名前・都市・生年月日、動画と広告のカウンター、ログインセッション。アプリのアンインストールまたはデータ消去で削除されます。</p>
 </div>
 <div>
-<h2>4. 利用目的と法的根拠</h2>
+<div class="ex-h2" data-niv="2">4. 利用目的と法的根拠</div>
 <ul><li>オンライン対戦の運営（テーブル、ランキング、チャット、フレンド、プロフィール）、チップと購入の管理：ご利用のサービスの提供。</li><li>モデレーション、セキュリティ、不正防止、不具合の修正：運営者の正当な利益。</li><li>パーソナライズ広告：あなたの同意（いつでも撤回できます）。</li></ul><p>あなたのデータが販売されることはありません。</p>
 </div>
 <div>
-<h2>5. セキュリティと暗号化</h2>
+<div class="ex-h2" data-niv="2">5. セキュリティと暗号化</div>
 <p>アプリとサーバー間の通信はすべて暗号化されています（HTTPS / TLS）。データは Supabase でホストされ、ディスク上で暗号化されます。サーバーが検証するアクセスルールにより、他のプレイヤーのデータを読んだり変更したりすることはできません。Google ログインではアプリがパスワードを見ることはなく、パスワードでのログインでは暗号化して送信され、保護された形（ハッシュ）のみが保存されます。重要な操作（チップ、ボーナス、購入、大会）はサーバーが検証します。</p>
 </div>
 <div>
-<h2>6. 共有と委託先</h2>
+<h4 class="ex-h2" data-niv="2">タロットカードゲームのデータ共有</h4>
 <p>サービスに必要な委託先とのみ共有します：<strong>Supabase</strong>（ホスティングとデータベース）、<strong>Google</strong>（ログイン、Google Play、AdMob 広告）、<strong>Cloudflare</strong>（ログイン時のボット確認）、<strong>Stripe</strong>（Web ショップの決済：カード情報は Stripe のみが扱います。請求書は10年間保存）、<strong>Resend</strong>（開発者へのエラー通知の送信）。一部は GDPR が定める保護措置（標準契約条項）のもと、欧州連合の外でデータを処理します。ニックネーム、アバター、公開プロフィールは他のオンラインプレイヤーに表示されます。</p>
 </div>
 <div>
-<h2>7. 保存期間</h2>
+<div class="ex-h2" data-niv="2">7. 保存期間</div>
 <ul><li>アカウント、プロフィール、ゲームデータ：アカウントが有効な間。</li><li>エラーレポート：90日間保存後、自動的に削除。</li><li>アカウント削除後：購入の証明のみを本人情報なしで保持し、同じアドレスへの歓迎ボーナスの再付与を防ぐため、メールの判読不能なフィンガープリントを保持します。</li></ul>
 </div>
 <div>
-<h2>8. アカウントの削除</h2>
+<h5 class="ex-h2" data-niv="2">タロットカードゲームのアカウント削除</h5>
 <p>アプリ内：「マイアカウント」画面のアカウント削除ボタン。削除は即時に行われます。アプリを利用できない場合：<a href="delete_ja.html">アカウント削除</a>ページの手順に従ってください。72時間以内に対応します。</p>
 </div>
 <div>
-<h2>9. あなたの権利（GDPR）</h2>
+<h6 class="ex-h2" data-niv="2">タロットカードゲームとGDPR上の権利</h6>
 <p><a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a> までご連絡いただければ、データへのアクセス、訂正、削除、利用への異議、ポータビリティ、同意の撤回を行えます。データ保護機関に苦情を申し立てることもできます（フランスでは CNIL：<a href="https://www.cnil.fr">www.cnil.fr</a>）。</p>
 </div>
 <div>
-<h2>10. 未成年者</h2>
+<div class="ex-h2" data-niv="2">10. 未成年者</div>
 <p>オンライン対戦は15歳以上、または保護者の同意を得たプレイヤーに限ります。</p>
 </div>
 <div>
-<h2>11. このサイト</h2>
+<div class="ex-h2" data-niv="2">11. このサイト</div>
 <p>このサイトは Cookie もアクセス解析ツールも使用していません。GitHub Pages でホストされており、ページの配信と安全確保のため、訪問者の IP アドレスが技術的に処理されます。</p>
                 <p>Web、Linux、Windows 版のゲームでは、プレイ中ではなくゲーム終了後に広告が表示されることがあります。バナーは広告 Cookie なしで当サイトから配信されます。</p>
 </div>

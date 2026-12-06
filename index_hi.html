@@ -205,6 +205,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.78);
@@ -241,6 +249,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.6rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.6rem;
@@ -296,6 +311,12 @@
             margin: 0 0 0.3rem 0;
             text-shadow: 0 1px 3px rgba(0,0,0,0.8);
         }
+.top-description .ex-h2 {
+            color: #ffffff;
+            font-size: 1.25rem;
+            margin: 0 0 0.3rem 0;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+        }
         .top-description p {
             color: var(--text-muted);
             font-size: 0.92rem;
@@ -343,6 +364,11 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .feature-card h3 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.02rem;
+        }
+.feature-card .ex-h3 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.02rem;
@@ -407,7 +433,17 @@
             font-size: 1.12rem;
             margin: 0 0 0.45rem 0;
         }
+.content-card .ex-h2 {
+            color: var(--primary-gold);
+            font-size: 1.12rem;
+            margin: 0 0 0.45rem 0;
+        }
         .content-card h3 {
+            color: #ffffff;
+            font-size: 0.98rem;
+            margin: 0.7rem 0 0.25rem 0;
+        }
+.content-card .ex-h3 {
             color: #ffffff;
             font-size: 0.98rem;
             margin: 0.7rem 0 0.25rem 0;
@@ -461,6 +497,7 @@
         .video-facade:focus-visible { outline: 3px solid var(--primary-gold); outline-offset: 2px; }
         .teaser-faucheuse { border: 1px solid var(--primary-gold); box-shadow: 0 0 18px rgba(243, 208, 96, 0.25); }
         .teaser-faucheuse h2 { color: var(--primary-gold); }
+.teaser-faucheuse .ex-h2 { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
         .section-photo { margin: 1rem 0; }
         .section-photo img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid rgba(212,175,55,0.35); }
@@ -470,6 +507,7 @@
         /* Section « Télécharger » : une carte par plateforme. */
         .telechargement { width: 100%; max-width: 1170px; box-sizing: border-box; margin: 2rem auto; padding: 0 16px; text-align: center; }
         .telechargement > h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
+.telechargement > .ex-h2 { color: var(--primary-gold); margin-bottom: 0.4rem; }
         .telechargement > p { opacity: 0.85; margin-top: 0; }
         .plateformes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 1.2rem 0; }
         @media (max-width: 900px) { .plateformes { grid-template-columns: repeat(2, 1fr); } }
@@ -478,6 +516,7 @@
                       border: 1px solid rgba(212, 175, 55, 0.35); background: rgba(20, 16, 28, 0.85); color: inherit; }
         .plateforme svg { color: var(--primary-gold); }
         .plateforme h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
+.plateforme .ex-h3 { margin: 0.2rem 0 0; color: var(--primary-gold); }
         .plateforme p { margin: 0; font-size: 0.92rem; opacity: 0.85; flex-grow: 1; }
         .plateforme .bouton-plateforme { display: inline-block; margin-top: 0.4rem; padding: 0.6rem 1.2rem; border-radius: 30px; font-weight: 700;
                       text-decoration: none; background: var(--primary-gold); color: #14101c; }
@@ -487,11 +526,12 @@
         .plateforme .badge { margin-top: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 30px; border: 1px solid var(--primary-gold);
                       color: var(--primary-gold); font-size: 0.85rem; font-weight: 700; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>टैरो मुफ़्त में ऑनलाइन खेलें, 3, 4 या 5 खिलाड़ियों के साथ</h1>
+<h1 class="ex-h1" data-niv="1">गॉथिक टैरो कार्ड गेम</h1>
 <nav class="main-nav">
 <a class="active" href="index_hi.html">होम / गेम</a>
 <a class="" href="regles_hi.html">टैरो के नियम</a>
@@ -519,12 +559,12 @@
 </header>
 <main>
 <div class="top-description">
-<h2>ब्राउज़र, Linux और Android पर ऑनलाइन टैरो गेम</h2>
+<h2 class="ex-h2" data-niv="2">ख़ास गॉथिक टैरो कार्ड गेम</h2>
 <p>गॉथिक टैरो 2026 की आधिकारिक वेबसाइट पर आपका स्वागत है, जो Android के लिए एक सोशल टैरो गेम है। सुनहरे सजावट वाली गॉथिक दुनिया में, 3, 4 और 5 खिलाड़ियों के फ़्रेंच टैरो नियमों के साथ, दूसरों के ख़िलाफ़ ऑनलाइन खेलें या AI के ख़िलाफ़ अकेले अभ्यास करें।</p>
 <p>Android पर, सीधे अपने ब्राउज़र में या Linux पर खेलें: रियल-टाइम मल्टीप्लेयर टेबल से जुड़ें या कोई दूसरा खिलाड़ी न होने पर भी अकेले गेम शुरू करें।</p>
             <div class="cta-container"><a class="cta-button" href="jouer/">अभी खेलें</a></div>
 </div>
-<!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">क्रिसमस उपहार – कोड NOEL 2026</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Windows संस्करण 9.90 € के बजाय 7.92 €, दोगुने टोकन और पैक, 1 साल के टूर्नामेंट। 31 दिसंबर 2026 तक।</p><a class="cta-button" href="noel-2026_hi.html">क्रिसमस ऑफ़र देखें</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h2 style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem">टैरो स्कूल</h2><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">क़दम-दर-क़दम टैरो खेलना सीखें: एनिमेटेड पाठ, मार्गदर्शित खेल और समझाए गए नियम। मुफ़्त।</p><a class="cta-button" href="ecole-du-tarot_hi.html">टैरो स्कूल देखें</a></div></section><!-- ECOLE-NOEL:FIN -->
+<!-- ECOLE-NOEL:DEBUT --><section style="display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:stretch"><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><div class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">क्रिसमस उपहार – कोड NOEL 2026</div><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">Windows संस्करण 9.90 € के बजाय 7.92 €, दोगुने टोकन और पैक, 1 साल के टूर्नामेंट। 31 दिसंबर 2026 तक।</p><a class="cta-button" href="noel-2026_hi.html">क्रिसमस ऑफ़र देखें</a></div><div style="flex:1 1 280px;background:rgba(22,22,34,.88);border:1px solid #d4af37;border-radius:10px;padding:1rem 1.2rem;text-align:start"><h3 class="ex-h2" style="color:#f3d060;margin:0 0 .4rem;font-size:1.25rem" data-niv="2">स्कूल में अकेले टैरो कार्ड गेम: खेलना सीखें</h3><p style="margin:0 0 .7rem;color:#e2e8f0;line-height:1.5">क़दम-दर-क़दम टैरो खेलना सीखें: एनिमेटेड पाठ, मार्गदर्शित खेल और समझाए गए नियम। मुफ़्त।</p><a class="cta-button" href="ecole-du-tarot_hi.html">टैरो स्कूल देखें</a></div></section><!-- ECOLE-NOEL:FIN -->
 <!-- LIENS-AXES:DEBUT --><nav class="liens-axes" style="text-align:center;line-height:2;margin:1rem 0"><a href="code-promo-jeu-de-tarot_hi.html" style="color:#f1dc8c">टैरो गेम प्रोमो कोड</a> &nbsp;·&nbsp; <a href="jeu-de-tarot-multijoueur-sans-pub_hi.html" style="color:#f1dc8c">विज्ञापन रहित मल्टीप्लेयर टैरो गेम</a> &nbsp;·&nbsp; <a href="offre-speciale-noel-jeu-de-tarot_hi.html" style="color:#f1dc8c">क्रिसमस विशेष ऑफ़र टैरो गेम</a></nav><!-- LIENS-AXES:FIN -->
         <div class="media-row">
 <div class="media-item">
@@ -538,44 +578,44 @@
 </div>
 <div class="features-grid">
 <div class="feature-card">
-<h3>ऑनलाइन गेम्स और सोलो</h3>
+<div class="ex-h3" data-niv="3">ऑनलाइन गेम्स और सोलो</div>
 <p>दूसरे टैरो प्रेमियों से ऑनलाइन मुक़ाबला करें या आर्टिफ़िशियल इंटेलिजेंस के ख़िलाफ़ अकेले अभ्यास करें।</p>
 </div>
 <div class="feature-card">
-<h3>गॉथिक टैरो</h3>
+<div class="ex-h3" data-niv="3">गॉथिक टैरो</div>
 <p>बारीक सुनहरे विवरणों से सजे शानदार, गहरे गॉथिक सौंदर्य में डूब जाएँ।</p>
 </div>
 <div class="feature-card">
-<h3>कार्ड गेम के नियम</h3>
+<div class="ex-h3" data-niv="3">कार्ड गेम के नियम</div>
 <p>3, 4 और 5 खिलाड़ियों के लिए फ़्रेंच टैरो के पूरे नियम, कॉन्ट्रैक्ट की रणनीतियाँ और अंकों की गिनती सीखें।</p>
 </div>
 </div>
 <section class="telechargement" id="telecharger">
-            <h2>Tarot Gothique 2026 डाउनलोड करें: Android, Web, Linux और Windows</h2>
+            <div class="ex-h2" data-niv="2">Tarot Gothique 2026 डाउनलोड करें: Android, Web, Linux और Windows</div>
             <p>अपना प्लेटफ़ॉर्म चुनें: वही टैरो कार्ड गेम, AI के ख़िलाफ़ अकेले या ऑनलाइन दूसरे खिलाड़ियों के साथ।</p>
             <div class="plateformes">
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M10 22a14 14 0 0 1 28 0z" fill="#3DDC84"/><line x1="15" y1="9" x2="18" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><line x1="33" y1="9" x2="30" y2="13" stroke="#3DDC84" stroke-width="2.5" stroke-linecap="round"/><circle cx="18.5" cy="17" r="1.8" fill="#ffffff"/><circle cx="29.5" cy="17" r="1.8" fill="#ffffff"/><rect x="10" y="24" width="28" height="15" rx="3" fill="#3DDC84"/><rect x="4" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="39.5" y="24" width="4.5" height="12" rx="2.2" fill="#3DDC84"/><rect x="16" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/><rect x="27.5" y="38" width="4.5" height="7" rx="2.2" fill="#3DDC84"/></svg>
-                    <h3>Android</h3>
+                    <div class="ex-h3" data-niv="3">Android</div>
                     <p>स्मार्टफ़ोन और टैबलेट के लिए ऐप, Google Play पर उपलब्ध।</p>
                     <a class="bouton-plateforme" href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="8" ry="18"/><line x1="6" y1="24" x2="42" y2="24"/><path d="M9 15h30M9 33h30"/></svg>
-                    <h3>ब्राउज़र</h3>
+                    <div class="ex-h3" data-niv="3">ब्राउज़र</div>
                     <p>कुछ भी इंस्टॉल किए बिना तुरंत ऑनलाइन खेलें।</p>
                     <a class="bouton-plateforme" href="jouer/">अभी खेलें</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><ellipse cx="24" cy="27" rx="12" ry="16" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="24" cy="30" rx="7.5" ry="11" fill="#ffffff"/><circle cx="24" cy="13" r="8" fill="#1b1b1b" stroke="#f4ecd8" stroke-width="0.8"/><ellipse cx="21" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><ellipse cx="27" cy="12" rx="1.9" ry="2.3" fill="#ffffff"/><circle cx="21.4" cy="12.5" r="0.9" fill="#1b1b1b"/><circle cx="26.6" cy="12.5" r="0.9" fill="#1b1b1b"/><path d="M20 16.2 24 19.6l4-3.4z" fill="#F9B21B"/><ellipse cx="16" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/><ellipse cx="32" cy="43" rx="5.5" ry="2.6" fill="#F9B21B"/></svg>
-                    <h3>Linux</h3>
+                    <div class="ex-h3" data-niv="3">Linux</div>
                     <p>64-बिट Linux पीसी के लिए .tar.gz आर्काइव (Ubuntu, Debian, Fedora…)।</p>
                     <a class="bouton-plateforme" href="https://github.com/babylone01/tarot/releases/download/v1.0.17-linux/tarot-gothique-1.0.17-linux-x64.tar.gz" rel="noopener">Linux के लिए डाउनलोड करें</a>
                     <a class="lien-guide" href="linux_en.html">इंस्टॉलेशन गाइड (अंग्रेज़ी में)</a>
                 </div>
                 <div class="plateforme">
                     <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M4 11.5C9.5 8 15 8 22 11V23.5C15 20.5 9.5 20.5 4 24Z" fill="#F25022"/><path d="M24 11.8C30.5 14.8 37 14.6 44 10.6V23C37 27 30.5 27.2 24 24.3Z" fill="#7FBA00"/><path d="M4 26.5C9.5 23 15 23 22 26V38.5C15 35.5 9.5 35.5 4 39Z" fill="#00A4EF"/><path d="M24 26.8C30.5 29.8 37 29.6 44 25.6V38C37 42 30.5 42.2 24 39.3Z" fill="#FFB900"/></svg>
-                    <h3>Windows</h3>
+                    <div class="ex-h3" data-niv="3">Windows</div>
                     <p>Windows 10 और 11 के लिए पीसी संस्करण।</p>
                     <a class="bouton-plateforme" href="windows.html">ख़रीदें – 9,90 €</a>
                 </div>
@@ -583,40 +623,40 @@
         </section>
 <div class="seo-content">
 <section class="content-card">
-<h2>गॉथिक टैरो कार्ड गेम कैसे खेलें?</h2>
+<div class="ex-h2" data-niv="2">गॉथिक टैरो कार्ड गेम कैसे खेलें?</div>
 <p>गॉथिक टैरो <strong>पारंपरिक फ़्रेंच टैरो</strong> का पालन करता है: 78 कार्ड, हर राउंड की शुरुआत में बोली, फिर एक टेकर जो ट्रिक दर ट्रिक बचाव पक्ष का सामना करता है। सिद्धांत कुछ ही मिनटों में समझ आ जाता है, पर महारत के लिए कई गेम लगते हैं: सही समय पर सही कार्ड जीतकर अपना कॉन्ट्रैक्ट पूरा करें।</p>
 <p>गेम आपके लिए अंक गिनता है और हर राउंड के अंत में स्कोर तालिका दिखाता है, ताकि आप हिसाब के बजाय रणनीति पर ध्यान दे सकें।</p>
 <p>कार्डों का मूल्य, Bouts और हर कॉन्ट्रैक्ट के लिए ज़रूरी अंक <a href="regles_hi.html">फ़्रेंच टैरो के पूरे नियम</a> पेज पर विस्तार से बताए गए हैं।</p>
 </section>
 <section class="content-card">
-<h2>3, 4 और 5 खिलाड़ियों का टैरो कार्ड गेम</h2>
+<div class="ex-h2" data-niv="2">3, 4 और 5 खिलाड़ियों का टैरो कार्ड गेम</div>
 <ul>
 <li><strong>3 खिलाड़ी:</strong> एक तेज़ गेम जिसमें हर कोई अपने लिए खेलता है। हर खिलाड़ी को 24 कार्ड मिलते हैं और 6 कार्ड “डॉग” (chien) बनाते हैं।</li>
 <li><strong>4 खिलाड़ी:</strong> मानक प्रारूप: हर खिलाड़ी को 18 कार्ड, डॉग में 6, और तीन रक्षकों के ख़िलाफ़ एक अकेला टेकर।</li>
 <li><strong>5 खिलाड़ी:</strong> हर खिलाड़ी को 15 कार्ड मिलते हैं और 3 कार्ड डॉग बनाते हैं। टेकर एक बादशाह को बुलाता है। जिसके पास वह बादशाह होता है, वह उस राउंड के लिए उसका गुप्त साथी बन जाता है, और बाक़ी खिलाड़ियों को बुलाए गए बादशाह के खेले जाने से पहले उसे पहचानना होता है।</li>
 </ul>
 <p>खिलाड़ियों की संख्या कुछ भी हो, टेकर को उन Bouts (Petit, तुरुप का 21 और Excuse) के आधार पर तय स्कोर तक पहुँचना होता है जो वह जीतता है: बिना Bout के 56 अंक, एक के साथ 51, दो के साथ 41 और तीनों के साथ 36। टेबल की ख़ाली सीटें AI भरता है, इसलिए आप अकेले भी 3, 4 या 5 खिलाड़ियों के साथ खेल सकते हैं।</p>
-<h3>गॉथिक टैरो का रूप</h3>
+<div class="ex-h3" data-niv="3">गॉथिक टैरो का रूप</div>
 <p>गॉथिक टैरो बुलाए गए बादशाह के लिए एक ख़ास नियम लागू करता है: पहली ट्रिक में उसका रंग केवल उसी बादशाह से शुरू किया जा सकता है। इसे गेम के नियमों के साथ विस्तार से समझाया गया है।</p>
 </section>
 <section class="content-card">
-<h2>मोबाइल गेम्स: मुफ़्त एंड्रॉइड ऐप, सोलो या मल्टीप्लेयर</h2>
+<h4 class="ex-h2" data-niv="2">Android ऐप: टैरो कार्ड गेम</h4>
 <p>अपनी गति से नियम सीखने के लिए आर्टिफ़िशियल इंटेलिजेंस के ख़िलाफ़ अकेले अभ्यास करें, फिर दूसरे टैरो प्रेमियों को चुनौती देने के लिए रियल-टाइम मल्टीप्लेयर टेबल से जुड़ें।</p>
 <p><strong>गेम डाउनलोड करना और खेलना मुफ़्त है</strong>: AI के ख़िलाफ़ ऑफ़लाइन गेम का कोई ख़र्च नहीं, और ऑनलाइन टेबल पर खेलकर कमाए गए चिप्स इस्तेमाल होते हैं। चिप्स और कस्टमाइज़ेशन आइटम (कार्डों के पीछे का डिज़ाइन, टेबल मैट) वैकल्पिक इन-ऐप ख़रीदारी के रूप में भी उपलब्ध हैं। विज्ञापन संयमित रहते हैं और चल रहे गेम को कभी नहीं रोकते। ऐप और यह वेबसाइट पंद्रह भाषाओं में उपलब्ध हैं।</p>
 
                 <figure class="section-photo"><picture><source srcset="jeux-mobile-800.webp 800w, jeux-mobile.webp 1600w" sizes="(max-width: 900px) 100vw, 900px" type="image/webp"><img src="jeux-mobile.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="मोबाइल गेम्स: एंड्रॉइड टैरो ऐप की होम स्क्रीन, 3, 4 या 5 खिलाड़ियों के लिए ऑफ़लाइन और ऑनलाइन"></picture><figcaption>मोबाइल गेम्स: एंड्रॉइड टैरो ऐप की होम स्क्रीन, 3, 4 या 5 खिलाड़ियों के लिए ऑफ़लाइन और ऑनलाइन</figcaption></figure>
             </section>
 <section class="content-card">
-<h2>गॉथिक टैरो: एक अनोखी वीडियो गेम दुनिया</h2>
+<div class="ex-h2" data-niv="2">गॉथिक टैरो: एक अनोखी वीडियो गेम दुनिया</div>
 <p>डूबा देने वाली गेम टेबल, सुनहरी किनारी वाले कार्ड और गिरजाघर जैसी सजावट: गॉथिक टैरो 2026 को Cyril Darbost ने डिज़ाइन और विकसित किया, ताकि दोस्तों के साथ गेम नाइट के असली नियमों के प्रति वफ़ादार और मज़बूत दृश्य पहचान वाला टैरो गेम पेश किया जा सके।</p>
 <p>गेम की टेबल और इंटरफ़ेस <a href="galerie_hi.html">गेम के स्क्रीनशॉट की गैलरी</a> में देखें, या प्रोजेक्ट की कहानी <a href="apropos_hi.html">परिचय और अक्सर पूछे जाने वाले सवाल</a> पेज पर पढ़ें।</p>
 </section>
 <section class="content-card wide teaser-faucheuse">
-<h2>सरप्राइज़: यमदूत की भविष्यवाणी</h2>
+<h5 class="ex-h2" data-niv="2">भविष्य बताने वाला टैरो कार्ड गेम</h5>
 <p>यमदूत का भविष्य-पाठ देखने के लिए किसी ऑनलाइन गेम में <strong>पहला स्थान</strong> पाएँ। यह रहस्य केवल विजेता के लिए है: <a href="divination-faucheuse_hi.html">सरप्राइज़ खोले बिना और जानें</a>।</p>
 </section>
 <section class="content-card wide">
-<h2>कार्ड गेम का AI जो आपके खेलने का तरीका याद रखता है</h2>
+<h6 class="ex-h2" data-niv="2">टैरो कार्ड गेम का AI बेहतरीन खेलता है</h6>
 <p>गॉथिक टैरो में आर्टिफ़िशियल इंटेलिजेंस टेबल की ख़ाली सीटें भरता है: वह बोली लगाता है, 5 खिलाड़ियों में बादशाह बुलाता है, अपने कार्ड खेलता है और इंसानी खिलाड़ी की तरह अंक गिनता है। वह कभी भी नियम-विरुद्ध चाल नहीं चलता।</p>
 <ul>
 <li><strong>राउंड की याददाश्त:</strong> वह खेला गया हर कार्ड याद रखता है, नोट करता है कि हर खिलाड़ी के पास कौन-से रंग नहीं हैं और जानता है कि किसके तुरुप ख़त्म हो चुके हैं।</li>
@@ -628,14 +668,14 @@
 <p>वीकेंड टूर्नामेंट में बॉट्स का स्तर आपकी श्रेणी के अनुसार ढलता है: ग्रीन श्रेणी में वे 30% बेतरतीब चालें चलते हैं, येलो में 12% और रेड में बिल्कुल नहीं। पूरी जानकारी <a href="ia-tarot_hi.html">गेम का AI कैसे काम करता है</a> पेज पर है।</p>
 </section>
 <section class="content-card wide">
-<h2>टैरो गेम के बारे में अक्सर पूछे जाने वाले सवाल</h2>
-<h3>क्या गॉथिक टैरो मुफ़्त है?</h3>
+<div class="ex-h2" data-niv="2">टैरो गेम के बारे में अक्सर पूछे जाने वाले सवाल</div>
+<div class="ex-h3" data-niv="3">क्या गॉथिक टैरो मुफ़्त है?</div>
 <p>हाँ, इसे डाउनलोड करना और खेलना मुफ़्त है। AI के ख़िलाफ़ ऑफ़लाइन गेम मुफ़्त हैं; ऑनलाइन टेबल पर खेलकर कमाए गए चिप्स इस्तेमाल होते हैं। चिप्स और कस्टमाइज़ेशन आइटम वैकल्पिक इन-ऐप ख़रीदारी के रूप में भी उपलब्ध हैं। विज्ञापन संयमित हैं और चल रहे गेम को कभी नहीं रोकते।</p>
-<h3>क्या मैं AI के ख़िलाफ़ अकेले टैरो खेल सकता/सकती हूँ?</h3>
+<div class="ex-h3" data-niv="3">क्या मैं AI के ख़िलाफ़ अकेले टैरो खेल सकता/सकती हूँ?</div>
 <p>हाँ। सोलो मोड आपको आर्टिफ़िशियल इंटेलिजेंस के सामने खड़ा करता है, जो नियम सीखने या दोस्तों के साथ गेम के बीच अभ्यास के लिए आदर्श है।</p>
-<h3>टैरो कितने खिलाड़ियों के साथ खेला जाता है?</h3>
+<div class="ex-h3" data-niv="3">टैरो कितने खिलाड़ियों के साथ खेला जाता है?</div>
 <p>गेम तीन क्लासिक प्रारूप देता है: 3, 4 या 5 खिलाड़ी। 5 खिलाड़ियों में टेकर गुप्त साथी चुनने के लिए एक बादशाह बुलाता है।</p>
-<h3>यह मोबाइल गेम किन डिवाइसों पर खेला जा सकता है?</h3>
+<div class="ex-h3" data-niv="3">यह मोबाइल गेम किन डिवाइसों पर खेला जा सकता है?</div>
 <p>Tarot Gothique 2026 <strong>Android</strong> (<a href="https://play.google.com/store/apps/details?id=com.clea.tarot" target="_blank" rel="noopener">Google Play</a> के ज़रिए स्मार्टफ़ोन और टैबलेट), सीधे <a href="jouer/">वेब ब्राउज़र में</a> और <a href="linux_en.html">Linux</a> पर खेला जा सकता है; Windows के लिए विशेष रूप से बना संस्करण अब ख़रीदा जा सकता है। यह गेम और यह साइट 15 भाषाओं में उपलब्ध हैं।</p>
 </section>
 </div>

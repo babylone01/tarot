@@ -205,7 +205,6 @@ def page_article(a: dict) -> str:
     e = html.escape
     corps = f"""
         <article class="info-card">
-            <h2>{e(a['title'])}</h2>
             <p class="article-meta">Publié le <time datetime="{a['published_at']}">{date_fr(a['published_at'])}</time> par Cyril Darbost</p>
             <div class="article-corps">
 {corps_md}
@@ -230,7 +229,8 @@ def page_article(a: dict) -> str:
 {SCRIPT_COMMENTAIRES.replace('__FONCTION__', FONCTION).replace('__SLUG__', a['slug'])}
 """
     robots = "noindex, nofollow" if a["status"] != "publie" else "index, follow, max-image-preview:large"
-    return page(f"{a['title']} | Blog Tarot Gothique 2026", a["description"], url, "Blog Tarot Gothique 2026",
+    # H1 = titre de l'article (06/12 : le H1 était « Blog Tarot Gothique 2026 » sur toutes les pages).
+    return page(f"{a['title']} | Blog Tarot Gothique 2026", a["description"], url, a["title"],
                 corps, jsonld, image=image, robots=robots)
 
 
@@ -258,7 +258,7 @@ def page_index(articles: list) -> str:
                             "datePublished": a["published_at"]} for a in articles]}
     return page("Blog du jeu de tarot | Tarot Gothique 2026",
                 "Actualités de Tarot Gothique 2026, règles et astuces du jeu de tarot à 3, 4 et 5 joueurs, coulisses du développement.",
-                f"{SITE}/blog/", "Blog Tarot Gothique 2026", corps, jsonld, og_type="website")
+                f"{SITE}/blog/", "Blog du jeu de tarot : règles, astuces et actualités", corps, jsonld, og_type="website")
 
 
 def flux_rss(articles: list) -> str:
@@ -281,7 +281,7 @@ def bloc_accueil(articles: list) -> str:
     if not articles:
         return ""
     cartes = "\n".join(f"""                <article class="carte-blog">
-                    <h3><a href="blog/{a['slug']}.html">{e(a['title'])}</a></h3>
+                    <p class="titre-carte"><a href="blog/{a['slug']}.html">{e(a['title'])}</a></p>
                     <p class="date-blog">{date_fr(a['published_at'])}</p>
                     <p>{e(a['description'])}</p>
                 </article>""" for a in articles[:3])
@@ -289,16 +289,16 @@ def bloc_accueil(articles: list) -> str:
         <section class="bloc-blog" id="blog">
             <style>
                 .bloc-blog {{ background: var(--card-bg, rgba(22,22,34,0.82)); border: 1px solid #d4af37; border-radius: 10px; padding: 1rem 1.2rem; margin: 1rem 0; }}
-                .bloc-blog h2 {{ color: #f3d060; margin: 0 0 0.6rem; }}
+                .bloc-blog h2, .bloc-blog .ex-h2 {{ color: #f3d060; margin: 0 0 0.6rem; }}
                 .grille-blog {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8rem; }}
                 .carte-blog {{ border: 1px solid rgba(212,175,55,0.35); border-radius: 8px; padding: 0.7rem 0.9rem; background: rgba(11,11,18,0.6); }}
-                .carte-blog h3 {{ margin: 0 0 0.3rem; font-size: 1.05rem; }}
-                .carte-blog h3 a {{ color: #f3d060; text-decoration: none; }}
+                .carte-blog h3, .carte-blog .titre-carte {{ margin: 0 0 0.3rem; font-size: 1.05rem; font-weight: bold; line-height: 1.2; }}
+                .carte-blog h3 a, .carte-blog .titre-carte a {{ color: #f3d060; text-decoration: none; }}
                 .carte-blog p {{ margin: 0.2rem 0; line-height: 1.45; }}
                 .date-blog {{ font-size: 0.85rem; opacity: 0.75; }}
                 .bloc-blog .tous {{ display: inline-block; margin-top: 0.7rem; color: #f3d060; font-weight: bold; }}
             </style>
-            <h2>Dernières actualités du blog</h2>
+            <div class="ex-h2">Dernières actualités du blog</div>
             <div class="grille-blog">
 {cartes}
             </div>
@@ -324,10 +324,40 @@ def main():
             sys.exit(f"Article incomplet : {a.get('slug')} (titre, description et texte obligatoires)")
     publies = [a for a in articles if a["status"] == "publie"]
     dossier = RACINE / "blog"
+    # 06/12 : une seule balise par niveau (H1…H6) et des titres uniques, lus dans blog/titres_blog.json.
+    sys.path.insert(0, str(dossier))
+    import titres
+    plans = json.loads((dossier / "titres_blog.json").read_text(encoding="utf-8"))
+    def ecrire(nom, contenu):
+        if nom in plans:
+            plan = [tuple(x) for x in plans[nom]]
+        else:
+            # Article sans titres prévus : H1 = titre, puis les 5 premiers intertitres, avec le mot-clé.
+            zones = titres._zones(contenu)
+            def avec_cle(t):
+                return t if "jeu de tarot" in t.lower() else f"Jeu de tarot : {t[0].lower() + t[1:]}"
+            brut = [re.sub(r"<[^>]+>", "", m.group(3)).strip() for m in zones]
+            plan = [(i, avec_cle(html.unescape(brut[i]))) for i in range(min(6, len(zones)))]
+            print(f"Attention : {nom} sans titres prévus dans titres_blog.json (titres automatiques)")
+        if len(plan) == 6:
+            contenu = titres.appliquer(contenu, plan)
+        (dossier / nom).write_text(contenu, encoding="utf-8")
+    # Accueil du blog : H1/H2 fixes, H3…H6 = « À lire : » + H1 des 4 derniers articles (jamais en doublon).
+    def h1_article(a):
+        p = plans.get(f"{a['slug']}.html")
+        return p[0][1] if p else a["title"]
+    def plan_accueil(liste):
+        return [(0, "Blog du jeu de tarot"), (1, "Actualités et astuces du jeu de tarot")] + \
+               [(2 + i, f"À lire : {h1_article(a)}") for i, a in enumerate(liste[:4])]
+    plans["index.html"] = None
     for a in articles:
-        (dossier / f"{a['slug']}.html").write_text(page_article(a), encoding="utf-8")
+        ecrire(f"{a['slug']}.html", page_article(a))
     visibles = articles if brouillons else publies
-    (dossier / "index.html").write_text(page_index(visibles), encoding="utf-8")
+    if len(visibles) >= 4:
+        plans["index.html"] = plan_accueil(visibles)
+    else:
+        plans.pop("index.html")
+    ecrire("index.html", page_index(visibles))
     (dossier / "flux.xml").write_text(flux_rss(publies), encoding="utf-8")
 
     accueil = RACINE / "index.html"

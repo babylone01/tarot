@@ -173,6 +173,14 @@
 }
 </script>
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -207,6 +215,13 @@
             flex-shrink: 0;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.5rem;
@@ -255,6 +270,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
         }
         .info-card h2 {
+            color: var(--primary-gold);
+            font-size: 1.25rem;
+            margin: 0 0 0.4rem 0;
+            border-left: 4px solid var(--primary-gold);
+            padding-left: 0.6rem;
+        }
+.info-card .ex-h2 {
             color: var(--primary-gold);
             font-size: 1.25rem;
             margin: 0 0 0.4rem 0;
@@ -325,6 +347,7 @@
         .lang-switch.active-lang { background: var(--primary-gold); color: #0b0b0f !important; }
         .info-card a { color: var(--primary-gold); }
         .info-card h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
+.info-card .ex-h3 { color: #ffffff; font-size: 0.95rem; margin: 0.6rem 0 0.15rem 0; }
         .info-card ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
         .info-card li { margin-bottom: 0.35rem; line-height: 1.45; }
         .ariane { font-size: 0.85rem; color: var(--text-muted); }
@@ -343,11 +366,12 @@
         .section-photo.portrait img { max-width: 340px; margin: 0 auto; }
         .section-photo figcaption { font-size: 0.85rem; opacity: 0.8; text-align: center; margin-top: 0.4rem; }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
 <header>
-<h1>Azrail'in Kehaneti: kazananın gizli ödülü</h1>
+<h1 class="ex-h1" data-niv="1">Azrail'in Kehaneti, tarot kart oyununun sürprizi</h1>
 <nav class="main-nav">
 <a class="" href="index_tr.html">Ana sayfa / Oyun</a>
 <a class="" href="regles_tr.html">Tarot kuralları</a>
@@ -380,7 +404,7 @@
 <p>Burada her şeyi açıklamayacağız: sürpriz oyunun bir parçası. İşte onu yaşama şansı için bilmeniz gerekenler.</p>
 </div>
 <div class="info-card">
-<h2>Özet</h2>
+<h2 class="ex-h2" data-niv="2">Tarot kart oyunu falı kısaca</h2>
 <ul>
 <li><strong>Kazanana ayrılmıştır:</strong> yalnızca nihai toplamda <strong>birinci</strong> olan oyuncu hak kazanır.</li>
 <li><strong>Yalnızca çevrimiçi:</strong> 3 ila 5 oyuncuyla çevrimiçi çok oyunculu bir masada ya da bir turnuvada kazanılır.</li>
@@ -391,7 +415,7 @@
             <figure class="section-photo"><picture><source srcset="gaming.webp" type="image/webp"><img src="gaming.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Gotik tarot: Azrail&#x27;in mahzeni, oyun sonu falının geçtiği yer"></picture><figcaption>Gotik tarot: Azrail&#x27;in mahzeni, oyun sonu falının geçtiği yer</figcaption></figure>
 </div>
 <div class="info-card">
-<h2>Azrail'in falı nasıl açılır?</h2>
+<h3 class="ex-h2" data-niv="2">Gotik tarot kart oyununda falın kilidini açın</h3>
 <p>Koşulu söylemesi kolay, yerine getirmesi çok daha zordur:</p>
 <ul>
 <li>3, 4 ya da 5 oyuncuyla <strong>çevrimiçi bir oyuna</strong> ya da bir turnuvaya <strong>katılın</strong>. Yapay zekâya karşı çevrimdışı oyunlar kehanete erişim sağlamaz.</li>
@@ -401,28 +425,28 @@
 <p>Başka bir deyişle, gerçek rakipleri yenmeniz gerekir. Kendinize tüm şansları tanımak için çevrimiçi oynamadan önce <a href="regles_tr.html">tarot kurallarını</a> gözden geçirin ve <a href="ia-tarot_tr.html">oyunun yapay zekâsına</a> karşı pratik yapın.</p>
 </div>
 <div class="info-card">
-<h2>Kazandığınızda ne olur?</h2>
+<h4 class="ex-h2" data-niv="2">Tarot kart oyununu kazanın, falınızı keşfedin</h4>
 <p>Bunu gizli tutuyoruz. Şu kadarını söyleyelim: Azrail sizi yalnızca tebrik etmekle kalmaz, krallığının kapılarını açar ve <strong>kaderinizi tarot arkanalarında okumak</strong> için zaman ayırır.</p>
             <figure class="section-photo"><picture><source srcset="tarot-gothique.webp" type="image/webp"><img src="tarot-gothique.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Gotik tarot: Azrail&#x27;in açılımında seçilen üç kapalı kart"></picture><figcaption>Gotik tarot: Azrail&#x27;in açılımında seçilen üç kapalı kart</figcaption></figure>
 <p>Bu an, oyunun karanlık dünyasında gerçek bir gotik sahneleme olarak tasarlandı. Kartların size ne söylediğini yalnızca siz bileceksiniz.</p>
 </div>
 <div class="info-card">
-<h2>Daha kişisel kehanetler</h2>
+<div class="ex-h2" data-niv="2">Daha kişisel kehanetler</div>
 <p>Profilinizdeki <strong>Fal tarotu</strong> bölümü, dilerseniz kişiselleştirilmiş kehanetler için birkaç kişisel bilgi girmenizi sağlar. Bunlar isteğe bağlıdır ve <strong>telefonunuzda kalır</strong>: çevrimiçi gönderilmez.</p>
 </div>
 <div class="info-card">
-<h2>Gülümseyerek yaşanacak bir sürpriz</h2>
+<h5 class="ex-h2" data-niv="2">Gülümseyerek oynanacak bir tarot kart oyunu</h5>
 <p>Azrail'in Kehaneti, oyunun atmosferini sürdüren bir <strong>eğlencedir</strong>. Kehanetlerinin gerçek bir değeri yoktur ve aşk, para ya da sağlık konusunda hiçbir tavsiyenin yerini tutmaz.</p>
 </div>
 <div class="info-card">
-<h2>Azrail'in Kehaneti hakkında sık sorulan sorular</h2>
-<h3>Yapay zekâya karşı tek başıma oynayarak Azrail'in falını alabilir miyim?</h3>
+<h6 class="ex-h2" data-niv="2">Tarot kart oyununda Azrail hakkında sorular</h6>
+<div class="ex-h3" data-niv="3">Yapay zekâya karşı tek başıma oynayarak Azrail'in falını alabilir miyim?</div>
 <p>Hayır. Kehanet, 3 ila 5 oyunculu çevrimiçi bir oyunun ya da bir turnuvanın kazananına ayrılmıştır. Çevrimdışı oyunlar pratik içindir.</p>
-<h3>Her eli kazanmam gerekir mi?</h3>
+<div class="ex-h3" data-niv="3">Her eli kazanmam gerekir mi?</div>
 <p>Hayır. Yalnızca oyunun nihai toplamındaki sıralama önemlidir: birinci olmanız gerekir.</p>
-<h3>Azrail'in Kehaneti ücretli mi?</h3>
+<div class="ex-h3" data-niv="3">Azrail'in Kehaneti ücretli mi?</div>
 <p>Hayır. <a href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" target="_blank">Google Play</a>'de bulunan Gotik Tarot 2026'nın bir parçasıdır.</p>
-<h3>Profil bilgilerim paylaşılıyor mu?</h3>
+<div class="ex-h3" data-niv="3">Profil bilgilerim paylaşılıyor mu?</div>
 <p>Hayır. Fal tarotu bölümündeki isteğe bağlı bilgiler telefonunuzda saklanır.</p>
 </div>
 <div class="info-card">

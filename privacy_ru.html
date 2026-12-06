@@ -116,6 +116,14 @@
     }
     </script>
     <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
         :root {
             --primary-gold: #f3d060;
             --card-bg: rgba(22, 22, 34, 0.82);
@@ -150,6 +158,13 @@
             z-index: 100;
         }
         h1 {
+            color: var(--primary-gold);
+            margin: 0 0 0.3rem 0;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+        }
+.ex-h1 {
             color: var(--primary-gold);
             margin: 0 0 0.3rem 0;
             font-size: 1.4rem;
@@ -219,6 +234,7 @@
             flex-shrink: 0;
         }
         .feature-card h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
+.feature-card .ex-h3 { color: var(--primary-gold); margin: 0 0 0.3rem 0; font-size: 1.02rem; }
         .feature-card p { color: var(--text-muted); font-size: 0.85rem; margin: 0; line-height: 1.3; }
         .cta-container { text-align: center; margin: 0.2rem 0; flex-shrink: 0; }
         .cta-button {
@@ -269,11 +285,12 @@
         main a { color: var(--primary-gold); }
             .lang-switch img.drapeau { width: 20px; height: 15px; vertical-align: -2px; border-radius: 2px; margin-right: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); }
     </style>
-<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
+<style id="mobile-0312">@media (max-width:700px){header h1{font-size:1.45rem;line-height:1.2;margin:.4rem 0}
+header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2px 12px}.lang-bar{display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0 0;max-width:100%;padding-bottom:4px}.lang-switch{flex:0 0 auto}.top-description p{text-align:left}}</style>
 </head>
 <body>
     <header>
-        <h1>Политика конфиденциальности</h1>
+        <h1 class="ex-h1" data-niv="1">Карточная игра таро: конфиденциальность</h1>
         
         <nav class="main-nav">
             <a href="index_ru.html" class="">Главная</a>
@@ -307,47 +324,47 @@
 <p>Эта политика объясняет, какие данные обрабатывает Tarot Gothique 2026, зачем, с кем, как долго и как осуществить свои права. Она распространяется на приложение (Android, Windows и веб-версия) и на этот сайт. Последнее обновление: 24 ноября 2026 г.</p>
 </div>
 <div>
-<h2>1. Ответственный за обработку</h2>
+<div class="ex-h2" data-niv="2">1. Ответственный за обработку</div>
 <p><strong>Cyril Darbost</strong> — по любым вопросам и запросам: <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>.</p>
 </div>
 <div>
-<h2>2. Данные, отправляемые на наши серверы</h2>
+<h2 class="ex-h2" data-niv="2">Карточная игра таро: данные на серверах</h2>
 <ul><li><strong>Аккаунт</strong> (онлайн-игра): идентификатор, адрес электронной почты, а при входе через Google — имя и фото аккаунта.</li><li><strong>Профиль</strong>: псевдоним, аватар, пол, регион и город, если вы их указали, добавленные вами фотографии.</li><li><strong>Игра</strong>: столы, очки, турнир (сыгранные и выигранные раздачи), баланс и движение фишек, покупки через Google Play.</li><li><strong>Общение</strong>: сообщения чата, приглашения, список друзей и статус «в сети» (виден вашим друзьям), жалобы.</li><li><strong>Технические данные</strong>: отчёты об ошибках и сбоях (сообщение и трассировка ошибки, модель и система устройства или браузера, версия приложения, идентификатор аккаунта, если вы вошли) и проблемы, о которых вы сообщаете из настроек.</li><li><strong>Реклама</strong>: SDK Google AdMob может собирать рекламный идентификатор устройства, IP-адрес (приблизительное местоположение), данные об использовании и сбоях. В Европе Google запрашивает ваш выбор при запуске; изменить его можно в любой момент кнопкой настроек рекламы в приложении.</li><li><strong>Принятие</strong> условий использования и этой политики (дата и версия).</li></ul><p>Офлайн-режим не передаёт никаких игровых данных.</p>
 </div>
 <div>
-<h2>3. Данные, остающиеся на вашем устройстве</h2>
+<h3 class="ex-h2" data-niv="2">Карточная игра таро: данные на устройстве</h3>
 <p>Никогда не отправляются: ваши настройки, память соперников приложения (ваши игровые привычки, замеченные во время партий), имя, город и дата рождения, введённые для гадания на таро, счётчики видео и рекламы, а также ваша сессия входа. Удаление приложения или очистка его данных стирает их.</p>
 </div>
 <div>
-<h2>4. Цели и правовые основания</h2>
+<div class="ex-h2" data-niv="2">4. Цели и правовые основания</div>
 <ul><li>Работа онлайн-игры (столы, рейтинг, чат, друзья, профиль), управление фишками и покупками: исполнение используемой вами услуги.</li><li>Модерация, безопасность, предотвращение мошенничества и исправление ошибок: законный интерес издателя.</li><li>Персонализированная реклама: ваше согласие, которое можно отозвать в любой момент.</li></ul><p>Ваши данные никогда не продаются.</p>
 </div>
 <div>
-<h2>5. Безопасность и шифрование</h2>
+<div class="ex-h2" data-niv="2">5. Безопасность и шифрование</div>
 <p>Весь обмен между приложением и сервером зашифрован (HTTPS / TLS). Данные размещены у Supabase, которая шифрует их на своих дисках. Правила доступа, проверяемые сервером, не позволяют игроку читать или изменять данные другого. При входе через Google приложение никогда не видит ваш пароль; пароль передаётся в зашифрованном виде и хранится только в защищённой (хешированной) форме. Чувствительные операции (фишки, бонусы, покупки, турнир) проверяются сервером.</p>
 </div>
 <div>
-<h2>6. Передача данных и поставщики</h2>
+<h4 class="ex-h2" data-niv="2">Карточная игра таро: передача данных</h4>
 <p>Только поставщикам, необходимым для работы сервиса: <strong>Supabase</strong> (хостинг и база данных), <strong>Google</strong> (вход, Google Play, реклама AdMob), <strong>Cloudflare</strong> (защита от ботов при входе), <strong>Stripe</strong> (оплата в веб-магазине: банковские данные обрабатывает только Stripe; счёт хранится 10 лет) и <strong>Resend</strong> (отправка разработчику уведомлений об ошибках). Некоторые из них обрабатывают данные за пределами Европейского союза с гарантиями, предусмотренными GDPR (стандартные договорные положения). Ваш псевдоним, аватар и публичный профиль видны другим игрокам онлайн.</p>
 </div>
 <div>
-<h2>7. Сроки хранения</h2>
+<div class="ex-h2" data-niv="2">7. Сроки хранения</div>
 <ul><li>Аккаунт, профиль и игровые данные: пока ваш аккаунт активен.</li><li>Отчёты об ошибках: 90 дней, затем удаляются автоматически.</li><li>После удаления аккаунта сохраняется только подтверждение ваших покупок без указания личности и нечитаемый отпечаток вашей почты, который не позволяет повторно выдать приветственный бонус на тот же адрес.</li></ul>
 </div>
 <div>
-<h2>8. Удаление аккаунта</h2>
+<h5 class="ex-h2" data-niv="2">Карточная игра таро: удаление аккаунта</h5>
 <p>В приложении: окно «Мой аккаунт», кнопка удаления аккаунта; удаление происходит сразу. Без доступа к приложению: воспользуйтесь страницей <a href="delete_ru.html">удаления аккаунта</a>; запрос обрабатывается в течение 72 часов.</p>
 </div>
 <div>
-<h2>9. Ваши права (GDPR)</h2>
+<h6 class="ex-h2" data-niv="2">Карточная игра таро: ваши права по GDPR</h6>
 <p>Вы можете получить доступ к своим данным, исправить, удалить их, возразить против их использования, получить их копию или отозвать согласие, написав на <a href="mailto:cyrildarbost@gmail.com">cyrildarbost@gmail.com</a>. Вы также можете подать жалобу в орган по защите данных (во Франции — CNIL: <a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
 </div>
 <div>
-<h2>10. Несовершеннолетние</h2>
+<div class="ex-h2" data-niv="2">10. Несовершеннолетние</div>
 <p>Онлайн-игра доступна игрокам от 15 лет или с разрешения родителя.</p>
 </div>
 <div>
-<h2>11. Этот сайт</h2>
+<div class="ex-h2" data-niv="2">11. Этот сайт</div>
 <p>Этот сайт не использует файлы cookie и средства измерения аудитории. Он размещён на GitHub Pages, который технически обрабатывает IP-адреса посетителей, чтобы отдавать страницы и обеспечивать их безопасность.</p>
                 <p>Версии игры для Web, Linux и Windows могут показывать рекламу после партии, но не во время неё; баннеры загружаются с нашего сайта без рекламных файлов cookie.</p>
 </div>
