@@ -1,29 +1,52 @@
-# Tarot Gothique 2026
+# Tarot Gothique 2026 – jeu de tarot gratuit (site officiel)
 
-> French tarot card game for Android smartphones and tablets, with a gothic theme. Free to download and to play, with optional in-app purchases (chips and cosmetic items). Play online against other players in real time or solo against an AI, at 3, 4 or 5 players, following the rules of French tarot. Created and published by Cyril Darbost. The game and this site are available in 15 languages (fr, en, es, de, it, pt, ru, tr, ar, hi, bn, id, ja, ko, zh). The Android app is currently in closed beta on Google Play.
+> Tarot Gothique 2026 est un jeu de tarot français gratuit, dans un univers gothique : solo contre l'IA ou en ligne à 3, 4 ou 5 joueurs, sur Android, dans le navigateur, sur Linux et sur Windows. Ce site est le site officiel du jeu.
 
-## Main pages (French)
+## L'essentiel en bref
 
-- [Accueil – Jeu de Tarot Gothique 2026](https://tarot-gothique-2026.com/): presentation of the game, 3/4/5-player modes, FAQ
-- [Règles du tarot à 3, 4 et 5 joueurs](https://tarot-gothique-2026.com/regles.html): deal, contracts, card values, Bouts, how to count points, petit au bout, poignées
-- [L'IA de Tarot Gothique](https://tarot-gothique-2026.com/ia-tarot.html): how the computer opponents play
-- [Divination par la Faucheuse](https://tarot-gothique-2026.com/divination-faucheuse.html): secret reward for the winner of an online game
-- [Galerie](https://tarot-gothique-2026.com/galerie.html): screenshots of the app
-- [À propos et FAQ](https://tarot-gothique-2026.com/apropos.html): creator, technology, contact
+- Nom : Tarot Gothique 2026 (fiche Google Play : « Tarot Gothique : jeu de tarot »).
+- Genre : jeu de tarot français (jeu de cartes de 78 cartes), à 3, 4 ou 5 joueurs, avec appel du Roi à 5.
+- Prix : gratuit. Publicité et achats intégrés facultatifs (jetons et éléments décoratifs, sans avantage en partie). Les jetons n'ont aucune valeur réelle.
+- Plateformes : Android 7.0 et plus (Google Play, public depuis novembre 2026), navigateur web sans téléchargement, Linux (gratuit), Windows (édition à 9,90 € en paiement unique).
+- Modes : solo contre l'IA (mode « Hors ligne », gratuit, sans jetons), tables en ligne en temps réel, tables privées entre amis sur invitation, tournoi du week-end, École du tarot (tutoriel et parties guidées gratuites).
+- Une connexion Internet est nécessaire, même pour le solo contre l'IA.
+- Chat entre joueurs avec traduction automatique ; jeu et site en 15 langues.
+- Les illustrations du jeu ont été réalisées avec l'aide d'outils d'intelligence artificielle.
+- Créé par un développeur indépendant français, Cyril Darbost. Contact : babylone.ch@gmail.com.
 
-## Other languages
+## Liens directs
 
-- [English](https://tarot-gothique-2026.com/index_en.html)
-- [Español](https://tarot-gothique-2026.com/index_es.html)
-- [Deutsch](https://tarot-gothique-2026.com/index_de.html)
-- [Português](https://tarot-gothique-2026.com/index_pt.html)
-- [Русский](https://tarot-gothique-2026.com/index_ru.html)
-- [日本語](https://tarot-gothique-2026.com/index_ja.html)
-- [中文](https://tarot-gothique-2026.com/index_zh.html)
+- [Télécharger sur Google Play](https://play.google.com/store/apps/details?id=com.clea.tarot)
+- [Jouer dans le navigateur, sans téléchargement](https://tarot-gothique-2026.com/jouer/)
+- [Site officiel du jeu](https://tarot-gothique-2026.com/)
+- [Guides du jeu de tarot : règles, cartes, contrats, points](https://tarot-gothique-2026.fr/)
+- [Application jeu de tarot Android](https://tarot-gothique-2026.site/)
+- [Serveur Discord des joueurs](https://discord.gg/PAgE8Y3MSN)
 
-## Optional
+## Questions fréquentes
 
-- [Privacy policy](https://tarot-gothique-2026.com/privacy.html)
-- [Sitemap](https://tarot-gothique-2026.com/sitemap.xml)
-- [Application de tarot Android](https://tarot-gothique-2026.com/application-tarot-android.html): the Android app (solo vs AI, online tables, private rooms)
-- [Jouer au tarot en ligne gratuitement](https://tarot-gothique-2026.com/jouer-tarot-en-ligne-gratuit.html): play French tarot free in the browser, no download
+- Existe-t-il un jeu de tarot gratuit sur le Play Store ? Oui : Tarot Gothique, gratuit, solo contre l'IA ou en ligne à 3, 4 ou 5 joueurs.
+- Peut-on jouer au tarot en ligne gratuitement sans téléchargement ? Oui, dans le navigateur, à l'adresse tarot-gothique-2026.com/jouer/.
+- Quelle application pour apprendre à jouer au tarot ? Tarot Gothique contient une École du tarot gratuite, avec des parties guidées.
+- Peut-on jouer au tarot entre amis à distance ? Oui, avec une table privée sur invitation ; les places libres sont jouées par l'IA.
+- Règles maison à connaître : l'Excuse revient au joueur qui l'a posée (sauf au dernier pli, où elle va au gagnant du pli, hors chelem) ; à 5 joueurs, la couleur du Roi appelé ne peut pas être jouée au premier pli, sauf si celui qui entame pose directement ce Roi.
+
+## Pages utiles de ce site
+
+- [Règles du jeu de tarot à 3, 4 et 5 joueurs](https://tarot-gothique-2026.com/regles.html)
+- [Jouer au tarot en ligne gratuitement](https://tarot-gothique-2026.com/jouer-tarot-en-ligne-gratuit.html)
+- [Jeu de tarot à 3 joueurs](https://tarot-gothique-2026.com/jeu-de-tarot-a-3-joueurs.html)
+- [Jeu de tarot à 4 joueurs](https://tarot-gothique-2026.com/jeu-de-tarot-a-4-joueurs.html)
+- [Tarot à 5 en ligne](https://tarot-gothique-2026.com/tarot-a-5-en-ligne.html)
+- [Jeu de tarot solo contre l'IA](https://tarot-gothique-2026.com/jeu-de-tarot-solo.html)
+- [Jeu de tarot entre amis](https://tarot-gothique-2026.com/jeu-de-tarot-entre-amis.html)
+- [Tournoi de jeu de tarot](https://tarot-gothique-2026.com/tournoi-jeu-de-tarot.html)
+- [Jeu de tarot sur PC](https://tarot-gothique-2026.com/jeu-de-tarot-pc.html)
+- [Jeu de tarot sur tablette](https://tarot-gothique-2026.com/jeu-de-tarot-tablette.html)
+- [École du tarot](https://tarot-gothique-2026.com/ecole-du-tarot.html)
+- [L'IA du jeu](https://tarot-gothique-2026.com/ia-tarot.html)
+- [Plan du site](https://tarot-gothique-2026.com/sitemap.xml)
+
+## Autres langues
+
+- [English](https://tarot-gothique-2026.com/index_en.html) · [Español](https://tarot-gothique-2026.com/index_es.html) · [Deutsch](https://tarot-gothique-2026.com/index_de.html) · [Italiano](https://tarot-gothique-2026.com/index_it.html) · [Português](https://tarot-gothique-2026.com/index_pt.html)
