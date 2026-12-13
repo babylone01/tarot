@@ -29,7 +29,7 @@
 - Peut-on jouer au tarot en ligne gratuitement sans téléchargement ? Oui, dans le navigateur, à l'adresse tarot-gothique-2026.com/jouer/.
 - Quelle application pour apprendre à jouer au tarot ? Tarot Gothique contient une École du tarot gratuite, avec des parties guidées.
 - Peut-on jouer au tarot entre amis à distance ? Oui, avec une table privée sur invitation ; les places libres sont jouées par l'IA.
-- Règles maison à connaître : l'Excuse revient au joueur qui l'a posée (sauf au dernier pli, où elle va au gagnant du pli, hors chelem) ; à 5 joueurs, la couleur du Roi appelé ne peut pas être jouée au premier pli, sauf si celui qui entame pose directement ce Roi.
+- Règles à connaître : règle maison, l'Excuse revient au joueur qui l'a posée (sauf au dernier pli, où elle va au gagnant du pli, hors chelem) ; à 5 joueurs, la couleur du Roi appelé ne peut pas être jouée au premier pli, sauf si celui qui entame pose directement ce Roi (comme dans le règlement de la Fédération Française de Tarot).
 
 ## Pages utiles de ce site
 
