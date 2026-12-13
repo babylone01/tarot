@@ -1,0 +1,23 @@
+# Dépôt PUBLIC du site : jamais de code ni de fichier technique de l'application.
+/.dart_tool/
+/.idea/
+/android/
+/build/
+/ios/
+/linux/
+/macos/
+/windows/
+/lib/
+/test/
+/supabase/
+*.dart
+*.dill
+*.iml
+*.zip
+*.jks
+*.keystore
+*.sql
+.env
+key.properties
+kernel_blob.bin
+__pycache__/
