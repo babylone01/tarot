@@ -1,4 +1,4 @@
-"""Une seule balise de chaque niveau (H1…H6) par page, dans l'ordre, avec des textes imposés.
+"""Titres des pages : textes imposés pour six titres, vraies balises H1 à H3 pour tous (14/12 ; avant : une seule balise par niveau).
 appliquer(html, [(index_du_titre, nouveau_texte), …]) :
 - les titres choisis deviennent H1, H2… H6 dans l'ordre de la page ;
 - tous les autres titres deviennent des <div> ;
@@ -52,7 +52,26 @@ def appliquer(s, plan):
             morceaux.append(f'<div{attrs}>{inner}</div>')
     morceaux.append(s[pos:])
     s = ''.join(morceaux)
-    return _css(s)
+    return vrais(_css(s))
+
+
+MARQUE = re.compile(r'<(div|h[1-6])(\s[^>]*?data-niv="([1-6])"[^>]*)>(.*?)</\1>', re.S)
+
+
+def vrais(s):
+    """14/12, demande de l'utilisateur : chaque titre visible porte sa vraie balise, H1 à H3 (jamais H4…H6).
+    Les titres de cartes-liens (class="carte", menus vers d'autres pages) restent des <div> : ce ne sont pas des titres du texte."""
+    menus = [m.span() for m in re.finditer(r'<(a|article)\b[^>]*class="carte"[^>]*>.*?</\1>', s, re.S)
+             if m.group(1) == 'a' or re.search(r'data-niv="\d"[^>]*>\s*<a\b', m.group(0))]
+    interdits = [m.span() for m in BLOC.finditer(s)] + [m.span() for m in re.finditer(r'<!--.*?-->', s, re.S)]
+
+    def f(m):
+        if any(a <= m.start() < b for a, b in interdits):
+            return m.group(0)
+        assert '<div' not in m.group(4), m.group(0)[:200]
+        t = 'div' if any(a <= m.start() < b for a, b in menus) else f'h{min(3, int(m.group(3)))}'
+        return f'<{t}{m.group(2)}>{m.group(4)}</{t}>'
+    return MARQUE.sub(f, s)
 
 
 def _css(s):

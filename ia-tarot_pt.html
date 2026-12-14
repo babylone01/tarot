@@ -426,18 +426,18 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
         </div>
 
         <div class="info-card">
-            <div class="ex-h2" data-niv="2">Um jogador que sempre respeita as regras</div>
+            <h2 class="ex-h2" data-niv="2">Um jogador que sempre respeita as regras</h2>
             <p>Antes de cada jogada, a IA considera apenas as cartas que a regra permite: <strong>seguir o naipe pedido</strong>, <strong>cortar</strong> com trunfo quando não pode, <strong>cobrir o trunfo</strong> quando é obrigatório. Ela nunca joga uma carta proibida, e uma partida contra ela acontece exatamente como em volta de uma mesa de verdade.</p>
         </div>
 
         <div class="info-card">
-            <h3 class="ex-h2" data-niv="2">Lances pensados no jogo de tarô</h3>
+            <h2 class="ex-h2" data-niv="2">Lances pensados no jogo de tarô</h2>
             <p>Para decidir se toma, a IA examina a mão como um jogador experiente: os seus <strong>Bouts</strong>, o <strong>comprimento e a força dos trunfos</strong>, os <strong>reis e damas</strong>, os <strong>naipes longos</strong>, os <strong>naipes em falta e singletons</strong>. Com isso, escolhe o contrato adequado, da Petite à Garde contre, ou passa.</p>
             <p>Ela também desconfia de um <strong>Petit mal protegido</strong>: com poucos trunfos para defendê-lo, ele pode ser capturado, e a IA leva isso em conta antes de se comprometer.</p>
         </div>
 
         <div class="info-card">
-            <div class="ex-h2" data-niv="2">A chamada do rei e o descarte de um jogador experiente</div>
+            <h2 class="ex-h2" data-niv="2">A chamada do rei e o descarte de um jogador experiente</h2>
             <p>Com 5 jogadores, a IA tomadora <strong>chama o rei do seu naipe mais longo</strong> que ela não tem: apoia-se na sua força e obriga os outros a cortar nesse naipe. Só chama a si mesma em último caso. Para o descarte, ela procede assim:</p>
             <ul>
                 <li><strong>Cortes preparados:</strong> primeiro descarta os naipes mais curtos para criar cortes.</li>
@@ -448,7 +448,7 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
         </div>
 
         <div class="info-card">
-            <h4 class="ex-h2" data-niv="2">Uma IA de jogo de tarô com memória completa</h4>
+            <h2 class="ex-h2" data-niv="2">Uma IA de jogo de tarô com memória completa</h2>
             <p>Durante cada rodada, a IA acompanha o que um ótimo jogador guarda na cabeça. Tudo é zerado na rodada seguinte.</p>
             <ul>
                 <li><strong>As cartas jogadas:</strong> todas as cartas jogadas desde a primeira vaza. Assim ela sabe quais cartas de cada naipe ainda estão escondidas e reconhece uma <strong>carta mestra</strong>.</li>
@@ -461,7 +461,7 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
         </div>
 
         <div class="info-card">
-            <div class="ex-h2" data-niv="2">Probabilidades a cada vaza</div>
+            <h2 class="ex-h2" data-niv="2">Probabilidades a cada vaza</h2>
             <p>Graças à memória, a IA calcula antes de jogar:</p>
             <ul>
                 <li><strong>O risco de corte:</strong> um jogador que não tem mais o naipe mas ainda tem trunfo vai cortar; caso contrário, a IA estima a probabilidade de ele não ter nenhuma das cartas ainda escondidas, levando em conta a sua tendência a cortar.</li>
@@ -471,7 +471,7 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
         </div>
 
         <div class="info-card">
-            <div class="ex-h2" data-niv="2">O domínio do Petit</div>
+            <h2 class="ex-h2" data-niv="2">O domínio do Petit</h2>
             <ul>
                 <li><strong>Com uma mão rica em trunfos:</strong> guarda o Petit para a <strong>última vaza</strong>, desde que o seu cálculo lhe dê boas chances: compara os seus trunfos com os que ainda estão escondidos nas mãos dos adversários.</li>
                 <li><strong>Com poucos trunfos, ou se o risco aumentar:</strong> <strong>salva o Petit</strong> o quanto antes, colocando-o numa vaza segura.</li>
@@ -480,7 +480,7 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
         </div>
 
         <div class="info-card">
-            <h5 class="ex-h2" data-niv="2">Uma IA de jogo de tarô que aprende seus hábitos</h5>
+            <h2 class="ex-h2" data-niv="2">Uma IA de jogo de tarô que aprende seus hábitos</h2>
             <p>De uma rodada para outra, a IA observa a forma de jogar de cada jogador e monta um perfil, organizado conforme o papel: tomador, defesa ou parceiro.</p>
             <p>Ela completa esse acompanhamento com um <strong>perfil geral</strong> de cada jogador: frequência de tomada, contrato preferido, agressividade, tendência a cortar, taxa de sucesso.</p>
             <p>Um hábito só conta depois de <strong>observado vezes suficientes</strong>, e as ocasiões <strong>recentes pesam mais</strong>: um jogador que muda de estilo é rapidamente reavaliado, sem que uma única partida baste para rotulá-lo.</p>
@@ -502,13 +502,13 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
         </div>
 
         <div class="info-card">
-            <div class="ex-h2" data-niv="2">Um fator humano de 7 % nas cartas neutras</div>
+            <h2 class="ex-h2" data-niv="2">Um fator humano de 7 % nas cartas neutras</h2>
             <p>Uma IA que sempre faz a jogada perfeita é previsível e pouco agradável de enfrentar. Em <strong>cerca de 7 % das suas decisões</strong>, a IA do Tarot Gótico joga outra carta baixa que não a melhor, como faria um jogador humano.</p>
             <p>Esse fator humano só vale para <strong>cartas neutras</strong>: <strong>nunca</strong> uma carta com pontos, um trunfo, o Petit ou a Desculpa, e nunca uma jogada que mudaria o vencedor da vaza. A IA varia o seu jogo sem jamais dar pontos aos adversários.</p>
         </div>
 
         <div class="info-card">
-            <div class="ex-h2" data-niv="2">Um nível adaptado no torneio</div>
+            <h2 class="ex-h2" data-niv="2">Um nível adaptado no torneio</h2>
             <p>Fora do torneio, a IA joga com força total, apenas com o seu fator humano de 7 %. No <strong>torneio de fim de semana</strong>, o nível dos bots depende da categoria do jogador, atribuída pelo servidor de acordo com a sua <strong>taxa de vitórias</strong>.</p>
             <div class="table-defile"><table>
                 <tr><th scope="col">Categoria</th><th scope="col">Atribuição</th><th scope="col">Jogadas ao acaso dos bots da mesa</th></tr>
@@ -520,14 +520,14 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
         </div>
 
         <div class="info-card">
-            <h6 class="ex-h2" data-niv="2">A IA do jogo de tarô em perguntas</h6>
-            <div class="ex-h3" data-niv="3">Dá para jogar tarô sozinho contra o computador?</div>
+            <h2 class="ex-h2" data-niv="2">A IA do jogo de tarô em perguntas</h2>
+            <h3 class="ex-h3" data-niv="3">Dá para jogar tarô sozinho contra o computador?</h3>
             <p>Sim. Os lugares vagos são ocupados pela IA: você pode jogar uma partida completa de tarô com 3, 4 ou 5 jogadores sozinho, num smartphone ou tablet Android.</p>
-            <div class="ex-h3" data-niv="3">A IA vê as minhas cartas?</div>
+            <h3 class="ex-h3" data-niv="3">A IA vê as minhas cartas?</h3>
             <p>Não. Ela conhece apenas a própria mão e as cartas visíveis para todos; as suas deduções vêm das vazas jogadas, como as de um jogador humano.</p>
-            <div class="ex-h3" data-niv="3">A IA se adapta ao meu nível?</div>
+            <h3 class="ex-h3" data-niv="3">A IA se adapta ao meu nível?</h3>
             <p>No torneio, sim: o nível dos bots depende da sua categoria, calculada a partir da sua taxa de vitórias. Fora do torneio, a IA joga com força total, com cerca de 7 % de jogadas propositalmente imperfeitas.</p>
-            <div class="ex-h3" data-niv="3">Os meus hábitos de jogo são enviados pela Internet?</div>
+            <h3 class="ex-h3" data-niv="3">Os meus hábitos de jogo são enviados pela Internet?</h3>
             <p>Não. O perfil dos seus hábitos fica no seu aparelho. Apenas os seus números de rodadas jogadas e ganhas vão para o servidor, para definir a sua categoria de torneio.</p>
         </div>
 

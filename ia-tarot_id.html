@@ -418,16 +418,16 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
             <figure class="section-photo"><picture><source srcset="jeux-en-ligne.webp" type="image/webp"><img src="jeux-en-ligne.jpg" width="1600" height="720" loading="lazy" decoding="async" alt="Game online: trik pertama permainan tarot 4 pemain di atas meja gotik"></picture><figcaption>Game online: trik pertama permainan tarot 4 pemain di atas meja gotik</figcaption></figure>
 </div>
 <div class="info-card">
-<div class="ex-h2" data-niv="2">Pemain yang selalu mematuhi aturan</div>
+<h2 class="ex-h2" data-niv="2">Pemain yang selalu mematuhi aturan</h2>
 <p>Sebelum setiap langkah, AI hanya mempertimbangkan kartu yang diizinkan aturan: <strong>mengikuti jenis yang dibuka</strong>, <strong>memotong dengan truf</strong> jika tidak bisa, <strong>menimpa dengan truf lebih tinggi</strong> bila diwajibkan. Ia tidak pernah memainkan kartu ilegal, sehingga permainan melawannya berlangsung persis seperti di meja sungguhan.</p>
 </div>
 <div class="info-card">
-<h3 class="ex-h2" data-niv="2">Penawaran yang matang dalam permainan kartu tarot</h3>
+<h2 class="ex-h2" data-niv="2">Penawaran yang matang dalam permainan kartu tarot</h2>
 <p>Untuk memutuskan apakah akan mengambil, AI memeriksa tangannya seperti pemain berpengalaman: <strong>Bouts</strong>-nya, <strong>panjang dan kekuatan trufnya</strong>, <strong>raja dan ratunya</strong>, <strong>jenis panjangnya</strong>, <strong>jenis kosong dan kartu tunggalnya</strong>. Dari situ ia memilih kontrak yang tepat, dari Petite hingga Garde contre, atau lewat.</p>
 <p>Ia juga waspada terhadap <strong>Petit yang kurang terlindungi</strong>: dengan terlalu sedikit truf untuk melindunginya, Petit bisa direbut, dan AI memperhitungkan hal ini sebelum berkomitmen.</p>
 </div>
 <div class="info-card">
-<div class="ex-h2" data-niv="2">Memanggil raja dan membuang kartu seperti pemain berpengalaman</div>
+<h2 class="ex-h2" data-niv="2">Memanggil raja dan membuang kartu seperti pemain berpengalaman</h2>
 <p>Dalam permainan 5 pemain, AI yang menjadi penawar <strong>memanggil raja dari jenis terpanjangnya</strong> yang tidak ia pegang: ia mengandalkan kekuatannya dan memaksa yang lain memotong jenis itu. Ia hanya memanggil dirinya sendiri sebagai upaya terakhir. Untuk kartu buangan, ia melakukannya seperti ini:</p>
 <ul>
 <li><strong>Jenis kosong disiapkan lebih dulu:</strong> ia membuang jenis terpendeknya lebih dulu untuk menciptakan jenis kosong.</li>
@@ -437,7 +437,7 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
 </ul>
 </div>
 <div class="info-card">
-<h4 class="ex-h2" data-niv="2">AI permainan kartu tarot dengan ingatan lengkap</h4>
+<h2 class="ex-h2" data-niv="2">AI permainan kartu tarot dengan ingatan lengkap</h2>
 <p>Selama setiap ronde, AI mencatat apa yang biasa diingat oleh pemain yang sangat baik. Semuanya diatur ulang untuk ronde berikutnya.</p>
 <ul>
 <li><strong>Kartu yang dimainkan:</strong> setiap kartu yang dimainkan sejak trik pertama. Karena itu ia tahu kartu mana dari setiap jenis yang masih tersembunyi, dan mengenali <strong>kartu penguasa</strong>.</li>
@@ -449,7 +449,7 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
 <p><strong>Dalam permainan 5 pemain, ia menyelidiki rekan yang tersembunyi</strong>: pemain yang mengisi trik penawar dengan poin menjadi tersangka, pemain yang mengisi trik pihak bertahan menenangkan, dan rekan dipastikan begitu raja yang dipanggil muncul. Saat bertahan, pada trik kedua, ia bahkan membuka dengan kartu terendah dari jenis yang dipanggil untuk memaksa raja keluar.</p>
 </div>
 <div class="info-card">
-<div class="ex-h2" data-niv="2">Probabilitas di setiap trik</div>
+<h2 class="ex-h2" data-niv="2">Probabilitas di setiap trik</h2>
 <p>Berkat ingatannya, AI menghitung sebelum bermain:</p>
 <ul>
 <li><strong>Risiko dipotong truf:</strong> pemain yang sudah kehabisan jenis itu tetapi masih memegang truf akan memotong; jika tidak, AI memperkirakan probabilitas bahwa ia tidak memegang satu pun kartu tersembunyi, dengan memperhitungkan kecenderungannya memotong.</li>
@@ -458,7 +458,7 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
 <p><strong>Saat mengikuti</strong>, ia mengisi trik dengan poin jika aman atau jika trik itu pasti jatuh ke sekutu. <strong>Saat membuang</strong>, ia memberi sinyal jenis rajanya atau menciptakan jenis kosong dengan kartu rendah dari jenis pendek. <strong>Saat membuka</strong>, ia menerapkan strategi berbeda saat menyerang dan bertahan, serta memilih jenis yang tidak bisa dipotong lawan mana pun.</p>
 </div>
 <div class="info-card">
-<div class="ex-h2" data-niv="2">Menguasai Petit</div>
+<h2 class="ex-h2" data-niv="2">Menguasai Petit</h2>
 <ul>
 <li><strong>Dengan tangan yang kaya truf:</strong> ia menyimpan Petit untuk <strong>trik terakhir</strong>, asalkan perhitungannya memberinya peluang bagus: ia membandingkan trufnya dengan truf yang masih tersembunyi di tangan lawan.</li>
 <li><strong>Dengan sedikit truf, atau saat risiko meningkat:</strong> ia <strong>menyelamatkan Petit</strong> secepat mungkin, menyelipkannya ke trik yang aman.</li>
@@ -466,7 +466,7 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
 <p>Petit (1 truf) adalah salah satu dari tiga Bouts dan memberi bonus jika dimainkan pada trik terakhir. AI mengelolanya dengan metodis:</p>
 </div>
 <div class="info-card">
-<h5 class="ex-h2" data-niv="2">AI permainan kartu tarot yang mempelajari kebiasaan Anda</h5>
+<h2 class="ex-h2" data-niv="2">AI permainan kartu tarot yang mempelajari kebiasaan Anda</h2>
 <p>Dari satu ronde ke ronde berikutnya, AI mengamati cara setiap pemain bermain dan membangun profil yang disusun menurut perannya: penawar, pihak bertahan, atau rekan.</p>
 <p>Ia melengkapi pelacakan ini dengan <strong>profil umum</strong> setiap pemain: seberapa sering ia mengambil, kontrak favorit, agresivitas, kecenderungan memotong, dan tingkat keberhasilan.</p>
 <p>Sebuah kebiasaan baru dihitung setelah <strong>cukup sering diamati</strong>, dan <strong>kejadian terbaru lebih berbobot</strong>: pemain yang mengubah gaya cepat dinilai ulang, dan satu permainan saja tidak pernah cukup untuk memberinya label.</p>
@@ -487,12 +487,12 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
 </table></div>
 </div>
 <div class="info-card">
-<div class="ex-h2" data-niv="2">Faktor manusia 7% pada kartu netral</div>
+<h2 class="ex-h2" data-niv="2">Faktor manusia 7% pada kartu netral</h2>
 <p>AI yang selalu memainkan langkah sempurna mudah ditebak dan tidak seru untuk dihadapi. Karena itu, dalam <strong>sekitar 7% keputusannya</strong>, AI Tarot Gotik memainkan kartu rendah yang berbeda dari yang terbaik, seperti yang dilakukan pemain manusia.</p>
 <p>Faktor manusia ini hanya berlaku untuk <strong>kartu netral</strong>: <strong>tidak pernah</strong> kartu bernilai poin, truf, Petit, atau Excuse, dan tidak pernah langkah yang akan mengubah siapa yang memenangkan trik. AI memvariasikan permainannya tanpa pernah memberikan poin kepada lawannya.</p>
 </div>
 <div class="info-card">
-<div class="ex-h2" data-niv="2">Level yang disesuaikan untuk turnamen</div>
+<h2 class="ex-h2" data-niv="2">Level yang disesuaikan untuk turnamen</h2>
 <p>Di luar turnamen, AI bermain dengan kekuatan penuh, hanya dengan faktor manusia 7%. Dalam <strong>turnamen akhir pekan</strong>, level bot bergantung pada kategori pemain, yang ditetapkan server menurut <strong>tingkat kemenangannya</strong>.</p>
 <div class="table-defile"><table>
 <tr><th scope="col">Kategori</th><th scope="col">Penetapan</th><th scope="col">Langkah acak yang dimainkan bot di meja</th></tr>
@@ -503,14 +503,14 @@ header .ex-h1 {font-size:1.45rem;line-height:1.2;margin:.4rem 0}.main-nav{gap:2p
 <p>Kategori ditetapkan di akhir babak kualifikasi hari Jumat dan tidak dapat dipilih. Bot dengan level lebih rendah lebih sering membuat kesalahan, baik saat bermain maupun saat lelang, dan kurang memperhatikan kebiasaan Anda.</p>
 </div>
 <div class="info-card">
-<h6 class="ex-h2" data-niv="2">AI permainan kartu tarot dalam tanya jawab</h6>
-<div class="ex-h3" data-niv="3">Bisakah saya bermain tarot sendirian melawan komputer?</div>
+<h2 class="ex-h2" data-niv="2">AI permainan kartu tarot dalam tanya jawab</h2>
+<h3 class="ex-h3" data-niv="3">Bisakah saya bermain tarot sendirian melawan komputer?</h3>
 <p>Ya. Kursi kosong diisi oleh AI: Anda bisa memainkan permainan tarot lengkap dengan 3, 4, atau 5 pemain sendirian, di ponsel pintar atau tablet Android.</p>
-<div class="ex-h3" data-niv="3">Bisakah AI melihat kartu saya?</div>
+<h3 class="ex-h3" data-niv="3">Bisakah AI melihat kartu saya?</h3>
 <p>Tidak. Ia hanya mengetahui tangannya sendiri dan kartu yang bisa dilihat semua orang; deduksinya berasal dari trik yang dimainkan, sama seperti pemain manusia.</p>
-<div class="ex-h3" data-niv="3">Apakah AI menyesuaikan dengan level saya?</div>
+<h3 class="ex-h3" data-niv="3">Apakah AI menyesuaikan dengan level saya?</h3>
 <p>Dalam turnamen, ya: level bot bergantung pada kategori Anda, yang dihitung dari tingkat kemenangan Anda. Di luar turnamen, AI bermain dengan kekuatan penuh, dengan sekitar 7% langkah yang sengaja tidak sempurna.</p>
-<div class="ex-h3" data-niv="3">Apakah kebiasaan bermain saya dikirim lewat Internet?</div>
+<h3 class="ex-h3" data-niv="3">Apakah kebiasaan bermain saya dikirim lewat Internet?</h3>
 <p>Tidak. Profil kebiasaan Anda tetap ada di perangkat Anda. Hanya jumlah ronde yang Anda mainkan dan menangkan yang dikirim ke server, untuk menentukan kategori turnamen Anda.</p>
 </div>
 <div class="info-card">
