@@ -301,7 +301,7 @@ def bloc_accueil(articles: list) -> str:
                 .date-blog {{ font-size: 0.85rem; opacity: 0.75; }}
                 .bloc-blog .tous {{ display: inline-block; margin-top: 0.7rem; color: #f3d060; font-weight: bold; }}
             </style>
-            <div class="ex-h2">Dernières actualités du blog</div>
+            <h2 class="ex-h2">Dernières actualités du blog</h2>
             <div class="grille-blog">
 {cartes}
             </div>
